@@ -159,4 +159,4 @@ Les commandes ont toutes leur `order_id`. Il restait à signer le projet.
 <a href="LICENSE"><img src="docs/readme/bouton-licence.svg" alt="Lire la licence MIT du projet" height="48"></a>
 </p>
 
-Projet réalisé par **Amine Ait Ali** et publié sous [licence MIT](LICENSE). Vous pouvez l’utiliser, le modifier et le partager en conservant la notice de copyright.
+Projet réalisé par **Amine Ait Ali**, en études de data engineering, et publié sous [licence MIT](LICENSE). Vous pouvez l’utiliser, le modifier et le partager en conservant la notice de copyright.
