@@ -119,3 +119,36 @@ Pour la démonstration, sélectionner **web** puis **2025-01** dans Power BI. V�
 - `python -m unittest -v test_projet` exécute cinq tests sur des bases temporaires isolées. Les cas couverts incluent le flux parallèle réel, les erreurs JSON, une panne simulée de connexion, les reprises, les conflits et le changement de mois au Maroc.
 - `python verifier.py` compare les archives, les identifiants MongoDB, les quatre vues, les pipelines et les fichiers Charts. Lancer ce contrôle après actualisation et à flux arrêté.
 - [Contrôle DAX du jeu initial](resultats/controle_dax.json) conserve les requêtes et réponses obtenues dans Power BI Desktop, y compris un filtre sans données. Ce relevé reste celui du lot de référence.
+
+---
+
+## 👤 Author
+
+<div align="center">
+
+### **Amine Ait Ali**
+
+**Data Engineering Student**  
+*Modern Data Stack • Lakehouse Architecture • Analytics Engineering*
+
+This project demonstrates practical implementation across operational databases, incremental ingestion, distributed processing, Delta Lake, dimensional modeling, automated quality controls, governance, and workflow orchestration.
+
+**PostgreSQL • Python • Apache Spark • Databricks • Delta Lake • dbt • Apache Airflow**
+
+
+
+<br>
+
+### ⭐ Built as a production-minded portfolio project for governed retail analytics
+
+</div>
+
+<p>
+  <a href="https://github.com/amine-LabsCraft">
+    <img src="https://img.shields.io/badge/GitHub-amine--LabsCraft-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://amine-aitali-5752.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-amine--aitali--5752.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio">
+  </a>
+</p>
+
