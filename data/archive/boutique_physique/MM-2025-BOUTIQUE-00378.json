@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00378",
+  "client_id": "C0021",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-03-15T11:22:00+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

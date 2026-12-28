@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00303",
+  "client_id": "C0051",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-03-19T14:05:45+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

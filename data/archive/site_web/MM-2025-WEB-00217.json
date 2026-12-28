@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00217",
+  "client_id": "C0443",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 4,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-01-17T10:43:23+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "18 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00440",
+  "client_id": "C0416",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-02-25T14:03:43+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "52 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

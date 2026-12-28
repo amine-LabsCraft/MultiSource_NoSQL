@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00036",
+  "client_id": "C0653",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 3,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-03-19T13:48:12+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "50 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00409",
+  "client_id": "C0085",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-01-05T17:33:56+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "66 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

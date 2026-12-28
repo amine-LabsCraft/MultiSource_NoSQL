@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00097",
+  "client_id": "C0634",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-09-20T20:13:51+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

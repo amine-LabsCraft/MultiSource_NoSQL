@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00129",
+  "client_id": "C0705",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-12-30T19:25:32+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "19 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

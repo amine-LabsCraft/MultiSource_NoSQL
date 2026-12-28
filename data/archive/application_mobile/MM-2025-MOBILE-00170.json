@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00170",
+  "client_id": "C0514",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-05-24T17:59:29+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "72 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

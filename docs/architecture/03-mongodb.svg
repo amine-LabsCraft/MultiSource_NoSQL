@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 619" width="1120" height="619" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Comment les quatre vues lisent les commandes</title>
+<desc id="description">Une commande web payée de 554 MAD contient deux produits et quatre unités. Les vues de ventes utilisent les commandes payées. Le taux d’annulation est calculé sur toutes les commandes.</desc>
+<defs>
+<marker id="tip526E86" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#526E86"/></marker>
+<marker id="tip007663" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#007663"/></marker>
+<marker id="tipA82F45" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#A82F45"/></marker>
+<marker id="tip335BCB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#335BCB"/></marker>
+<marker id="tipB54A16" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#B54A16"/></marker>
+<marker id="tip6946AA" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#6946AA"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="617" rx="18" fill="#F3F7FB" stroke="#D2DFE9" stroke-width="1.5" /><g id="entete">
+<path d="M1 74V19Q1 1 19 1H1101Q1119 1 1119 19V74Z" fill="#0E253D"/>
+<g transform="translate(26 20) scale(1)"><path d="M4 11h24v18H4z M10 13v-3a6 6 0 0 1 12 0v3 M11 23v-2 M16 23v-5 M21 23v-8" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="77" y="47" font-size="26" font-weight="650" fill="#FFFFFF" text-anchor="start">Comment les quatre vues lisent les commandes</text>
+<text x="1090" y="45" font-size="18" font-weight="600" fill="#81EDCE" text-anchor="end">MultiMarket   /   03</text>
+</g>
+<g id="document">
+<rect x="25" y="107" width="451" height="486" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<path d="M25 165V121Q25 107 39 107H462Q476 107 476 121V165Z" fill="#0E253D"/>
+<g transform="translate(43 121) scale(0.95)"><path d="M4 7a12 4 0 1 0 24 0a12 4 0 1 0-24 0v18a12 4 0 0 0 24 0V7 M4 16a12 4 0 0 0 24 0" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="90" y="143" font-size="20" font-weight="400" fill="#FFFFFF" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">multi_market.commandes</text>
+<text x="47" y="202" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">order_id</text>
+<text x="47" y="235" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">client_id</text>
+<text x="47" y="268" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">date_commande</text>
+<text x="47" y="301" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">canal</text>
+<text x="47" y="334" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">statut_commande</text>
+<text x="47" y="367" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">livraison.ville</text>
+<text x="451" y="202" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">MM-2025-WEB-00001</text>
+<text x="451" y="235" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">C0304</text>
+<text x="451" y="268" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">20 févr. 2025 à 09:00</text>
+<text x="451" y="301" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">web</text>
+<text x="451" y="334" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">payée</text>
+<text x="451" y="367" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">Fès</text>
+<rect x="43" y="390" width="414" height="138" rx="8" fill="#EDF3FB" stroke="#D2DEEE" stroke-width="1.5" />
+<text x="60" y="418" font-size="18" font-weight="400" fill="#335BCB" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">produits[]</text>
+<text x="60" y="456" font-size="18" font-weight="600" fill="#0E253D" text-anchor="start">Clé USB 64 Go</text>
+<text x="438" y="456" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">3 × 85 MAD</text>
+<text x="60" y="491" font-size="18" font-weight="600" fill="#0E253D" text-anchor="start">Batterie externe</text>
+<text x="438" y="491" font-size="18" font-weight="600" fill="#0E253D" text-anchor="end">1 × 299 MAD</text>
+<text x="47" y="566" font-size="18" font-weight="600" fill="#455F77" text-anchor="start">1 commande   ·   4 unités</text>
+<text x="451" y="566" font-size="21" font-weight="700" fill="#007663" text-anchor="end">554 MAD</text>
+</g>
+<g id="liens">
+<path d="M476 350H530 M530 162V537" fill="none" stroke="#526E86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="530" cy="350" r="5" fill="#526E86"/>
+<path d="M530 162H583" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<path d="M530 287H583" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<path d="M530 412H583" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<path d="M530 537H583" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+</g>
+<g id="v_ca_mensuel">
+<rect x="586" y="107" width="509" height="111" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="630" cy="162" r="24" fill="#E6EDFF"/><g transform="translate(616 148) scale(0.875)"><path d="M2 6h28v20H2z M21 16a5 5 0 1 1-10 0a5 5 0 1 1 10 0 M6 15v2 M26 15v2" fill="none" stroke="#335BCB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="674" y="150" font-size="20" font-weight="400" fill="#335BCB" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">v_ca_mensuel</text>
+<rect x="980" y="127" width="96" height="30" rx="15" fill="#E6EDFF" stroke="#E6EDFF" stroke-width="1.5" /><text x="1028" y="148" font-size="16" font-weight="600" fill="#335BCB" text-anchor="middle">Payées</text>
+<text x="674" y="187" font-size="20" font-weight="600" fill="#0E253D" text-anchor="start">CA par mois et canal</text>
+</g>
+<g id="v_top_produits">
+<rect x="586" y="232" width="509" height="111" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="630" cy="287" r="24" fill="#DEF6EF"/><g transform="translate(616 273) scale(0.875)"><path d="M3 6h26v4H3z M3 15h19v4H3z M3 24h12v4H3z" fill="none" stroke="#007663" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="674" y="275" font-size="20" font-weight="400" fill="#007663" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">v_top_produits</text>
+<rect x="980" y="252" width="96" height="30" rx="15" fill="#DEF6EF" stroke="#DEF6EF" stroke-width="1.5" /><text x="1028" y="273" font-size="16" font-weight="600" fill="#007663" text-anchor="middle">Payées</text>
+<text x="674" y="312" font-size="20" font-weight="600" fill="#0E253D" text-anchor="start">Quantités par produit</text>
+</g>
+<g id="v_panier_moyen">
+<rect x="586" y="357" width="509" height="111" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="630" cy="412" r="24" fill="#EFE9FB"/><g transform="translate(616 398) scale(0.875)"><path d="M2 4h4l5 17h14l4-12H8 M15 27a2 2 0 1 1-4 0a2 2 0 1 1 4 0 M26 27a2 2 0 1 1-4 0a2 2 0 1 1 4 0" fill="none" stroke="#6946AA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="674" y="400" font-size="20" font-weight="400" fill="#6946AA" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">v_panier_moyen</text>
+<rect x="980" y="377" width="96" height="30" rx="15" fill="#EFE9FB" stroke="#EFE9FB" stroke-width="1.5" /><text x="1028" y="398" font-size="16" font-weight="600" fill="#6946AA" text-anchor="middle">Payées</text>
+<text x="674" y="437" font-size="20" font-weight="600" fill="#0E253D" text-anchor="start">CA par commande payée</text>
+</g>
+<g id="v_annulations">
+<rect x="586" y="482" width="509" height="111" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="630" cy="537" r="24" fill="#FFEDE2"/><g transform="translate(616 523) scale(0.875)"><path d="M29 16A13 13 0 1 1 3 16a13 13 0 1 1 26 0M11 11l10 10 M21 11 11 21" fill="none" stroke="#B54A16" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="674" y="525" font-size="20" font-weight="400" fill="#B54A16" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">v_annulations</text>
+<rect x="980" y="502" width="96" height="30" rx="15" fill="#FFEDE2" stroke="#FFEDE2" stroke-width="1.5" /><text x="1028" y="523" font-size="16" font-weight="600" fill="#B54A16" text-anchor="middle">Toutes</text>
+<text x="674" y="562" font-size="20" font-weight="600" fill="#0E253D" text-anchor="start">Taux d’annulation par canal</text>
+</g>
+</svg>

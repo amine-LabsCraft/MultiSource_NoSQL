@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00234",
+  "client_id": "C0527",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-05-27T17:50:43+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "160 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

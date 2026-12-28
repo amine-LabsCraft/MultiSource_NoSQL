@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00072",
+  "client_id": "C0432",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-05-06T20:15:32+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "147 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00059",
+  "client_id": "C0389",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-01-07T09:34:07+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "6 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

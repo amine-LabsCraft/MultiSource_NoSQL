@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00241",
+  "client_id": "C0572",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-02-25T10:16:25+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "15 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

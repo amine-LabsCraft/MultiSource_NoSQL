@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-WEB-00180",
+  "client_id": "C0609",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-09-28T12:45:41+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "119 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

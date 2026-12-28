@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00014",
+  "client_id": "C0704",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-07-13T15:41:43+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "150 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

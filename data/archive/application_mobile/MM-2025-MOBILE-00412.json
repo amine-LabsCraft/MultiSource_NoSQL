@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00412",
+  "client_id": "C0336",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-02-03T11:08:37+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "119 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

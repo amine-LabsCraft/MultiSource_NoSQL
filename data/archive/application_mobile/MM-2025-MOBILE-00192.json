@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00192",
+  "client_id": "C0582",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-01-18T20:55:04+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "138 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

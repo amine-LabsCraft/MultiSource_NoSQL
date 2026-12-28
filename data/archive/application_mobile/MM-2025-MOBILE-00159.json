@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00159",
+  "client_id": "C0693",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-07-10T09:42:31+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "59 rue des Oliviers",
+    "ville": "Rabat"
+  }
+}

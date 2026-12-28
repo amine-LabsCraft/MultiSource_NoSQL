@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00259",
+  "client_id": "C0455",
+  "produits": [
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-08-07T17:43:19+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "103 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

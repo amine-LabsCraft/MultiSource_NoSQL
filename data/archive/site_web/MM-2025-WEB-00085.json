@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00085",
+  "client_id": "C0056",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-03-28T12:07:01+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "123 rue du Parc",
+    "ville": "Fès"
+  }
+}

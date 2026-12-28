@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00306",
+  "client_id": "C0333",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 4,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-04T13:45:59+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "96 rue des Oliviers",
+    "ville": "Marrakech"
+  }
+}

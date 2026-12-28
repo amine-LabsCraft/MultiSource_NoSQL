@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00214",
+  "client_id": "C0430",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-12-08T19:46:31+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

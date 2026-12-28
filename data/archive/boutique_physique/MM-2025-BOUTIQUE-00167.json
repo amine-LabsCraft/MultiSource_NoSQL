@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00167",
+  "client_id": "C0008",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-04-05T19:01:17+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00203",
+  "client_id": "C0516",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    }
+  ],
+  "date_commande": "2025-06-04T19:49:41+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "32 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

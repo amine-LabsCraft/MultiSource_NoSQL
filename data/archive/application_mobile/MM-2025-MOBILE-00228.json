@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00228",
+  "client_id": "C0011",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-01-25T20:08:42+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "93 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

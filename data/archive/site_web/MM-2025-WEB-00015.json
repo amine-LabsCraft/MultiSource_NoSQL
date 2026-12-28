@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00015",
+  "client_id": "C0480",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-11-15T19:16:35+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "147 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00476",
+  "client_id": "C0414",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-04-18T13:41:32+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "82 rue du Parc",
+    "ville": "Tanger"
+  }
+}

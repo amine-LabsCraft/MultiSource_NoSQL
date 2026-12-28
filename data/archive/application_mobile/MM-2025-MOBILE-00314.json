@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00314",
+  "client_id": "C0593",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-06-05T15:35:54+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "138 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

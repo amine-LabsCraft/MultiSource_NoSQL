@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00282",
+  "client_id": "C0342",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-06-25T11:58:33+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "127 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

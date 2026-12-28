@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00441",
+  "client_id": "C0603",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-05-02T17:15:21+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

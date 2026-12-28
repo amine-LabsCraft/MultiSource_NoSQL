@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00358",
+  "client_id": "C0026",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-06-10T18:17:25+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "132 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00495",
+  "client_id": "C0151",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-01-08T16:13:31+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "146 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

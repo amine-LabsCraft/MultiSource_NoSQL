@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00384",
+  "client_id": "C0556",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-07-06T19:11:13+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

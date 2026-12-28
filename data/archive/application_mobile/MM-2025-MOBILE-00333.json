@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00333",
+  "client_id": "C0428",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-02-23T15:19:59+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "75 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00379",
+  "client_id": "C0296",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-06-19T12:05:38+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "18 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

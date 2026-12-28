@@ -1,0 +1,3 @@
+expression Fichier = "C:\Users\amine\OneDrive\Documents\MongoDB\resultats\modele.json" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 11da073c-57de-43b9-b70d-84d8357afe4f
+

@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00359",
+  "client_id": "C0547",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 4,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-04-09T10:23:41+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "154 rue du Parc",
+    "ville": "Fès"
+  }
+}

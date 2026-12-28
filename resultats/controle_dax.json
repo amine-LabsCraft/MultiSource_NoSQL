@@ -1,0 +1,90 @@
+{
+  "rapport": "MultiMarket",
+  "actualise": false,
+  "resultats": [
+    {
+      "requete": "EVALUATE ROW(\"CA\",[CA en MAD],\"commandes\",[Commandes],\"annulations\",[Annulations],\"taux\",[Taux d'annulation],\"panier\",[Panier moyen en MAD],\"vendues\",[Unités vendues],\"payees\",[Commandes payées])",
+      "lignes": [
+        {
+          "[CA]": 1655505.6,
+          "[commandes]": 1500,
+          "[annulations]": 136,
+          "[taux]": 0.09066666666666667,
+          "[panier]": 1213.7138,
+          "[vendues]": 4129,
+          "[payees]": 1364
+        }
+      ],
+      "resultat_coupe": false
+    },
+    {
+      "requete": "EVALUATE CALCULATETABLE(ROW(\"CA\",[CA en MAD],\"commandes\",[Commandes],\"panier\",[Panier moyen en MAD],\"vendues\",[Unités vendues]),Canaux[Canal]=\"web\",Periodes[Mois]=\"2025-01\")",
+      "lignes": [
+        {
+          "[CA]": 61322.3,
+          "[commandes]": 41,
+          "[panier]": 1703.3972,
+          "[vendues]": 103
+        }
+      ],
+      "resultat_coupe": false
+    },
+    {
+      "requete": "EVALUATE SUMMARIZECOLUMNS(Produits[Nom],\"ventes\",[Top 10 en unités]) ORDER BY [ventes] DESC",
+      "lignes": [
+        {
+          "Produits[Nom]": "Câble USB-C",
+          "[ventes]": 484
+        },
+        {
+          "Produits[Nom]": "Souris sans fil",
+          "[ventes]": 435
+        },
+        {
+          "Produits[Nom]": "Chargeur rapide",
+          "[ventes]": 385
+        },
+        {
+          "Produits[Nom]": "Écouteurs",
+          "[ventes]": 355
+        },
+        {
+          "Produits[Nom]": "Coque mobile",
+          "[ventes]": 314
+        },
+        {
+          "Produits[Nom]": "Clé USB 64 Go",
+          "[ventes]": 300
+        },
+        {
+          "Produits[Nom]": "Batterie externe",
+          "[ventes]": 249
+        },
+        {
+          "Produits[Nom]": "Clavier compact",
+          "[ventes]": 233
+        },
+        {
+          "Produits[Nom]": "Carte mémoire",
+          "[ventes]": 221
+        },
+        {
+          "Produits[Nom]": "Sac à dos",
+          "[ventes]": 208
+        }
+      ],
+      "resultat_coupe": false
+    },
+    {
+      "requete": "EVALUATE CALCULATETABLE(ROW(\"CA\",[CA en MAD],\"taux\",[Taux d'annulation],\"panier\",[Panier moyen en MAD]),Periodes[Mois]=\"2024-12\")",
+      "lignes": [
+        {
+          "[CA]": null,
+          "[taux]": null,
+          "[panier]": null
+        }
+      ],
+      "resultat_coupe": false
+    }
+  ]
+}

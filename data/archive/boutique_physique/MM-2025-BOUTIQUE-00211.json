@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00211",
+  "client_id": "C0380",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-10-14T20:59:24+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

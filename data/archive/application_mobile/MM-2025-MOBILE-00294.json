@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00294",
+  "client_id": "C0199",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-08-17T10:31:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "159 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "MultiMarket"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "422aa8ab-2c57-4eeb-b0f0-74dca8a788aa"
+  }
+}

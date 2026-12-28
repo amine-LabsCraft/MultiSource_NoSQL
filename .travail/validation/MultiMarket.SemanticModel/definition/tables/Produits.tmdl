@@ -1,0 +1,26 @@
+table Produits
+	lineageTag: 2f3bda52-ce89-47db-bec8-fc1811f17ff8
+
+	column Produit
+		dataType: string
+		lineageTag: 251c56a3-cfaa-43ac-badc-908e15498090
+		summarizeBy: none
+		sourceColumn: produit_id
+
+	column Nom
+		dataType: string
+		lineageTag: 380a139e-8d59-4aec-959e-99185f2fc91f
+		summarizeBy: none
+		sourceColumn: nom
+
+	partition Produits = m
+		mode: import
+		source =
+				let
+				    Lignes = Json.Document(File.Contents(Fichier))[articles],
+				    Source = Table.FromRecords(Lignes, {"produit_id", "nom"}),
+				    Donnees = Table.Distinct(Source, {"produit_id"}),
+				    Types = Table.TransformColumnTypes(Donnees, {{"produit_id", type text}, {"nom", type text}})
+				in
+				    Types
+

@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00461",
+  "client_id": "C0324",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-01-08T15:42:58+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

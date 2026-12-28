@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00118",
+  "client_id": "C0173",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-06-09T10:48:00+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "124 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

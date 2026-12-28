@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00169",
+  "client_id": "C0365",
+  "produits": [
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    }
+  ],
+  "date_commande": "2025-07-19T09:22:46+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

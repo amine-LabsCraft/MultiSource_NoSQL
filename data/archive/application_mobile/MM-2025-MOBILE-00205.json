@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00205",
+  "client_id": "C0524",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-10-03T20:52:52+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "150 rue du Parc",
+    "ville": "Tanger"
+  }
+}

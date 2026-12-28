@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00187",
+  "client_id": "C0395",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-02-28T14:03:45+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "33 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00464",
+  "client_id": "C0595",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-14T13:21:57+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "101 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

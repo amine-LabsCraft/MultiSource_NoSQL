@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00353",
+  "client_id": "C0038",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-02-14T17:56:13+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "27 rue du Parc",
+    "ville": "Fès"
+  }
+}

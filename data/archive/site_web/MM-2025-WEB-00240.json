@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00240",
+  "client_id": "C0533",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-03-12T13:30:51+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "31 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

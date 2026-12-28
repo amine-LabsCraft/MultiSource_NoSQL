@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00429",
+  "client_id": "C0189",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-04-19T09:51:17+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00400",
+  "client_id": "C0688",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 4,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-08-17T12:05:11+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "99 rue des Oliviers",
+    "ville": "Agadir"
+  }
+}

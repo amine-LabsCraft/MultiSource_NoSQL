@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00264",
+  "client_id": "C0201",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-05-11T10:42:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "85 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00392",
+  "client_id": "C0654",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-12-24T19:40:21+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "11 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

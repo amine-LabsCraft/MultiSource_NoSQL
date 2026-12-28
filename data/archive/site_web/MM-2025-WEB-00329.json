@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00329",
+  "client_id": "C0186",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-08-10T10:16:38+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "11 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

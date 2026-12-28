@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00396",
+  "client_id": "C0200",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-12-01T15:56:45+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "24 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

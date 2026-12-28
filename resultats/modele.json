@@ -1,0 +1,4759 @@
+{
+  "activite": [
+    {
+      "commandes": 43,
+      "annulees": 1,
+      "ca_mad": 47840.6,
+      "mois": "2025-01",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 42,
+      "annulees": 3,
+      "ca_mad": 37551.1,
+      "mois": "2025-01",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 41,
+      "annulees": 5,
+      "ca_mad": 61322.3,
+      "mois": "2025-01",
+      "canal": "web"
+    },
+    {
+      "commandes": 44,
+      "annulees": 0,
+      "ca_mad": 54285.6,
+      "mois": "2025-02",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 47,
+      "annulees": 5,
+      "ca_mad": 43172.9,
+      "mois": "2025-02",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 29,
+      "annulees": 2,
+      "ca_mad": 35917.1,
+      "mois": "2025-02",
+      "canal": "web"
+    },
+    {
+      "commandes": 41,
+      "annulees": 3,
+      "ca_mad": 37844.7,
+      "mois": "2025-03",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 39,
+      "annulees": 5,
+      "ca_mad": 39190.7,
+      "mois": "2025-03",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 45,
+      "annulees": 1,
+      "ca_mad": 62081.0,
+      "mois": "2025-03",
+      "canal": "web"
+    },
+    {
+      "commandes": 34,
+      "annulees": 1,
+      "ca_mad": 28256.1,
+      "mois": "2025-04",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 36,
+      "annulees": 5,
+      "ca_mad": 31837.1,
+      "mois": "2025-04",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 37,
+      "annulees": 4,
+      "ca_mad": 27687.0,
+      "mois": "2025-04",
+      "canal": "web"
+    },
+    {
+      "commandes": 49,
+      "annulees": 2,
+      "ca_mad": 39819.3,
+      "mois": "2025-05",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 33,
+      "annulees": 3,
+      "ca_mad": 32824.1,
+      "mois": "2025-05",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 55,
+      "annulees": 3,
+      "ca_mad": 78906.8,
+      "mois": "2025-05",
+      "canal": "web"
+    },
+    {
+      "commandes": 46,
+      "annulees": 0,
+      "ca_mad": 52744.5,
+      "mois": "2025-06",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 34,
+      "annulees": 5,
+      "ca_mad": 48305.5,
+      "mois": "2025-06",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 49,
+      "annulees": 7,
+      "ca_mad": 37801.2,
+      "mois": "2025-06",
+      "canal": "web"
+    },
+    {
+      "commandes": 43,
+      "annulees": 2,
+      "ca_mad": 52536.3,
+      "mois": "2025-07",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 43,
+      "annulees": 8,
+      "ca_mad": 31871.7,
+      "mois": "2025-07",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 36,
+      "annulees": 2,
+      "ca_mad": 49911.0,
+      "mois": "2025-07",
+      "canal": "web"
+    },
+    {
+      "commandes": 36,
+      "annulees": 4,
+      "ca_mad": 36394.8,
+      "mois": "2025-08",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 43,
+      "annulees": 6,
+      "ca_mad": 32818.2,
+      "mois": "2025-08",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 51,
+      "annulees": 12,
+      "ca_mad": 75856.7,
+      "mois": "2025-08",
+      "canal": "web"
+    },
+    {
+      "commandes": 40,
+      "annulees": 0,
+      "ca_mad": 50117.2,
+      "mois": "2025-09",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 51,
+      "annulees": 7,
+      "ca_mad": 51596.7,
+      "mois": "2025-09",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 39,
+      "annulees": 7,
+      "ca_mad": 38138.3,
+      "mois": "2025-09",
+      "canal": "web"
+    },
+    {
+      "commandes": 42,
+      "annulees": 1,
+      "ca_mad": 46470.1,
+      "mois": "2025-10",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 51,
+      "annulees": 8,
+      "ca_mad": 56509.7,
+      "mois": "2025-10",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 33,
+      "annulees": 3,
+      "ca_mad": 36263.5,
+      "mois": "2025-10",
+      "canal": "web"
+    },
+    {
+      "commandes": 47,
+      "annulees": 1,
+      "ca_mad": 57303.7,
+      "mois": "2025-11",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 37,
+      "annulees": 4,
+      "ca_mad": 52881.6,
+      "mois": "2025-11",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 40,
+      "annulees": 2,
+      "ca_mad": 60784.6,
+      "mois": "2025-11",
+      "canal": "web"
+    },
+    {
+      "commandes": 35,
+      "annulees": 0,
+      "ca_mad": 37639.9,
+      "mois": "2025-12",
+      "canal": "boutique"
+    },
+    {
+      "commandes": 44,
+      "annulees": 6,
+      "ca_mad": 39991.1,
+      "mois": "2025-12",
+      "canal": "mobile"
+    },
+    {
+      "commandes": 45,
+      "annulees": 8,
+      "ca_mad": 51032.9,
+      "mois": "2025-12",
+      "canal": "web"
+    }
+  ],
+  "articles": [
+    {
+      "nom": "Câble USB-C",
+      "quantite": 19,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 21,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 8,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 11,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 8,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 12,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 11,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 14,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 13,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 8,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 15,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 15,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 9,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "mobile",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 7,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 17,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 16,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 6,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 3,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 6,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 10,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 5,
+      "mois": "2025-01",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 9,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 18,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 11,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 12,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 8,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 13,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 8,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 5,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 5,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 5,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-02",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 11,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 11,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 9,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 24,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 5,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 4,
+      "mois": "2025-02",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 19,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 3,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 13,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 4,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 7,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 5,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-02",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 13,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 13,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 13,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 16,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 10,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 4,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 11,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 10,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 8,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 13,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 18,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 5,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 13,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 11,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 14,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 3,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 10,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 5,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 3,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-03",
+      "canal": "mobile",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 15,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 15,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 10,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 12,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 5,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 8,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 14,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 12,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 10,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 9,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 7,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 4,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 5,
+      "mois": "2025-03",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 9,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 12,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 6,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 8,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 13,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 6,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 14,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 10,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 10,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 9,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 18,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 5,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 8,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 6,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 7,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 6,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-04",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 10,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 7,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 8,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 10,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 8,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 6,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-04",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 12,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 15,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 13,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 13,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 13,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 9,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 12,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 6,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 13,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 7,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 2,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 9,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 12,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 6,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 10,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 7,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-05",
+      "canal": "mobile",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 17,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 29,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 14,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 13,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 8,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 9,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 14,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 10,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 5,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 1,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 7,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 4,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 9,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-05",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 20,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 9,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 15,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 7,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 15,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 10,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 5,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 5,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 8,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 10,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 19,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 15,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 8,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 9,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 14,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 5,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 23,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 12,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 14,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 6,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 7,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 12,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 6,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 4,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 3,
+      "mois": "2025-06",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 12,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 10,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 8,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 4,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 5,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 3,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-07",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 18,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 12,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 15,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 10,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 9,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 4,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 3,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 4,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 10,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 8,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 10,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 8,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 12,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 3,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 7,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 5,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 4,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 2,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-07",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 7,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 8,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 11,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 23,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 3,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 6,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 13,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 14,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 8,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 10,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 3,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 4,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 10,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 7,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 4,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 13,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 4,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 10,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 8,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 6,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 3,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 5,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-08",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 18,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 13,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 14,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 10,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 7,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 10,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 7,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 2,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 7,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 4,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-09",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 18,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 10,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 23,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 7,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 12,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 9,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 9,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 12,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 11,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 6,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 13,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 5,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 11,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 9,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 8,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 9,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 8,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-09",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 14,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 14,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 15,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 13,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 6,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 13,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 7,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 7,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 8,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 11,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 3,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 8,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 12,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 10,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 15,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 8,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 13,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 5,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 7,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 6,
+      "mois": "2025-10",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 10,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 11,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 10,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 11,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 11,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 11,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 8,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 6,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-10",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 23,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 7,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 15,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 14,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 13,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 10,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 5,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 14,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 8,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 3,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 9,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 11,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 5,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 5,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 15,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 5,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 3,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 9,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 7,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 12,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 3,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "mobile",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 13,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 7,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 8,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 10,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 8,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 14,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 5,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 6,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 1,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 4,
+      "mois": "2025-11",
+      "canal": "web",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 16,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 13,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 15,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 12,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 20,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 7,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 9,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 6,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 2,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 7,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 4,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "boutique",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 19,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 14,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 8,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 16,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 10,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 10,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 21,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 9,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 4,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 4,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 5,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 5,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Smartphone",
+      "quantite": 2,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P019"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "mobile",
+      "produit_id": "P020"
+    },
+    {
+      "nom": "Câble USB-C",
+      "quantite": 11,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P001"
+    },
+    {
+      "nom": "Souris sans fil",
+      "quantite": 14,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P002"
+    },
+    {
+      "nom": "Écouteurs",
+      "quantite": 12,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P003"
+    },
+    {
+      "nom": "Chargeur rapide",
+      "quantite": 12,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P004"
+    },
+    {
+      "nom": "Clé USB 64 Go",
+      "quantite": 12,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P005"
+    },
+    {
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P006"
+    },
+    {
+      "nom": "Clavier compact",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P007"
+    },
+    {
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P008"
+    },
+    {
+      "nom": "Carte mémoire",
+      "quantite": 10,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P009"
+    },
+    {
+      "nom": "Sac à dos",
+      "quantite": 5,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P010"
+    },
+    {
+      "nom": "Support PC",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P011"
+    },
+    {
+      "nom": "Casque audio",
+      "quantite": 6,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P012"
+    },
+    {
+      "nom": "Enceinte Bluetooth",
+      "quantite": 11,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P013"
+    },
+    {
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P014"
+    },
+    {
+      "nom": "Laptop",
+      "quantite": 2,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P015"
+    },
+    {
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P016"
+    },
+    {
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P017"
+    },
+    {
+      "nom": "Tablette",
+      "quantite": 1,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P018"
+    },
+    {
+      "nom": "Écran 24 pouces",
+      "quantite": 2,
+      "mois": "2025-12",
+      "canal": "web",
+      "produit_id": "P020"
+    }
+  ]
+}

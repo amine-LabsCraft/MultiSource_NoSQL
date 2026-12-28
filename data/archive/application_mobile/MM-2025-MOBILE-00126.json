@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00126",
+  "client_id": "C0691",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-09-25T17:16:09+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "60 rue du Parc",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00091",
+  "client_id": "C0239",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-01-08T11:34:34+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "66 rue du Parc",
+    "ville": "Rabat"
+  }
+}

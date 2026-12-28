@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00297",
+  "client_id": "C0375",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-07-14T20:18:06+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

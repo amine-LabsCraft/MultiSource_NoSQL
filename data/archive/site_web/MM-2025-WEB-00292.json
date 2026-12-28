@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00292",
+  "client_id": "C0553",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    }
+  ],
+  "date_commande": "2025-08-28T19:02:59+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "75 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

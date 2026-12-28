@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00002",
+  "client_id": "C0682",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 4,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-02-04T13:45:25+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "41 rue des Oliviers",
+    "ville": "Rabat"
+  }
+}

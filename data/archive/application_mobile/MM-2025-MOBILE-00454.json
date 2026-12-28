@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00454",
+  "client_id": "C0359",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-10-24T09:43:14+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "136 rue du Parc",
+    "ville": "Tanger"
+  }
+}

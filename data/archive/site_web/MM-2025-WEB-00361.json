@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00361",
+  "client_id": "C0388",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-08-10T17:53:43+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "110 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00349",
+  "client_id": "C0621",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-05-17T19:59:03+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "49 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

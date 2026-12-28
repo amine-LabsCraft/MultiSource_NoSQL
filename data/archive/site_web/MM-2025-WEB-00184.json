@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00184",
+  "client_id": "C0100",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-02-08T11:02:07+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "80 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

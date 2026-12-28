@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00176",
+  "client_id": "C0148",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-10-30T16:24:04+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "146 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

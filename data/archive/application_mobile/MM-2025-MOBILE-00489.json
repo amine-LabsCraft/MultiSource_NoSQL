@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00489",
+  "client_id": "C0525",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 4,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-02-13T13:05:02+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "49 rue du Parc",
+    "ville": "Agadir"
+  }
+}

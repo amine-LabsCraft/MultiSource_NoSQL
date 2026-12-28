@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00043",
+  "client_id": "C0676",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-03-23T14:07:20+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "100 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00201",
+  "client_id": "C0617",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-07-03T14:04:48+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "116 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

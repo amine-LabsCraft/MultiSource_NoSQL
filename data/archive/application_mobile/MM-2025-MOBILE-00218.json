@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00218",
+  "client_id": "C0249",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 3,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-11-18T11:59:07+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "54 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

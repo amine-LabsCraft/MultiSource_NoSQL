@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00050",
+  "client_id": "C0749",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-03-27T09:39:26+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "140 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

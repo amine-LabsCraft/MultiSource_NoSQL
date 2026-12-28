@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00081",
+  "client_id": "C0064",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-11-21T17:14:34+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "70 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

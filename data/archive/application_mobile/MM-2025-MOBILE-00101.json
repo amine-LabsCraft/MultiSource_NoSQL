@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00101",
+  "client_id": "C0048",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-08-01T17:43:08+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "39 rue des Oliviers",
+    "ville": "Agadir"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00030",
+  "client_id": "C0722",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-07-12T10:14:34+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "44 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

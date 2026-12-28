@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00038",
+  "client_id": "C0383",
+  "produits": [
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    }
+  ],
+  "date_commande": "2025-06-26T19:25:31+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "102 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00004",
+  "client_id": "C0595",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-08-13T10:59:36+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

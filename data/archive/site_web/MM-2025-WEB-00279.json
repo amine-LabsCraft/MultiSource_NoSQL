@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00279",
+  "client_id": "C0315",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-10-20T18:05:41+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "151 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

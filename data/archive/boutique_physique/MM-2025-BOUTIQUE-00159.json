@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00159",
+  "client_id": "C0152",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 4,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-09-24T09:56:05+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

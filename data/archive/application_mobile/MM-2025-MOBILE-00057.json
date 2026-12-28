@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00057",
+  "client_id": "C0460",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 4,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-08-31T14:57:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "59 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

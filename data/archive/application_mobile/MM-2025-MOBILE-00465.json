@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00465",
+  "client_id": "C0163",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-01-26T09:51:24+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "108 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

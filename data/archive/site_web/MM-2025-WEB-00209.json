@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00209",
+  "client_id": "C0133",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-08-27T12:24:00+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "128 rue du Parc",
+    "ville": "Rabat"
+  }
+}

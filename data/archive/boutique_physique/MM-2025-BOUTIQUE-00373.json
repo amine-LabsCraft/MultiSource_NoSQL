@@ -1,0 +1,33 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00373",
+  "client_id": "C0484",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-05-02T11:16:15+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

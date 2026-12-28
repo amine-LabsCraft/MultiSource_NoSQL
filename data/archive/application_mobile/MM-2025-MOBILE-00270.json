@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00270",
+  "client_id": "C0684",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-05-05T14:21:35+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "45 rue du Parc",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00190",
+  "client_id": "C0094",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-01-17T09:49:40+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "95 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00372",
+  "client_id": "C0553",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 4,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-08T11:08:17+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "23 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

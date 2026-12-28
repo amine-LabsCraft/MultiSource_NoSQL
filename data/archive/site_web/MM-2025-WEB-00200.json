@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00200",
+  "client_id": "C0091",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-02-25T10:58:31+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "94 rue du Parc",
+    "ville": "Rabat"
+  }
+}

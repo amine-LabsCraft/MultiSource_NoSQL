@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00341",
+  "client_id": "C0041",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-07-19T11:31:15+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "68 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00340",
+  "client_id": "C0508",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-07-12T14:12:00+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

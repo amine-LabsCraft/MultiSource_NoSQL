@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00034",
+  "client_id": "C0471",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-04-17T18:21:15+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "147 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

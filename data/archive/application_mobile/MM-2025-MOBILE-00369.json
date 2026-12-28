@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00369",
+  "client_id": "C0240",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-11-23T13:58:44+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "65 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

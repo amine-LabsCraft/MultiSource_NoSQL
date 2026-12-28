@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00125",
+  "client_id": "C0310",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-02-23T14:45:51+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "12 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

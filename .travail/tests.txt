@@ -1,0 +1,21 @@
+2026-12-28T21:02:12+01:00 | MM-web-2c1db7f638484208b3d96a14550465bb.json
+2026-12-28T21:02:12+01:00 | MM-mobile-66222aefd5794617899e41cd6f5dbdb0.json
+2026-12-28T21:02:12+01:00 | MM-boutique-2d10477cb1fd48d59d77f0f7e6088613.json
+2026-12-28T21:02:16+01:00 | MM-mobile-ba4846f34dc14b3d9b07b51765e67d6f.json
+2026-12-28T21:02:16+01:00 | MM-web-6111e083d7dc4432b219e38a339b3680.json
+2026-12-28T21:02:16+01:00 | MM-boutique-4a3c5dff6e6149d597ba747a36224529.json
+2026-12-28T21:02:19+01:00 | MM-web-75b53e19771545a39a69a67d5291dde9.json
+2026-12-28T21:02:19+01:00 | MM-boutique-e49dc8f342e440f9963a97a9459bf1d4.json
+2026-12-28T21:02:20+01:00 | MM-mobile-568fe8cb4f6d417693a798fad4131e33.json
+test_flux_reel (test_projet.Integration.test_flux_reel) ... ok
+test_panne_mongo (test_projet.Integration.test_panne_mongo) ... ok
+test_rapports (test_projet.Integration.test_rapports) ... ok
+test_reprise_et_rejets (test_projet.Integration.test_reprise_et_rejets) ... corrompu.json | Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+t1.json | Identifiant déjà utilisé avec un contenu différent
+ok
+test_validation_des_canaux (test_projet.Integration.test_validation_des_canaux) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.639s
+
+OK

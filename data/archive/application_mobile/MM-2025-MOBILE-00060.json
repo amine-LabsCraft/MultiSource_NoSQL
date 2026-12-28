@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00060",
+  "client_id": "C0009",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-08-24T13:34:37+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "129 rue du Parc",
+    "ville": "Agadir"
+  }
+}

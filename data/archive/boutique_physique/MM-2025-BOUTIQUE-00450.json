@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00450",
+  "client_id": "C0292",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-01-30T12:47:54+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

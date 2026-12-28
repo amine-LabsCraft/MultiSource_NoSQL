@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00311",
+  "client_id": "C0634",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-10-23T10:40:08+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "37 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

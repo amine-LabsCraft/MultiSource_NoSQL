@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00198",
+  "client_id": "C0170",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 3,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-07-05T16:27:23+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "23 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

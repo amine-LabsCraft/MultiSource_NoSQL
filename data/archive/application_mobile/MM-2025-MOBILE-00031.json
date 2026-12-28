@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00031",
+  "client_id": "C0688",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-05T15:53:46+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "138 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

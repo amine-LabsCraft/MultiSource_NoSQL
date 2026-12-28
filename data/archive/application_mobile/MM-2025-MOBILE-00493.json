@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00493",
+  "client_id": "C0642",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 3,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-09-11T12:43:34+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "151 rue du Parc",
+    "ville": "Fès"
+  }
+}

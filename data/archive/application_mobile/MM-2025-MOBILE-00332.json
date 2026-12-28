@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00332",
+  "client_id": "C0176",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-10-02T10:59:46+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "21 rue du Parc",
+    "ville": "Tanger"
+  }
+}

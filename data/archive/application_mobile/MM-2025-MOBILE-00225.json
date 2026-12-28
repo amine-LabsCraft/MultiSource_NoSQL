@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00225",
+  "client_id": "C0511",
+  "produits": [
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-06-24T19:40:00+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "13 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

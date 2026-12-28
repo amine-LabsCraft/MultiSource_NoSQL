@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00402",
+  "client_id": "C0182",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-01-07T16:46:17+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "17 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

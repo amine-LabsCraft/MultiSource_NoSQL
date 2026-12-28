@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00165",
+  "client_id": "C0198",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-07-21T20:45:32+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "92 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

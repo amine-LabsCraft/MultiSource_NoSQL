@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00025",
+  "client_id": "C0086",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-02-21T19:29:38+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00406",
+  "client_id": "C0718",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-04-10T16:13:55+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "36 rue du Parc",
+    "ville": "Agadir"
+  }
+}

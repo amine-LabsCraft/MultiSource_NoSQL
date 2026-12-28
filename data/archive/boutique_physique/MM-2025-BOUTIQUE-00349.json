@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00349",
+  "client_id": "C0253",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-02-27T16:31:49+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

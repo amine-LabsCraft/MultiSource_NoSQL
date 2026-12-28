@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00354",
+  "client_id": "C0541",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-02-17T12:53:35+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "78 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

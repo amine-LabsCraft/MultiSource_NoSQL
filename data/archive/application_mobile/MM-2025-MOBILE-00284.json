@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00284",
+  "client_id": "C0193",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-06-25T17:53:34+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "58 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

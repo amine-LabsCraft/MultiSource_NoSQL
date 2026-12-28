@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00443",
+  "client_id": "C0022",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-09-09T18:56:44+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "110 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

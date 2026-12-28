@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00040",
+  "client_id": "C0377",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 3,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-07-27T16:57:40+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "77 rue du Parc",
+    "ville": "Rabat"
+  }
+}

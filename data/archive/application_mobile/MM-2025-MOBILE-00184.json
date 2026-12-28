@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00184",
+  "client_id": "C0423",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-27T16:01:14+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "133 rue des Oliviers",
+    "ville": "Agadir"
+  }
+}

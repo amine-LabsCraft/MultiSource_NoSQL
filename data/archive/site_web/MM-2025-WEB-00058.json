@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00058",
+  "client_id": "C0730",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-09-15T15:50:06+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "120 rue du Parc",
+    "ville": "Rabat"
+  }
+}

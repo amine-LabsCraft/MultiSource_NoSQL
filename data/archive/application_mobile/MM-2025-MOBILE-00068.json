@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00068",
+  "client_id": "C0399",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-09-11T11:21:57+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "64 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00359",
+  "client_id": "C0696",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-05-30T16:42:47+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "149 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

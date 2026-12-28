@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00344",
+  "client_id": "C0379",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 3,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-09-06T19:23:52+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "25 rue du Parc",
+    "ville": "Rabat"
+  }
+}

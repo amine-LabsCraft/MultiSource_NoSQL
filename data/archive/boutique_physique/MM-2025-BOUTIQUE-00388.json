@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00388",
+  "client_id": "C0069",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 4,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-03-07T12:26:39+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

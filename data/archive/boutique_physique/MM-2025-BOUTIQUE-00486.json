@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00486",
+  "client_id": "C0462",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 4,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-10-18T12:37:14+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

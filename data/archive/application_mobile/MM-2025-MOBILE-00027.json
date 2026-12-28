@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00027",
+  "client_id": "C0314",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 4,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-02-08T19:42:31+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "140 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

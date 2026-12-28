@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00120",
+  "client_id": "C0387",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-03-09T20:27:06+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "131 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

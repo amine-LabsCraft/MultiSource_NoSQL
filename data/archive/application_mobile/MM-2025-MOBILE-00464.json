@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00464",
+  "client_id": "C0157",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-01-24T13:18:19+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "133 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00377",
+  "client_id": "C0029",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-09-25T15:36:23+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "88 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

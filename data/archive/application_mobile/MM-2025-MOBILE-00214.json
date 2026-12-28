@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00214",
+  "client_id": "C0595",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-08-31T16:08:06+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "129 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

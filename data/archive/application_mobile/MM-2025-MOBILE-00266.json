@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00266",
+  "client_id": "C0439",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 3,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-05-22T10:39:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "13 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

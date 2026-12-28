@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00357",
+  "client_id": "C0649",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 3,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-08T18:49:08+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "153 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

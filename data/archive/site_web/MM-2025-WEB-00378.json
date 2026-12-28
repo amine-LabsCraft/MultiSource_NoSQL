@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00378",
+  "client_id": "C0044",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-04-26T17:05:53+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "48 rue des Oliviers",
+    "ville": "Fès"
+  }
+}

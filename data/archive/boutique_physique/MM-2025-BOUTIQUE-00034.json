@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00034",
+  "client_id": "C0384",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-21T09:24:04+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

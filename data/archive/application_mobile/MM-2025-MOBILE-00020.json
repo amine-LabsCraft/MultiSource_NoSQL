@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00020",
+  "client_id": "C0046",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-01-18T18:47:54+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "45 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

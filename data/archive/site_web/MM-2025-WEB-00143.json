@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00143",
+  "client_id": "C0252",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-01-10T15:35:40+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "47 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

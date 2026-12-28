@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00053",
+  "client_id": "C0547",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-12-06T15:45:37+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "108 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

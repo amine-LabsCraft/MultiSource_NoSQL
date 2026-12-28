@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00028",
+  "client_id": "C0076",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 4,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-11-27T20:40:52+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "12 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "$match": {
+      "statut_commande": "payée"
+    }
+  },
+  {
+    "$unwind": "$produits"
+  },
+  {
+    "$group": {
+      "_id": "$produits.produit_id",
+      "nom": {
+        "$first": "$produits.nom"
+      },
+      "quantite": {
+        "$sum": "$produits.quantite"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "quantite": -1,
+      "_id": 1
+    }
+  },
+  {
+    "$limit": 10
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "produit_id": "$_id",
+      "nom": 1,
+      "quantite": 1
+    }
+  }
+]

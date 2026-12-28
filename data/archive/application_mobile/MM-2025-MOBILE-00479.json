@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00479",
+  "client_id": "C0709",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-02-14T16:57:16+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "73 rue du Parc",
+    "ville": "Agadir"
+  }
+}

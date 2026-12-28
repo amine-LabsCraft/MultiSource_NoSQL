@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00125",
+  "client_id": "C0240",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-24T18:09:07+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

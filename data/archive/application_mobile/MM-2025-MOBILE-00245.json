@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00245",
+  "client_id": "C0321",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-12-04T17:09:45+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "116 rue du Parc",
+    "ville": "Rabat"
+  }
+}

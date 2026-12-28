@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00330",
+  "client_id": "C0060",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-08-29T14:09:02+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "20 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00079",
+  "client_id": "C0252",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-03-25T14:33:48+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00303",
+  "client_id": "C0266",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-07-21T12:40:45+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "56 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

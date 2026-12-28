@@ -1,0 +1,33 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00292",
+  "client_id": "C0633",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-02-28T10:09:24+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

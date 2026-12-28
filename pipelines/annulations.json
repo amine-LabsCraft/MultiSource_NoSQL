@@ -1,0 +1,53 @@
+[
+  {
+    "$group": {
+      "_id": "$canal",
+      "commandes": {
+        "$sum": 1
+      },
+      "annulees": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$statut_commande",
+                "annulée"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "canal": "$_id",
+      "commandes": 1,
+      "annulees": 1,
+      "taux_pct": {
+        "$round": [
+          {
+            "$multiply": [
+              {
+                "$divide": [
+                  "$annulees",
+                  "$commandes"
+                ]
+              },
+              100
+            ]
+          },
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "canal": 1
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00416",
+  "client_id": "C0701",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-11-01T13:57:57+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "2 rue des Oliviers",
+    "ville": "Tanger"
+  }
+}

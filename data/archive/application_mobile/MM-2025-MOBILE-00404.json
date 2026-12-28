@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00404",
+  "client_id": "C0323",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-04-14T14:23:54+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "134 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

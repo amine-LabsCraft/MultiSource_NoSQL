@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00365",
+  "client_id": "C0264",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-12-19T14:39:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "26 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

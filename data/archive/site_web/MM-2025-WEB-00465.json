@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00465",
+  "client_id": "C0454",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-29T18:11:16+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "154 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

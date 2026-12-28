@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00064",
+  "client_id": "C0073",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-10-12T09:10:24+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

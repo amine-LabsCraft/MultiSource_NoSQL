@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00128",
+  "client_id": "C0557",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-01-21T15:49:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "53 rue du Parc",
+    "ville": "Fès"
+  }
+}

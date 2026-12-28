@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00089",
+  "client_id": "C0027",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-07-31T17:54:27+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "146 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

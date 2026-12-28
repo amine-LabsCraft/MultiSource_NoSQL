@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00305",
+  "client_id": "C0058",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-10-09T10:19:11+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "46 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

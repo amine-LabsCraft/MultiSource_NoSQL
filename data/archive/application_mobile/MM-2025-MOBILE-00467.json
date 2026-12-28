@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00467",
+  "client_id": "C0167",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-13T20:00:04+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "1 rue du Parc",
+    "ville": "Tanger"
+  }
+}

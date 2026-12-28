@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00098",
+  "client_id": "C0493",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    }
+  ],
+  "date_commande": "2025-10-29T17:50:09+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "84 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00309",
+  "client_id": "C0449",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-03T14:29:44+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "89 rue du Parc",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00410",
+  "client_id": "C0642",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-08-19T19:46:57+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "43 rue des Oliviers",
+    "ville": "Rabat"
+  }
+}

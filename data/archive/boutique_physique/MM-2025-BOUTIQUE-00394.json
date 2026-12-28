@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00394",
+  "client_id": "C0735",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-10-25T19:36:39+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

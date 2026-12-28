@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00275",
+  "client_id": "C0371",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-02-27T15:37:16+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "5 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

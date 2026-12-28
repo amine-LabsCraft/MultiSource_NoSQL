@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00031",
+  "client_id": "C0142",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-01-06T13:55:34+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "45 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

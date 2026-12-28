@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00067",
+  "client_id": "C0137",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-09-12T17:53:44+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

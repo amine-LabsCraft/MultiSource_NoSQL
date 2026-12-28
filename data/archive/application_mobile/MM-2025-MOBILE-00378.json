@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00378",
+  "client_id": "C0623",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-10-03T18:01:35+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "4 rue du Parc",
+    "ville": "Agadir"
+  }
+}

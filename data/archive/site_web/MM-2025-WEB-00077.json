@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00077",
+  "client_id": "C0208",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-05-10T17:08:13+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "21 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

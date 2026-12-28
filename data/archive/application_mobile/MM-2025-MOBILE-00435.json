@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00435",
+  "client_id": "C0194",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-02-22T18:27:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "18 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

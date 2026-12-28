@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00272",
+  "client_id": "C0086",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-09-23T09:37:05+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "48 rue des Oliviers",
+    "ville": "Rabat"
+  }
+}

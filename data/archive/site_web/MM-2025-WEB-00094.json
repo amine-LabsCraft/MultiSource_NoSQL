@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00094",
+  "client_id": "C0594",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-05-07T20:58:28+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "62 rue du Parc",
+    "ville": "Agadir"
+  }
+}

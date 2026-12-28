@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00299",
+  "client_id": "C0502",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-04-03T13:50:37+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00253",
+  "client_id": "C0302",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-07-18T12:34:17+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "92 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

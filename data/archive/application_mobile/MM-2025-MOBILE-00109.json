@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00109",
+  "client_id": "C0746",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-10-02T10:56:57+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "128 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

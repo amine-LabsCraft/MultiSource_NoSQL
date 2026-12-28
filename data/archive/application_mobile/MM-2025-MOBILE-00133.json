@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00133",
+  "client_id": "C0627",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-08-16T16:15:36+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "75 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

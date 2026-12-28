@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00078",
+  "client_id": "C0139",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-10-30T10:30:53+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

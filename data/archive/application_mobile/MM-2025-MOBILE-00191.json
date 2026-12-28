@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00191",
+  "client_id": "C0705",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-02-06T09:55:35+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "64 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

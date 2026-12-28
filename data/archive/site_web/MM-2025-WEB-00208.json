@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-WEB-00208",
+  "client_id": "C0321",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 3,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-09-27T09:16:45+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "20 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

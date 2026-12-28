@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00148",
+  "client_id": "C0555",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 3,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-11-16T14:56:19+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "71 avenue Hassan II",
+    "ville": "Casablanca"
+  }
+}

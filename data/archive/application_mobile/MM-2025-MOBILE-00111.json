@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00111",
+  "client_id": "C0701",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 4,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-03-18T12:54:43+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "120 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

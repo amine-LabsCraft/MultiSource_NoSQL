@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00048",
+  "client_id": "C0091",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-07-28T15:53:07+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "70 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

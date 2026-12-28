@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00337",
+  "client_id": "C0216",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-07-22T13:22:06+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "130 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

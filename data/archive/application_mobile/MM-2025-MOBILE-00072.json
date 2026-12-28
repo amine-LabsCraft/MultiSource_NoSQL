@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00072",
+  "client_id": "C0055",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-10-10T15:55:46+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "128 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

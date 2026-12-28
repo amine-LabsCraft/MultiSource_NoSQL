@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00146",
+  "client_id": "C0408",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 3,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-01-26T09:48:52+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "41 rue du Parc",
+    "ville": "Tanger"
+  }
+}

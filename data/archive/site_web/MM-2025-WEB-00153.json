@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00153",
+  "client_id": "C0507",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-11-11T16:59:50+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "119 rue du Parc",
+    "ville": "Agadir"
+  }
+}

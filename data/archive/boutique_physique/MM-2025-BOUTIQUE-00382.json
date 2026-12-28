@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00382",
+  "client_id": "C0012",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-15T10:25:04+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00315",
+  "client_id": "C0173",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-02-14T16:21:05+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "22 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

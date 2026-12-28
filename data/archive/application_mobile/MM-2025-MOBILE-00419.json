@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00419",
+  "client_id": "C0034",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-05-06T13:57:30+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "33 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

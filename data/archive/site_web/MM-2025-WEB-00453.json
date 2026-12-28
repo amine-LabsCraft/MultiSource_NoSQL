@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00453",
+  "client_id": "C0031",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-03-23T09:10:56+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "96 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

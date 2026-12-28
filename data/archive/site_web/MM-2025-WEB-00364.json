@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00364",
+  "client_id": "C0288",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-06-27T19:09:35+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "120 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00102",
+  "client_id": "C0052",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-10-27T09:08:47+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "11 rue du Parc",
+    "ville": "Agadir"
+  }
+}

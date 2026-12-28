@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00073",
+  "client_id": "C0273",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-02-28T10:33:21+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

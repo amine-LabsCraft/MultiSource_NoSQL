@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00424",
+  "client_id": "C0748",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-08-17T14:51:47+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "145 rue du Parc",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00422",
+  "client_id": "C0222",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-11-16T17:43:56+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

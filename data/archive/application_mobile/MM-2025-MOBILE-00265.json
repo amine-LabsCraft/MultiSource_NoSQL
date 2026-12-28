@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00265",
+  "client_id": "C0080",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-12-30T16:56:16+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "17 avenue Hassan II",
+    "ville": "Rabat"
+  }
+}

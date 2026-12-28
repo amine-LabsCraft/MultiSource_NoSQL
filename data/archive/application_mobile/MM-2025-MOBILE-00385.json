@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00385",
+  "client_id": "C0291",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-03-06T13:10:16+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "18 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

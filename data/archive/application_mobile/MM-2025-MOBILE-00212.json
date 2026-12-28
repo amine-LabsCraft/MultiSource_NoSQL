@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00212",
+  "client_id": "C0367",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-06-17T12:52:50+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "134 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

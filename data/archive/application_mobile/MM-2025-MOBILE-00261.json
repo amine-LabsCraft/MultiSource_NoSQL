@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00261",
+  "client_id": "C0224",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-08-30T20:38:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "118 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

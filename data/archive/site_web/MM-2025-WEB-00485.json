@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00485",
+  "client_id": "C0389",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 3,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-02-03T10:43:59+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "154 rue du Parc",
+    "ville": "Agadir"
+  }
+}

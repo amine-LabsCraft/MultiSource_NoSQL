@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00363",
+  "client_id": "C0382",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-01-01T10:43:38+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

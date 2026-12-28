@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00297",
+  "client_id": "C0692",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-03-10T17:43:15+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "25 rue du Parc",
+    "ville": "Fès"
+  }
+}

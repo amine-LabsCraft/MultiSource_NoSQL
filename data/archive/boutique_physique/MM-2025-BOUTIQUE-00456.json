@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00456",
+  "client_id": "C0474",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-09-16T10:40:52+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

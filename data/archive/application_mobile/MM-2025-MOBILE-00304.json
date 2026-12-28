@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00304",
+  "client_id": "C0298",
+  "produits": [
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-11-19T18:15:11+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "71 avenue Hassan II",
+    "ville": "Casablanca"
+  }
+}

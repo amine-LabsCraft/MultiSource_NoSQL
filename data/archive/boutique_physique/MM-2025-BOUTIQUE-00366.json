@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00366",
+  "client_id": "C0532",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-09-12T20:58:56+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

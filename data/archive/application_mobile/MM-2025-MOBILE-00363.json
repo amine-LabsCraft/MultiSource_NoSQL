@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00363",
+  "client_id": "C0624",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 3,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-01-24T13:59:29+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "25 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

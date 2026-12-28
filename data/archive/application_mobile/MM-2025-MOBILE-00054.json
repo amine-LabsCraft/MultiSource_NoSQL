@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00054",
+  "client_id": "C0021",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 4,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-27T16:05:43+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "54 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

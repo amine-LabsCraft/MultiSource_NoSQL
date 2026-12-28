@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00308",
+  "client_id": "C0393",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-08-04T20:06:57+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "121 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

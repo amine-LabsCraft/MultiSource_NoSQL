@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00486",
+  "client_id": "C0298",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 3,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-10-02T13:05:50+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "109 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

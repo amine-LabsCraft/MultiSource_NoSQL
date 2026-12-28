@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00397",
+  "client_id": "C0357",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-09-06T14:18:13+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "86 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

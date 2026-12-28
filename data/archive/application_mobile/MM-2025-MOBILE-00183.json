@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00183",
+  "client_id": "C0560",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-05-02T15:59:07+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "159 rue du Parc",
+    "ville": "Fès"
+  }
+}

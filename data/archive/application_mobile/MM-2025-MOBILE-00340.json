@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00340",
+  "client_id": "C0140",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 4,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-04-07T17:21:22+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "102 avenue Hassan II",
+    "ville": "Casablanca"
+  }
+}

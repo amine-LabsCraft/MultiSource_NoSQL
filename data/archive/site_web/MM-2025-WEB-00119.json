@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00119",
+  "client_id": "C0016",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-03-26T15:03:17+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "39 rue du Parc",
+    "ville": "Tanger"
+  }
+}

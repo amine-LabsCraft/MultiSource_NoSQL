@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00336",
+  "client_id": "C0137",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-08-30T11:59:15+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "41 rue du Parc",
+    "ville": "Tanger"
+  }
+}

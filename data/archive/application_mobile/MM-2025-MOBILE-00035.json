@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00035",
+  "client_id": "C0431",
+  "produits": [
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-03-20T16:11:39+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "43 rue du Parc",
+    "ville": "Tanger"
+  }
+}

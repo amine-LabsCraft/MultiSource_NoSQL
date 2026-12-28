@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00363",
+  "client_id": "C0513",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-09-27T18:08:53+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "133 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

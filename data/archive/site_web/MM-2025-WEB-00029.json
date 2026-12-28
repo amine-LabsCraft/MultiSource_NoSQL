@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00029",
+  "client_id": "C0747",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-07-26T17:39:33+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "153 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

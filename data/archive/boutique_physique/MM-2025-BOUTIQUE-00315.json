@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00315",
+  "client_id": "C0295",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-05-31T13:09:48+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

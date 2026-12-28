@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00301",
+  "client_id": "C0054",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    }
+  ],
+  "date_commande": "2025-03-06T13:24:50+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "6 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

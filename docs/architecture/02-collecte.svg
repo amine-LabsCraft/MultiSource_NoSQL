@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 616" width="1120" height="616" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Que devient chaque fichier JSON ?</title>
+<desc id="description">Le collecteur vérifie le contenu, puis tente une insertion. Un fichier invalide ou un identifiant en conflit part en rejet. Une nouvelle commande ou un doublon identique est archivé. Une panne laisse le fichier en attente.</desc>
+<defs>
+<marker id="tip526E86" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#526E86"/></marker>
+<marker id="tip007663" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#007663"/></marker>
+<marker id="tipA82F45" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#A82F45"/></marker>
+<marker id="tip335BCB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#335BCB"/></marker>
+<marker id="tipB54A16" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#B54A16"/></marker>
+<marker id="tip6946AA" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#6946AA"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="614" rx="18" fill="#F3F7FB" stroke="#D2DFE9" stroke-width="1.5" /><g id="entete">
+<path d="M1 74V19Q1 1 19 1H1101Q1119 1 1119 19V74Z" fill="#0E253D"/>
+<g transform="translate(26 20) scale(1)"><path d="M4 11h24v18H4z M10 13v-3a6 6 0 0 1 12 0v3 M11 23v-2 M16 23v-5 M21 23v-8" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="77" y="47" font-size="26" font-weight="650" fill="#FFFFFF" text-anchor="start">Que devient chaque fichier JSON ?</text>
+<text x="1090" y="45" font-size="18" font-weight="600" fill="#81EDCE" text-anchor="end">MultiMarket   /   02</text>
+</g>
+<g id="source">
+<rect x="24" y="107" width="271" height="96" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<g transform="translate(44 127) scale(1)"><path d="M3 25V7q0-2 2-2h7l4 4h11v4M3 25l4-12h23l-4 13H3z" fill="none" stroke="#335BCB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="90" y="151" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Fichier prêt</text>
+<text x="45" y="182" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">data/sources/*/*.json</text>
+</g>
+<path d="M295 155H379" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<g id="validation">
+<rect x="382" y="107" width="312" height="96" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<g transform="translate(404 126) scale(1)"><path d="M3 4h26L19 16v9l-6 4V16z M22 22l3 3 5-7" fill="none" stroke="#007663" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="451" y="151" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Validation</text>
+<text x="404" y="182" font-size="18" font-weight="400" fill="#455F77" text-anchor="start">Format et règles métier</text>
+</g>
+<path d="M694 155H788" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<text x="740" y="141" font-size="16" font-weight="650" fill="#007663" text-anchor="middle">Valide</text>
+<g id="insertion">
+<rect x="791" y="107" width="305" height="96" rx="14" fill="#0E253D" stroke="#0E253D" stroke-width="1.5" />
+<g transform="translate(811 126) scale(1)"><path d="M4 7a12 4 0 1 0 24 0a12 4 0 1 0-24 0v18a12 4 0 0 0 24 0V7 M4 16a12 4 0 0 0 24 0" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="859" y="151" font-size="20" font-weight="650" fill="#FFFFFF" text-anchor="start">Insertion</text>
+<text x="812" y="182" font-size="18" font-weight="400" fill="#FFFFFF" text-anchor="start">Index unique sur order_id</text>
+</g>
+<g id="erreur-json">
+<path d="M468 203V245Q468 257 456 257H162V470" fill="none" stroke="#A82F45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tipA82F45)" />
+<text x="306" y="244" font-size="17" font-weight="600" fill="#A82F45" text-anchor="middle">Fichier invalide</text>
+</g>
+<g id="doublon">
+<path d="M852 203V307H701" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<text x="778" y="291" font-size="16" font-weight="600" fill="#455F77" text-anchor="middle">ID déjà présent</text>
+<rect x="347" y="274" width="350" height="86" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<text x="522" y="309" font-size="20" font-weight="650" fill="#0E253D" text-anchor="middle">Même contenu après</text>
+<text x="522" y="335" font-size="20" font-weight="650" fill="#0E253D" text-anchor="middle">normalisation ?</text>
+<path d="M347 317H165" fill="none" stroke="#A82F45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tipA82F45)" />
+<text x="259" y="304" font-size="17" font-weight="600" fill="#A82F45" text-anchor="middle">Non</text>
+<circle cx="162" cy="317" r="5" fill="#A82F45"/>
+<path d="M522 360V470" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<text x="550" y="413" font-size="17" font-weight="600" fill="#007663" text-anchor="middle">Oui</text>
+</g>
+<g id="succes">
+<path d="M929 203V394Q929 410 913 410H674V470" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<text x="796" y="396" font-size="17" font-weight="600" fill="#007663" text-anchor="middle">Nouvelle commande</text>
+<path d="M674 445V444" fill="none" stroke="#007663" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="indisponible">
+<path d="M1033 203V470" fill="none" stroke="#B54A16" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tipB54A16)" stroke-dasharray="6 7"/>
+<text x="981" y="245" font-size="17" font-weight="600" fill="#B54A16" text-anchor="middle">Panne</text>
+</g>
+<g id="rejet">
+<rect x="24" y="473" width="285" height="117" rx="14" fill="#FFF0F3" stroke="#E8BDC6" stroke-width="1.5" />
+<g transform="translate(42 494) scale(1)"><path d="M16 3L2 28h28z M16 12v7 M16 23v.2" fill="none" stroke="#A82F45" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="519" font-size="21" font-weight="650" fill="#A82F45" text-anchor="start">Rejet</text>
+<text x="45" y="549" font-size="17" font-weight="400" fill="#A82F45" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">data/rejets/</text>
+<text x="45" y="575" font-size="17" font-weight="400" fill="#455F77" text-anchor="start">Original et motif en .txt</text>
+</g>
+<g id="archive">
+<rect x="336" y="473" width="377" height="117" rx="14" fill="#E3F7F0" stroke="#AFDECC" stroke-width="1.5" />
+<g transform="translate(356 494) scale(1)"><path d="M3 5h26v6H3z M5 11v17h22V11 M13 17h6" fill="none" stroke="#007663" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="402" y="519" font-size="21" font-weight="650" fill="#007663" text-anchor="start">Archivage</text>
+<text x="357" y="549" font-size="17" font-weight="400" fill="#007663" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">data/archive/</text>
+<text x="357" y="575" font-size="17" font-weight="400" fill="#455F77" text-anchor="start">Une seule insertion par identifiant</text>
+</g>
+<g id="reprise">
+<rect x="740" y="473" width="356" height="117" rx="14" fill="#FFF4E9" stroke="#F0CCA7" stroke-width="1.5" />
+<g transform="translate(762 494) scale(1)"><path d="M3 15a13 13 0 0 1 22-8l3 3M28 3v7h-7 M29 17a13 13 0 0 1-22 8l-3-3 M4 29v-7h7" fill="none" stroke="#B54A16" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="808" y="519" font-size="21" font-weight="650" fill="#B54A16" text-anchor="start">Nouvel essai</text>
+<text x="762" y="549" font-size="17" font-weight="400" fill="#455F77" text-anchor="start">Le fichier reste dans la source</text>
+<text x="762" y="575" font-size="17" font-weight="400" fill="#455F77" text-anchor="start">pour le passage suivant.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00453",
+  "client_id": "C0153",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-08-31T13:23:53+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "131 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

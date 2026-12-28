@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00254",
+  "client_id": "C0191",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 3,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-02-23T17:14:39+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "127 rue du Parc",
+    "ville": "Rabat"
+  }
+}

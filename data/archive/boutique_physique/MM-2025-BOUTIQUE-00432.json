@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00432",
+  "client_id": "C0253",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-03-20T12:18:30+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

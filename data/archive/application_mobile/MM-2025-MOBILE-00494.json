@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00494",
+  "client_id": "C0314",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 2,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-09-28T11:50:16+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "130 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

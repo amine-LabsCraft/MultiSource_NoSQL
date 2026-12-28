@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00138",
+  "client_id": "C0529",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-01-08T14:15:04+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "104 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

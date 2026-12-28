@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00365",
+  "client_id": "C0175",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-05-19T12:06:46+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

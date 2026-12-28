@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00186",
+  "client_id": "C0443",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-06-19T14:28:51+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "89 avenue Hassan II",
+    "ville": "Casablanca"
+  }
+}

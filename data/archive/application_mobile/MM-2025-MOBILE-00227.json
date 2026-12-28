@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00227",
+  "client_id": "C0575",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-10-28T20:39:29+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "91 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

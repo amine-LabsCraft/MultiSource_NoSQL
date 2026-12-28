@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00478",
+  "client_id": "C0218",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-10-30T15:37:02+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "25 rue du Parc",
+    "ville": "Rabat"
+  }
+}

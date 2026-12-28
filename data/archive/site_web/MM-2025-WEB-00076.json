@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00076",
+  "client_id": "C0046",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-09-24T09:19:59+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "82 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

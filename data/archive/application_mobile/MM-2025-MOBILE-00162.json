@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00162",
+  "client_id": "C0531",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-08-02T11:07:00+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "13 rue du Parc",
+    "ville": "Agadir"
+  }
+}

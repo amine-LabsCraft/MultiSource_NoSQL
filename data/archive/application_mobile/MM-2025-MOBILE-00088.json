@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00088",
+  "client_id": "C0112",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-11-28T09:19:21+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "72 rue des Oliviers",
+    "ville": "Marrakech"
+  }
+}

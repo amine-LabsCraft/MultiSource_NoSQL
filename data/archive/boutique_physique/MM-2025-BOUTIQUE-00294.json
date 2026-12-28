@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00294",
+  "client_id": "C0525",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-07-15T15:17:19+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

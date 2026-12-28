@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00474",
+  "client_id": "C0621",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-12-09T20:35:09+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

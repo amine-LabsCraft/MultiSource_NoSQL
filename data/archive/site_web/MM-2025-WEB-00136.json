@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00136",
+  "client_id": "C0166",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-08-08T09:30:35+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "110 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

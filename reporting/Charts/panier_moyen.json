@@ -1,0 +1,20 @@
+[
+  {
+    "payees": 485,
+    "ca_mad": 541252.8,
+    "canal": "boutique",
+    "panier_mad": 1115.99
+  },
+  {
+    "payees": 435,
+    "ca_mad": 498550.4,
+    "canal": "mobile",
+    "panier_mad": 1146.09
+  },
+  {
+    "payees": 444,
+    "ca_mad": 615702.4,
+    "canal": "web",
+    "panier_mad": 1386.72
+  }
+]

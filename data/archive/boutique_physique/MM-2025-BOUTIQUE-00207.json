@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00207",
+  "client_id": "C0434",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-11-28T16:01:04+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

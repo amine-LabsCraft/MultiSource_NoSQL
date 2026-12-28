@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00045",
+  "client_id": "C0623",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-01-23T11:35:01+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "60 rue du Parc",
+    "ville": "Tanger"
+  }
+}

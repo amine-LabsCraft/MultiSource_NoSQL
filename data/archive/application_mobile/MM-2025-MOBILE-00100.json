@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00100",
+  "client_id": "C0411",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-10-05T18:59:17+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "115 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

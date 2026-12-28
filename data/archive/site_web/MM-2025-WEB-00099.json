@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00099",
+  "client_id": "C0728",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-03-12T14:42:38+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "64 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

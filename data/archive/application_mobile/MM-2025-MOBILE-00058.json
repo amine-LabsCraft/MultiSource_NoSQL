@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00058",
+  "client_id": "C0511",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-03-09T20:21:17+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "50 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

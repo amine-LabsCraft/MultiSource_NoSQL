@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00306",
+  "client_id": "C0685",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-12-14T17:44:33+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

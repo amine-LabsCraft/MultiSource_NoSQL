@@ -1,0 +1,59 @@
+[
+  {
+    "$match": {
+      "statut_commande": "payée"
+    }
+  },
+  {
+    "$project": {
+      "canal": 1,
+      "montant": {
+        "$sum": {
+          "$map": {
+            "input": "$produits",
+            "as": "p",
+            "in": {
+              "$multiply": [
+                "$$p.quantite",
+                "$$p.prix_unitaire"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$canal",
+      "payees": {
+        "$sum": 1
+      },
+      "ca_mad": {
+        "$sum": "$montant"
+      },
+      "moyenne": {
+        "$avg": "$montant"
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "canal": "$_id",
+      "payees": 1,
+      "ca_mad": 1,
+      "panier_mad": {
+        "$round": [
+          "$moyenne",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "canal": 1
+    }
+  }
+]

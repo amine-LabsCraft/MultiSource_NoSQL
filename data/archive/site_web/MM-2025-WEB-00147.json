@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-WEB-00147",
+  "client_id": "C0406",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 3,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-12-04T16:22:38+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "61 rue du Parc",
+    "ville": "Agadir"
+  }
+}

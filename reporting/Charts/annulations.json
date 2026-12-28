@@ -1,0 +1,20 @@
+[
+  {
+    "commandes": 500,
+    "annulees": 15,
+    "canal": "boutique",
+    "taux_pct": 3.0
+  },
+  {
+    "commandes": 500,
+    "annulees": 65,
+    "canal": "mobile",
+    "taux_pct": 13.0
+  },
+  {
+    "commandes": 500,
+    "annulees": 56,
+    "canal": "web",
+    "taux_pct": 11.2
+  }
+]

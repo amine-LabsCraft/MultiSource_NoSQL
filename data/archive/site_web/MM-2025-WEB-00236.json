@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00236",
+  "client_id": "C0691",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-11-19T12:08:42+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "110 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

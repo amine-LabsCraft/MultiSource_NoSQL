@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00166",
+  "client_id": "C0117",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-01-26T11:49:35+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

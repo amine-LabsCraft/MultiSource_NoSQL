@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00499",
+  "client_id": "C0575",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-07-01T12:57:00+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "101 rue du Parc",
+    "ville": "Agadir"
+  }
+}

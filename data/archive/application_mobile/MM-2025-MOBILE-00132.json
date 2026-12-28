@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00132",
+  "client_id": "C0699",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-24T14:21:16+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "106 rue du Parc",
+    "ville": "Rabat"
+  }
+}

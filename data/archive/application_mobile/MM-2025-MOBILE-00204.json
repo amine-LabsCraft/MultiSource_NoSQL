@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00204",
+  "client_id": "C0248",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 2,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-06-02T11:09:30+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "107 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

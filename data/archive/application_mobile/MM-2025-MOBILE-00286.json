@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00286",
+  "client_id": "C0490",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-07-16T09:33:51+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "97 rue du Parc",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00109",
+  "client_id": "C0461",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-12-10T17:01:37+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "34 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

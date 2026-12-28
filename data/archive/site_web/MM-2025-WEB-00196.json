@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00196",
+  "client_id": "C0210",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-09-23T12:03:53+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "59 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

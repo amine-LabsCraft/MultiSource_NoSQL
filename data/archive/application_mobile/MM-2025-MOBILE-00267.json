@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00267",
+  "client_id": "C0098",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-10-10T12:29:30+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "38 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

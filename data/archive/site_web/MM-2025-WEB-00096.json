@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00096",
+  "client_id": "C0443",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-07-13T12:39:52+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "139 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

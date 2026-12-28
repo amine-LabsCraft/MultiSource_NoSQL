@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00188",
+  "client_id": "C0645",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-01-13T10:55:08+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "145 rue des Oliviers",
+    "ville": "Khouribga"
+  }
+}

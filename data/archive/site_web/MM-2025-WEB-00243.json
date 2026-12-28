@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00243",
+  "client_id": "C0369",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 3,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-12-05T13:00:36+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "104 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-MOBILE-00108",
+  "client_id": "C0048",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 3,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-11-04T20:23:59+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "92 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00140",
+  "client_id": "C0618",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-04-03T19:48:22+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

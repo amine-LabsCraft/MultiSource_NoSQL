@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00102",
+  "client_id": "C0715",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-02-10T20:50:11+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "89 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

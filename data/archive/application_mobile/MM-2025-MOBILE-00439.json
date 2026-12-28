@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00439",
+  "client_id": "C0704",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-02-15T19:58:39+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "78 rue du Parc",
+    "ville": "Fès"
+  }
+}

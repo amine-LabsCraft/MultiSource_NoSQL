@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00158",
+  "client_id": "C0310",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-10-26T12:29:55+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "154 rue du Parc",
+    "ville": "Tanger"
+  }
+}

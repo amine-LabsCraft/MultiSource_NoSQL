@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00336",
+  "client_id": "C0354",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-07T18:13:51+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "87 avenue Hassan II",
+    "ville": "Fès"
+  }
+}

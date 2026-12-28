@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00401",
+  "client_id": "C0044",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-10-28T13:45:16+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "118 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

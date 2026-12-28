@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00177",
+  "client_id": "C0364",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 3,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-07-10T20:40:35+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "4 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

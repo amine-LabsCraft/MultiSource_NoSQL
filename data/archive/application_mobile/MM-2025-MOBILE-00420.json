@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00420",
+  "client_id": "C0475",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 2,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-06-01T13:46:17+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "54 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

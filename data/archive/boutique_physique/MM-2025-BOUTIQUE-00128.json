@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00128",
+  "client_id": "C0012",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-01-28T16:21:26+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

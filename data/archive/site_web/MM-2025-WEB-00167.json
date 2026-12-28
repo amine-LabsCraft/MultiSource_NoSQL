@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00167",
+  "client_id": "C0251",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-04-14T12:50:23+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "120 rue du Parc",
+    "ville": "Rabat"
+  }
+}

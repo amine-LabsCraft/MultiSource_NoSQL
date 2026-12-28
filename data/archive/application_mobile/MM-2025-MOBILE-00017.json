@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00017",
+  "client_id": "C0146",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    }
+  ],
+  "date_commande": "2025-03-03T13:32:25+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "156 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

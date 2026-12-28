@@ -1,0 +1,20 @@
+relationship 27a8074e-3392-482d-bb15-475d118bdc50
+	fromColumn: Activite.Canal
+	toColumn: Canaux.Canal
+
+relationship 27a8074e-3392-482d-bb15-475d118bdc51
+	fromColumn: Articles.Canal
+	toColumn: Canaux.Canal
+
+relationship 27a8074e-3392-482d-bb15-475d118bdc52
+	fromColumn: Activite.Mois
+	toColumn: Periodes.Mois
+
+relationship 27a8074e-3392-482d-bb15-475d118bdc53
+	fromColumn: Articles.Mois
+	toColumn: Periodes.Mois
+
+relationship 27a8074e-3392-482d-bb15-475d118bdc54
+	fromColumn: Articles.Produit
+	toColumn: Produits.Produit
+

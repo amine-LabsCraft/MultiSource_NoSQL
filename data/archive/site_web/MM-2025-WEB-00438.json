@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00438",
+  "client_id": "C0628",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-09-15T18:44:43+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "51 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

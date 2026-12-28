@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00482",
+  "client_id": "C0326",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-02T14:12:07+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "76 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

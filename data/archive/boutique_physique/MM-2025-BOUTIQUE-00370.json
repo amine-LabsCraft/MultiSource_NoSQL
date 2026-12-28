@@ -1,0 +1,33 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00370",
+  "client_id": "C0187",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 4,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    },
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-09-30T10:49:56+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

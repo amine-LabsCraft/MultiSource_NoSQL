@@ -1,0 +1,42 @@
+table Articles
+	lineageTag: 2fe488e7-5b11-4425-8577-41f560479293
+
+	column Mois
+		dataType: string
+		isHidden
+		lineageTag: 1cc28135-9126-447f-b24d-f12ef6efa91e
+		summarizeBy: none
+		sourceColumn: mois
+
+	column Canal
+		dataType: string
+		isHidden
+		lineageTag: a8758c6c-72ae-4667-b8ec-eefecc6915a6
+		summarizeBy: none
+		sourceColumn: canal
+
+	column Produit
+		dataType: string
+		isHidden
+		lineageTag: db5a8183-7119-4d3e-abd4-be8f086ec069
+		summarizeBy: none
+		sourceColumn: produit_id
+
+	column Quantite
+		dataType: int64
+		isHidden
+		lineageTag: 4a1f68aa-319b-4326-85a3-cd4e9575f187
+		summarizeBy: none
+		sourceColumn: quantite
+
+	partition Articles = m
+		mode: import
+		source =
+				let
+				    Lignes = Json.Document(File.Contents(Fichier))[articles],
+				    Source = Table.FromRecords(Lignes, {"mois", "canal", "produit_id", "quantite"}),
+				    Donnees = Source,
+				    Types = Table.TransformColumnTypes(Donnees, {{"mois", type text}, {"canal", type text}, {"produit_id", type text}, {"quantite", Int64.Type}})
+				in
+				    Types
+

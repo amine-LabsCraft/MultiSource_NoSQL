@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00032",
+  "client_id": "C0532",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-09-02T13:54:59+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

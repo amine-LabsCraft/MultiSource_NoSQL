@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00120",
+  "client_id": "C0733",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-02-25T12:43:01+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

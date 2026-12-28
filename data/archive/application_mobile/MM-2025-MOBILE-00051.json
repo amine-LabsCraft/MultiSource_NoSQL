@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00051",
+  "client_id": "C0219",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-06-03T16:11:34+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "84 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

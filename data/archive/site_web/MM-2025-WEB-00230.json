@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00230",
+  "client_id": "C0381",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 3,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    }
+  ],
+  "date_commande": "2025-10-25T10:18:44+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "74 rue du Parc",
+    "ville": "Tanger"
+  }
+}

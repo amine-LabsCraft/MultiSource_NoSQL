@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00026",
+  "client_id": "C0261",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-04-15T19:55:55+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "39 rue du Parc",
+    "ville": "Khouribga"
+  }
+}

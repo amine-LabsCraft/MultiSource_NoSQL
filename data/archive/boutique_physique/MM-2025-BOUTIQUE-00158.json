@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00158",
+  "client_id": "C0169",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-10-15T16:29:19+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

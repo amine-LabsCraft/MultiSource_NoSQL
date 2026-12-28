@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00387",
+  "client_id": "C0466",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    }
+  ],
+  "date_commande": "2025-08-08T15:34:04+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "98 rue du Parc",
+    "ville": "Casablanca"
+  }
+}

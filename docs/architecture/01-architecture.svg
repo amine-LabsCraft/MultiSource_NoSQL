@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 614" width="1120" height="614" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Du fichier de commande au tableau de bord</title>
+<desc id="description">Les trois simulateurs déposent leurs fichiers JSON. Le collecteur les insère dans MongoDB. Le script analyses.py prépare les rapports CSV, les données locales de Power BI et du HTML ainsi que les exports à importer dans Atlas.</desc>
+<defs>
+<marker id="tip526E86" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#526E86"/></marker>
+<marker id="tip007663" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#007663"/></marker>
+<marker id="tipA82F45" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#A82F45"/></marker>
+<marker id="tip335BCB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#335BCB"/></marker>
+<marker id="tipB54A16" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#B54A16"/></marker>
+<marker id="tip6946AA" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#6946AA"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="612" rx="18" fill="#F3F7FB" stroke="#D2DFE9" stroke-width="1.5" /><g id="entete">
+<path d="M1 74V19Q1 1 19 1H1101Q1119 1 1119 19V74Z" fill="#0E253D"/>
+<g transform="translate(26 20) scale(1)"><path d="M4 11h24v18H4z M10 13v-3a6 6 0 0 1 12 0v3 M11 23v-2 M16 23v-5 M21 23v-8" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="77" y="47" font-size="26" font-weight="650" fill="#FFFFFF" text-anchor="start">Du fichier de commande au tableau de bord</text>
+<text x="1090" y="45" font-size="18" font-weight="600" fill="#81EDCE" text-anchor="end">MultiMarket   /   01</text>
+</g>
+<g id="source-web">
+<rect x="24" y="113" width="287" height="76" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="60" cy="151" r="24" fill="#E5EEFF"/><g transform="translate(46 137) scale(0.875)"><path d="M3 4h26v22H3z M3 10h26 M7 7h.1 M11 7h.1 M14 15l9 4-4 1-1 4z" fill="none" stroke="#335BCB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="95" y="145" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Site web</text>
+<text x="95" y="170" font-size="16" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">site_web.py</text>
+</g>
+<g id="source-phone">
+<rect x="24" y="204" width="287" height="76" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="60" cy="242" r="24" fill="#FFECE1"/><g transform="translate(46 228) scale(0.875)"><path d="M10 2h12q3 0 3 3v22q0 3-3 3H10q-3 0-3-3V5q0-3 3-3z M13 6h6 M14 26h4" fill="none" stroke="#B54A16" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="95" y="236" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Application mobile</text>
+<text x="95" y="261" font-size="16" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">application_mobile.py</text>
+</g>
+<g id="source-shop">
+<rect x="24" y="295" width="287" height="76" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="60" cy="333" r="24" fill="#DDF6EF"/><g transform="translate(46 319) scale(0.875)"><path d="M3 12l4-8h18l4 8Q29 18 23 15Q19 18 16 15Q12 18 9 15Q3 18 3 12z M6 18v10h20V18 M12 28v-8h7v8 M10 12l2-8 M22 12l-2-8" fill="none" stroke="#007663" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="95" y="327" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Boutique physique</text>
+<text x="95" y="352" font-size="16" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">boutique_physique.py</text>
+</g>
+<g id="depot">
+<path d="M311 151H325Q341 151 341 167V317Q341 333 325 333H311" fill="none" stroke="#526E86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M311 242H373" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<circle cx="341" cy="242" r="5" fill="#526E86"/>
+</g>
+<g id="collecte">
+<rect x="376" y="140" width="202" height="204" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="477" cy="180" r="24" fill="#E5EEFF"/><g transform="translate(463 166) scale(0.875)"><path d="M3 4h26L19 16v9l-6 4V16z M22 22l3 3 5-7" fill="none" stroke="#335BCB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="477" y="237" font-size="22" font-weight="650" fill="#0E253D" text-anchor="middle">Collecteur</text>
+<text x="477" y="265" font-size="17" font-weight="400" fill="#455F77" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace">collecte.py</text>
+<text x="477" y="310" font-size="18" font-weight="600" fill="#335BCB" text-anchor="middle">Toutes les 2 s</text>
+</g>
+<path d="M578 242H626" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<g id="entrepot">
+<rect x="629" y="140" width="222" height="204" rx="14" fill="#0E253D" stroke="#0E253D" stroke-width="1.5" />
+<g transform="translate(719 159) scale(1.31)"><path d="M4 7a12 4 0 1 0 24 0a12 4 0 1 0-24 0v18a12 4 0 0 0 24 0V7 M4 16a12 4 0 0 0 24 0" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="740" y="237" font-size="23" font-weight="650" fill="#FFFFFF" text-anchor="middle">MongoDB</text>
+<text x="740" y="266" font-size="18" font-weight="400" fill="#81EDCE" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace">multi_market</text>
+<text x="740" y="307" font-size="18" font-weight="400" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace">commandes</text>
+</g>
+<path d="M851 242H899" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<g id="export">
+<rect x="902" y="140" width="193" height="204" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<circle cx="998" cy="180" r="24" fill="#F0EAFE"/><g transform="translate(984 166) scale(0.875)"><path d="M4 4v24h25 M10 22v-6 M17 22V7 M24 22V12" fill="none" stroke="#6946AA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="998" y="237" font-size="22" font-weight="650" fill="#0E253D" text-anchor="middle">Agrégations</text>
+<text x="998" y="265" font-size="17" font-weight="400" fill="#455F77" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace">analyses.py</text>
+<text x="998" y="310" font-size="18" font-weight="600" fill="#6946AA" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace">$facet</text>
+</g>
+<text x="26" y="407" font-size="18" font-weight="600" fill="#455F77" text-anchor="start">Un fichier JSON par commande</text>
+<g id="distribution">
+<path d="M998 344V430H175V460" fill="none" stroke="#526E86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M175 450V476" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<path d="M541 430V476" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<path d="M934 430V476" fill="none" stroke="#526E86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip526E86)" />
+<circle cx="541" cy="430" r="5" fill="#526E86"/>
+<circle cx="934" cy="430" r="5" fill="#526E86"/>
+</g>
+<g id="csv">
+<rect x="24" y="479" width="302" height="109" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<g transform="translate(46 500) scale(1)"><path d="M6 3h13l7 7v19H6z M19 3v7h7 M11 16h10 M11 21h10" fill="none" stroke="#335BCB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="92" y="525" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Quatre rapports CSV</text>
+<text x="47" y="561" font-size="17" font-weight="400" fill="#455F77" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">resultats/</text>
+</g>
+<g id="bi">
+<rect x="345" y="479" width="395" height="109" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<g transform="translate(367 500) scale(1)"><path d="M4 4v24h25 M10 22v-6 M17 22V7 M24 22V12" fill="none" stroke="#007663" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="412" y="525" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Power BI et tableau HTML</text>
+<text x="368" y="561" font-size="18" font-weight="400" fill="#455F77" text-anchor="start">Deux tables de faits locales</text>
+</g>
+<g id="atlas">
+<rect x="760" y="479" width="335" height="109" rx="14" fill="#FFFAF3" stroke="#D9A172" stroke-width="1.5" stroke-dasharray="7 6"/>
+<g transform="translate(780 500) scale(1)"><path d="M10 25H8a6 6 0 1 1 .5-12a9 9 0 0 1 18 2a5 5 0 1 1-2 10h-2 M16 29V15m-5 5 5-5 5 5" fill="none" stroke="#B54A16" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="826" y="525" font-size="20" font-weight="650" fill="#0E253D" text-anchor="start">Atlas Charts</text>
+<text x="783" y="561" font-size="18" font-weight="400" fill="#B54A16" text-anchor="start">4 exports JSON à importer</text>
+</g>
+</svg>

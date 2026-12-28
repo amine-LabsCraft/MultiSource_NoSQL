@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00470",
+  "client_id": "C0245",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-03-05T10:58:32+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "150 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

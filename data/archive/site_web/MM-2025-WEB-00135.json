@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00135",
+  "client_id": "C0087",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-19T10:20:02+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "74 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

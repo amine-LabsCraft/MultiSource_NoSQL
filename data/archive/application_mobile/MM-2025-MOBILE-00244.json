@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00244",
+  "client_id": "C0741",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 3,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-03-17T11:10:54+00:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "2 avenue Zerktouni",
+    "ville": "Rabat"
+  }
+}

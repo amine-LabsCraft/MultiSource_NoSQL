@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00089",
+  "client_id": "C0253",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-06-26T20:51:20+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

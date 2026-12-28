@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00380",
+  "client_id": "C0275",
+  "produits": [
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 2,
+      "prix_unitaire": 559
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-03-11T12:53:34+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "62 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

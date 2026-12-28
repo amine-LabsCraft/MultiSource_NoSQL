@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00234",
+  "client_id": "C0170",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-02-20T20:44:24+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

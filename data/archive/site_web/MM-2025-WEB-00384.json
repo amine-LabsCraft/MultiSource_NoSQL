@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00384",
+  "client_id": "C0466",
+  "produits": [
+    {
+      "produit_id": "P010",
+      "nom": "Sac à dos",
+      "quantite": 1,
+      "prix_unitaire": 349
+    }
+  ],
+  "date_commande": "2025-06-15T16:28:38+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "18 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

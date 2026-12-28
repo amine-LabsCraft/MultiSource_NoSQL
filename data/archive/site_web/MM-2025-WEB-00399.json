@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00399",
+  "client_id": "C0459",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-06-13T13:43:20+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "90 avenue Hassan II",
+    "ville": "Casablanca"
+  }
+}

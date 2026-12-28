@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00074",
+  "client_id": "C0177",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-06-08T11:13:57+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "39 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

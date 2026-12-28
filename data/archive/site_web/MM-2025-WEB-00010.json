@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00010",
+  "client_id": "C0386",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-04-12T15:52:37+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "84 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

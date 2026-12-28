@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00224",
+  "client_id": "C0074",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-05-13T10:22:49+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "62 rue du Parc",
+    "ville": "Rabat"
+  }
+}

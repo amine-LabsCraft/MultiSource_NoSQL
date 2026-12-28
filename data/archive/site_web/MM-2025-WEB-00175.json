@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00175",
+  "client_id": "C0369",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-03-30T20:13:28+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "127 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00202",
+  "client_id": "C0296",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-02-26T18:22:48+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "160 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

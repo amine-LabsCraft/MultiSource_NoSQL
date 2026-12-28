@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00110",
+  "client_id": "C0610",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-09-25T13:41:46+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "138 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

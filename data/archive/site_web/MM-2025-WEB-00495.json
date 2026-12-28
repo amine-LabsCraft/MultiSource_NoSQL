@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00495",
+  "client_id": "C0391",
+  "produits": [
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 4,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-09-12T19:29:33+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "81 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

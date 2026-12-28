@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00135",
+  "client_id": "C0064",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-04-15T12:28:19+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "94 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

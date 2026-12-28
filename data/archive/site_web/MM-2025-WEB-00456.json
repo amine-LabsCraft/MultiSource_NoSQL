@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00456",
+  "client_id": "C0728",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-08-29T15:18:57+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "103 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

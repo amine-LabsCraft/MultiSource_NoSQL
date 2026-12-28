@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00071",
+  "client_id": "C0336",
+  "produits": [
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    }
+  ],
+  "date_commande": "2025-09-03T14:10:38+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "111 avenue Hassan II",
+    "ville": "Marrakech"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00334",
+  "client_id": "C0177",
+  "produits": [
+    {
+      "produit_id": "P019",
+      "nom": "Smartphone",
+      "quantite": 1,
+      "prix_unitaire": 3990
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-02-10T15:39:23+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "32 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

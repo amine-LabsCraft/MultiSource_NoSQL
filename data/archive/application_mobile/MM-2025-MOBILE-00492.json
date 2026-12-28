@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00492",
+  "client_id": "C0731",
+  "produits": [
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    }
+  ],
+  "date_commande": "2025-02-23T16:25:22+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "73 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

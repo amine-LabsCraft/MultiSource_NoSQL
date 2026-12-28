@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00276",
+  "client_id": "C0559",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-06-30T09:47:10+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "20 rue des Oliviers",
+    "ville": "Casablanca"
+  }
+}

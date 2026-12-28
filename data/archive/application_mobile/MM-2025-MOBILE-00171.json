@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00171",
+  "client_id": "C0630",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P012",
+      "nom": "Casque audio",
+      "quantite": 1,
+      "prix_unitaire": 559
+    }
+  ],
+  "date_commande": "2025-11-02T13:14:47+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "17 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

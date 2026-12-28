@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-MOBILE-00082",
+  "client_id": "C0631",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 1,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    },
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 2,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-02-10T09:54:51+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "59 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

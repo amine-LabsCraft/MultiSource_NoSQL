@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00307",
+  "client_id": "C0252",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-10-30T16:12:51+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "153 avenue Hassan II",
+    "ville": "Khouribga"
+  }
+}

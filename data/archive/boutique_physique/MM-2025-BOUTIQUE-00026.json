@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00026",
+  "client_id": "C0445",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 2,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P014",
+      "nom": "Montre connectée",
+      "quantite": 1,
+      "prix_unitaire": 849
+    }
+  ],
+  "date_commande": "2025-04-14T18:17:01+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

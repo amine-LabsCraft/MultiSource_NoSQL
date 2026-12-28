@@ -1,0 +1,27 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00091",
+  "client_id": "C0599",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    }
+  ],
+  "date_commande": "2025-08-23T20:41:54+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

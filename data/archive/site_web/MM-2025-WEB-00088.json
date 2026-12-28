@@ -1,0 +1,37 @@
+{
+  "order_id": "MM-2025-WEB-00088",
+  "client_id": "C0738",
+  "produits": [
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    },
+    {
+      "produit_id": "P015",
+      "nom": "Laptop",
+      "quantite": 1,
+      "prix_unitaire": 8500
+    },
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 3,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 3,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-04-15T20:35:48+01:00",
+  "canal": "web",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "123 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

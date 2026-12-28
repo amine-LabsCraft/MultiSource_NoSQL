@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00460",
+  "client_id": "C0379",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 2,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-07-02T18:57:32+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "46 avenue Hassan II",
+    "ville": "Agadir"
+  }
+}

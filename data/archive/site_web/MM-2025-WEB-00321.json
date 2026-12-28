@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00321",
+  "client_id": "C0042",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 3,
+      "prix_unitaire": 329
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 2,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-10-30T13:21:06+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "14 rue du Parc",
+    "ville": "Rabat"
+  }
+}

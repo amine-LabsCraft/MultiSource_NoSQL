@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00127",
+  "client_id": "C0540",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-08-03T09:16:45+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "123 avenue Zerktouni",
+    "ville": "Khouribga"
+  }
+}

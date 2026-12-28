@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00247",
+  "client_id": "C0719",
+  "produits": [
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 2,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-01-15T12:10:51+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "55 rue des Oliviers",
+    "ville": "Marrakech"
+  }
+}

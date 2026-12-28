@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00032",
+  "client_id": "C0699",
+  "produits": [
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-03-18T17:58:54+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "154 rue des Oliviers",
+    "ville": "Fès"
+  }
+}

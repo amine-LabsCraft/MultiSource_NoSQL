@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00061",
+  "client_id": "C0258",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-07-14T09:53:53+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "65 rue du Parc",
+    "ville": "Marrakech"
+  }
+}

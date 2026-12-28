@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00301",
+  "client_id": "C0655",
+  "produits": [
+    {
+      "produit_id": "P002",
+      "nom": "Souris sans fil",
+      "quantite": 1,
+      "prix_unitaire": 149
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 2,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-11-14T13:30:34+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

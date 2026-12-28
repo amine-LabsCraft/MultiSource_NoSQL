@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00375",
+  "client_id": "C0188",
+  "produits": [
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 1,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-08-04T13:35:43+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "32 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00221",
+  "client_id": "C0506",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    }
+  ],
+  "date_commande": "2025-12-04T09:24:44+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "121 avenue Zerktouni",
+    "ville": "Tanger"
+  }
+}

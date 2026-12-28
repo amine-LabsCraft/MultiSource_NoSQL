@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00322",
+  "client_id": "C0166",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 2,
+      "prix_unitaire": 85
+    }
+  ],
+  "date_commande": "2025-07-01T17:30:13+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "4 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

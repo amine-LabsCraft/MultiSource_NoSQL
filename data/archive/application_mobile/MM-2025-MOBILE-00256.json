@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00256",
+  "client_id": "C0570",
+  "produits": [
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-11-03T17:20:20+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "8 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

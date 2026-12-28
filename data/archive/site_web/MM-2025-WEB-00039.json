@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-WEB-00039",
+  "client_id": "C0737",
+  "produits": [
+    {
+      "produit_id": "P020",
+      "nom": "Écran 24 pouces",
+      "quantite": 1,
+      "prix_unitaire": 1650
+    },
+    {
+      "produit_id": "P011",
+      "nom": "Support PC",
+      "quantite": 2,
+      "prix_unitaire": 199
+    }
+  ],
+  "date_commande": "2025-11-29T19:45:07+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "129 rue du Parc",
+    "ville": "Fès"
+  }
+}

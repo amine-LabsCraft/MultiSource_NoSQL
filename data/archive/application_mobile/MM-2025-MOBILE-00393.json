@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00393",
+  "client_id": "C0579",
+  "produits": [
+    {
+      "produit_id": "P018",
+      "nom": "Tablette",
+      "quantite": 1,
+      "prix_unitaire": 2590
+    }
+  ],
+  "date_commande": "2025-11-11T14:27:20+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "34 rue du Parc",
+    "ville": "Fès"
+  }
+}

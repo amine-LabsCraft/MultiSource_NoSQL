@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00311",
+  "client_id": "C0294",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    }
+  ],
+  "date_commande": "2025-09-12T11:43:51+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

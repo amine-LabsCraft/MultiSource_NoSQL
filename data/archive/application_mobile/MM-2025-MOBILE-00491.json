@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00491",
+  "client_id": "C0641",
+  "produits": [
+    {
+      "produit_id": "P006",
+      "nom": "Coque mobile",
+      "quantite": 1,
+      "prix_unitaire": 79.5
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 2,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-01-05T10:42:07+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "147 avenue Hassan II",
+    "ville": "Tanger"
+  }
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 667" width="1120" height="667" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Modèle Power BI et sens des filtres</title>
+<desc id="description">Canaux et Periodes filtrent les faits Activite et Articles. Produits filtre uniquement Articles. Les cinq relations vont du côté unique vers le côté multiple. Les volumes correspondent au jeu initial de 2025.</desc>
+<defs>
+<marker id="tip526E86" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#526E86"/></marker>
+<marker id="tip007663" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#007663"/></marker>
+<marker id="tipA82F45" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#A82F45"/></marker>
+<marker id="tip335BCB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#335BCB"/></marker>
+<marker id="tipB54A16" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#B54A16"/></marker>
+<marker id="tip6946AA" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L11 6L0 12L2 6Z" fill="#6946AA"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="665" rx="18" fill="#F3F7FB" stroke="#D2DFE9" stroke-width="1.5" /><g id="entete">
+<path d="M1 74V19Q1 1 19 1H1101Q1119 1 1119 19V74Z" fill="#0E253D"/>
+<g transform="translate(26 20) scale(1)"><path d="M4 11h24v18H4z M10 13v-3a6 6 0 0 1 12 0v3 M11 23v-2 M16 23v-5 M21 23v-8" fill="none" stroke="#81EDCE" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="77" y="47" font-size="26" font-weight="650" fill="#FFFFFF" text-anchor="start">Modèle Power BI et sens des filtres</text>
+<text x="1090" y="45" font-size="18" font-weight="600" fill="#81EDCE" text-anchor="end">MultiMarket   /   04</text>
+</g>
+<g id="legende">
+<text x="28" y="116" font-size="18" font-weight="600" fill="#455F77" text-anchor="start">Source</text>
+<text x="101" y="116" font-size="18" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">resultats/modele.json</text>
+<path d="M660 110H710" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<text x="730" y="116" font-size="18" font-weight="600" fill="#007663" text-anchor="start">Filtre de la dimension (1) vers les faits (*)</text>
+</g>
+<g id="Activite">
+<rect x="24" y="152" width="318" height="369" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<rect x="24" y="152" width="318" height="72" rx="13" fill="#335BCB" stroke="#335BCB" stroke-width="1.5" />
+<rect x="24" y="192" width="318" height="32" rx="0" fill="#335BCB" stroke="#335BCB" stroke-width="1.5" />
+<text x="43" y="196" font-size="23" font-weight="650" fill="#FFFFFF" text-anchor="start">Activite</text>
+<text x="320" y="195" font-size="17" font-weight="500" fill="#FFFFFF" text-anchor="end">36 lignes</text>
+<text x="46" y="260" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Canal</text>
+<text x="46" y="314" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Mois</text>
+<text x="46" y="368" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Nombre</text>
+<text x="46" y="422" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Annulees</text>
+<text x="46" y="476" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Montant</text>
+<path d="M41 280h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 334h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 388h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 442h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="24" y="546" width="318" height="96" rx="14" fill="#E8EFFF" stroke="#E8EFFF" stroke-width="1.5" />
+<text x="44" y="582" font-size="20" font-weight="650" fill="#335BCB" text-anchor="start">Suivi des commandes</text>
+<text x="44" y="614" font-size="18" font-weight="400" fill="#455F77" text-anchor="start">CA, annulations et panier</text>
+<path d="M183 521V543" fill="none" stroke="#335BCB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip335BCB)" />
+</g>
+<g id="Articles">
+<rect x="778" y="152" width="318" height="369" rx="14" fill="#FFFFFF" stroke="#D2DFE9" stroke-width="1.5" />
+<rect x="778" y="152" width="318" height="72" rx="13" fill="#6946AA" stroke="#6946AA" stroke-width="1.5" />
+<rect x="778" y="192" width="318" height="32" rx="0" fill="#6946AA" stroke="#6946AA" stroke-width="1.5" />
+<text x="797" y="196" font-size="23" font-weight="650" fill="#FFFFFF" text-anchor="start">Articles</text>
+<text x="1074" y="195" font-size="17" font-weight="500" fill="#FFFFFF" text-anchor="end">643 lignes</text>
+<text x="800" y="260" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Canal</text>
+<text x="800" y="314" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Mois</text>
+<text x="800" y="368" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Produit</text>
+<text x="800" y="422" font-size="20" font-weight="400" fill="#0E253D" text-anchor="start" font-family="Consolas, Liberation Mono, monospace">Quantite</text>
+<path d="M795 280h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M795 334h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M795 388h282" fill="none" stroke="#D2DFE9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="778" y="546" width="318" height="96" rx="14" fill="#F2ECFE" stroke="#F2ECFE" stroke-width="1.5" />
+<text x="798" y="582" font-size="20" font-weight="650" fill="#6946AA" text-anchor="start">Ventes par produit</text>
+<text x="798" y="614" font-size="18" font-weight="400" fill="#455F77" text-anchor="start">Unités vendues et top 10</text>
+<path d="M937 521V543" fill="none" stroke="#6946AA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip6946AA)" />
+</g>
+<g id="Canaux">
+<rect x="438" y="157" width="244" height="96" rx="14" fill="#E4F6F1" stroke="#ABDACC" stroke-width="1.5" />
+<text x="560" y="190" font-size="21" font-weight="650" fill="#007663" text-anchor="middle">Canaux</text>
+<text x="560" y="223" font-size="17" font-weight="500" fill="#0E253D" text-anchor="middle">Canal  ·  3 canaux</text>
+</g>
+<g id="Periodes">
+<rect x="438" y="285" width="244" height="96" rx="14" fill="#E4F6F1" stroke="#ABDACC" stroke-width="1.5" />
+<text x="560" y="318" font-size="21" font-weight="650" fill="#007663" text-anchor="middle">Periodes</text>
+<text x="560" y="351" font-size="17" font-weight="500" fill="#0E253D" text-anchor="middle">Mois  ·  12 mois</text>
+</g>
+<g id="Produits">
+<rect x="438" y="414" width="244" height="96" rx="14" fill="#E4F6F1" stroke="#ABDACC" stroke-width="1.5" />
+<text x="560" y="447" font-size="21" font-weight="650" fill="#007663" text-anchor="middle">Produits</text>
+<text x="560" y="480" font-size="17" font-weight="500" fill="#0E253D" text-anchor="middle">Produit  ·  20 produits</text>
+</g>
+<g id="relations">
+<path d="M438 205H390V253H345" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<path d="M682 205H730V253H775" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<path d="M438 333H389V307H345" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<path d="M682 333H731V307H775" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<path d="M682 462H731V361H775" fill="none" stroke="#007663" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip007663)" />
+<text x="419" y="197" font-size="17" font-weight="650" fill="#007663" text-anchor="start">1</text>
+<text x="419" y="325" font-size="17" font-weight="650" fill="#007663" text-anchor="start">1</text>
+<text x="691" y="197" font-size="17" font-weight="650" fill="#007663" text-anchor="start">1</text>
+<text x="691" y="325" font-size="17" font-weight="650" fill="#007663" text-anchor="start">1</text>
+<text x="691" y="454" font-size="17" font-weight="650" fill="#007663" text-anchor="start">1</text>
+<text x="353" y="246" font-size="22" font-weight="700" fill="#007663" text-anchor="start">*</text>
+<text x="353" y="300" font-size="22" font-weight="700" fill="#007663" text-anchor="start">*</text>
+<text x="751" y="246" font-size="22" font-weight="700" fill="#007663" text-anchor="start">*</text>
+<text x="751" y="300" font-size="22" font-weight="700" fill="#007663" text-anchor="start">*</text>
+<text x="751" y="354" font-size="22" font-weight="700" fill="#007663" text-anchor="start">*</text>
+</g>
+<g id="explication">
+<text x="560" y="577" font-size="18" font-weight="600" fill="#0E253D" text-anchor="middle">Le mois et le canal filtrent</text>
+<text x="560" y="603" font-size="18" font-weight="600" fill="#0E253D" text-anchor="middle">les deux tables. Le produit</text>
+<text x="560" y="629" font-size="18" font-weight="600" fill="#0E253D" text-anchor="middle">filtre uniquement Articles.</text>
+</g>
+</svg>

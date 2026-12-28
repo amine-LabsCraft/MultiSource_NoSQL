@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00079",
+  "client_id": "C0094",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    },
+    {
+      "produit_id": "P008",
+      "nom": "Batterie externe",
+      "quantite": 1,
+      "prix_unitaire": 299
+    }
+  ],
+  "date_commande": "2025-05-15T09:34:46+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "92 avenue Zerktouni",
+    "ville": "Marrakech"
+  }
+}

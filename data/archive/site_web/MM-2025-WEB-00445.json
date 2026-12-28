@@ -1,0 +1,31 @@
+{
+  "order_id": "MM-2025-WEB-00445",
+  "client_id": "C0241",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    },
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P007",
+      "nom": "Clavier compact",
+      "quantite": 1,
+      "prix_unitaire": 329
+    }
+  ],
+  "date_commande": "2025-03-29T16:59:59+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "147 rue du Parc",
+    "ville": "Rabat"
+  }
+}

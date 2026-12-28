@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00360",
+  "client_id": "C0467",
+  "produits": [
+    {
+      "produit_id": "P009",
+      "nom": "Carte mémoire",
+      "quantite": 1,
+      "prix_unitaire": 129
+    },
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-03-07T12:48:14+00:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "130 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

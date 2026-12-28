@@ -1,0 +1,52 @@
+[
+  {
+    "nom": "Câble USB-C",
+    "quantite": 484,
+    "produit_id": "P001"
+  },
+  {
+    "nom": "Souris sans fil",
+    "quantite": 435,
+    "produit_id": "P002"
+  },
+  {
+    "nom": "Chargeur rapide",
+    "quantite": 385,
+    "produit_id": "P004"
+  },
+  {
+    "nom": "Écouteurs",
+    "quantite": 355,
+    "produit_id": "P003"
+  },
+  {
+    "nom": "Coque mobile",
+    "quantite": 314,
+    "produit_id": "P006"
+  },
+  {
+    "nom": "Clé USB 64 Go",
+    "quantite": 300,
+    "produit_id": "P005"
+  },
+  {
+    "nom": "Batterie externe",
+    "quantite": 249,
+    "produit_id": "P008"
+  },
+  {
+    "nom": "Clavier compact",
+    "quantite": 233,
+    "produit_id": "P007"
+  },
+  {
+    "nom": "Carte mémoire",
+    "quantite": 221,
+    "produit_id": "P009"
+  },
+  {
+    "nom": "Sac à dos",
+    "quantite": 208,
+    "produit_id": "P010"
+  }
+]

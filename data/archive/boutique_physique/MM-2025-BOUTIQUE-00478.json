@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00478",
+  "client_id": "C0222",
+  "produits": [
+    {
+      "produit_id": "P013",
+      "nom": "Enceinte Bluetooth",
+      "quantite": 2,
+      "prix_unitaire": 499
+    }
+  ],
+  "date_commande": "2025-04-05T16:45:26+00:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00038",
+  "client_id": "C0137",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 1,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-03-10T16:06:37+00:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "99 rue du Parc",
+    "ville": "Fès"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00405",
+  "client_id": "C0248",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 2,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-07-30T09:37:20+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

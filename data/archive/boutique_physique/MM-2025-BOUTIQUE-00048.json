@@ -1,0 +1,21 @@
+{
+  "order_id": "MM-2025-BOUTIQUE-00048",
+  "client_id": "C0091",
+  "produits": [
+    {
+      "produit_id": "P005",
+      "nom": "Clé USB 64 Go",
+      "quantite": 1,
+      "prix_unitaire": 85
+    },
+    {
+      "produit_id": "P004",
+      "nom": "Chargeur rapide",
+      "quantite": 1,
+      "prix_unitaire": 189
+    }
+  ],
+  "date_commande": "2025-09-25T14:38:50+01:00",
+  "canal": "boutique",
+  "statut_commande": "payée"
+}

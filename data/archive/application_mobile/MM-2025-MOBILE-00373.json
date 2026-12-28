@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-MOBILE-00373",
+  "client_id": "C0653",
+  "produits": [
+    {
+      "produit_id": "P016",
+      "nom": "Routeur Wi-Fi",
+      "quantite": 1,
+      "prix_unitaire": 449
+    }
+  ],
+  "date_commande": "2025-07-26T18:35:44+01:00",
+  "canal": "mobile",
+  "statut_commande": "annulée",
+  "livraison": {
+    "adresse": "85 avenue Zerktouni",
+    "ville": "Casablanca"
+  }
+}

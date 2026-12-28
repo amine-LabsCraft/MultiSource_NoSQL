@@ -1,0 +1,19 @@
+{
+  "order_id": "MM-2025-WEB-00148",
+  "client_id": "C0073",
+  "produits": [
+    {
+      "produit_id": "P001",
+      "nom": "Câble USB-C",
+      "quantite": 4,
+      "prix_unitaire": 69.9
+    }
+  ],
+  "date_commande": "2025-09-02T11:14:36+01:00",
+  "canal": "web",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "10 avenue Zerktouni",
+    "ville": "Agadir"
+  }
+}

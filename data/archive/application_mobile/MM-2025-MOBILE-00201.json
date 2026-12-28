@@ -1,0 +1,25 @@
+{
+  "order_id": "MM-2025-MOBILE-00201",
+  "client_id": "C0511",
+  "produits": [
+    {
+      "produit_id": "P017",
+      "nom": "Disque SSD",
+      "quantite": 1,
+      "prix_unitaire": 799
+    },
+    {
+      "produit_id": "P003",
+      "nom": "Écouteurs",
+      "quantite": 1,
+      "prix_unitaire": 249
+    }
+  ],
+  "date_commande": "2025-10-07T17:27:00+01:00",
+  "canal": "mobile",
+  "statut_commande": "payée",
+  "livraison": {
+    "adresse": "54 avenue Zerktouni",
+    "ville": "Fès"
+  }
+}
