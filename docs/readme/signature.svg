@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350" role="img" aria-labelledby="title description" font-family="Consolas, Menlo, monospace">
+<title id="title">La signature du projet, façon mongosh</title>
+<desc id="description">Un terminal animé recherche l’auteur du projet MultiMarket. Le document renvoyé indique Amine Ait Ali, le compte GitHub amine-LabsCraft, le portfolio amine-aitali-5752.netlify.app et la licence MIT.</desc>
+<style>
+text{white-space:pre}
+.k{fill:#9CC2FF}.v{fill:#81EDCE}
+.cache{transform:scaleX(0);transform-box:fill-box;transform-origin:right;animation:t 16s steps(46) infinite}
+.l{animation:16s linear infinite}
+.l1{animation-name:a}.l2{animation-name:b}.l3{animation-name:c}.l4{animation-name:d}.l5{animation-name:e}
+.cur{animation:q 1.1s steps(1) infinite}
+@keyframes t{0%,3%{transform:scaleX(1)}18%,100%{transform:scaleX(0)}}
+@keyframes a{0%,21%{opacity:0}23%,100%{opacity:1}}
+@keyframes b{0%,24%{opacity:0}26%,100%{opacity:1}}
+@keyframes c{0%,27%{opacity:0}29%,100%{opacity:1}}
+@keyframes d{0%,30%{opacity:0}32%,100%{opacity:1}}
+@keyframes e{0%,33%{opacity:0}35%,100%{opacity:1}}
+@keyframes q{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cache,.l,.cur{animation:none}}
+</style>
+<rect width="1120" height="350" rx="18" fill="#0E253D"/><path d="M0 46V18Q0 0 18 0H1102Q1120 0 1120 18V46Z" fill="#17375A"/>
+<circle cx="28" cy="23" r="7" fill="#FFAA7D"/><circle cx="52" cy="23" r="7" fill="#F5D67B"/><circle cx="76" cy="23" r="7" fill="#81EDCE"/>
+<text x="560" y="29" font-size="16" fill="#C9D7E4" text-anchor="middle">mongosh</text>
+<g font-size="22" fill="#FFF">
+<text x="36" y="90" fill="#81EDCE">multi_market&gt;</text>
+<text x="212" y="90">db.auteurs.findOne({ projet: "MultiMarket" })</text>
+<rect class="cache" x="208" y="66" width="640" height="34" fill="#0E253D"/>
+<text class="l l1" x="36" y="126">{</text>
+<text class="l l1" x="64" y="158"><tspan class="k">nom:</tspan><tspan class="v" x="220">'Amine Ait Ali'</tspan>,</text>
+<text class="l l2" x="64" y="190"><tspan class="k">github:</tspan><tspan class="v" x="220">'amine-LabsCraft'</tspan>,</text>
+<text class="l l3" x="64" y="222"><tspan class="k">portfolio:</tspan><tspan class="v" x="220">'amine-aitali-5752.netlify.app'</tspan>,</text>
+<text class="l l4" x="64" y="254"><tspan class="k">licence:</tspan><tspan class="v" x="220">'MIT'</tspan></text>
+<text class="l l4" x="36" y="286">}</text>
+<g class="l l5"><text x="36" y="322" fill="#81EDCE">multi_market&gt;</text><rect class="cur" x="212" y="303" width="12" height="24" fill="#FFF"/></g>
+</g></svg>

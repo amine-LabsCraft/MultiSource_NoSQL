@@ -1,8 +1,19 @@
 # MultiMarket | Architecture des ventes multicanales
 
+<p align="center"><img src="docs/readme/banniere.svg" alt="Animation. Les commandes des canaux Web, Mobile et Boutique rejoignent MongoDB, puis un graphique du chiffre d’affaires de 2025 par canal." width="100%"></p>
+
 Trois simulateurs Python produisent des commandes web, mobile et boutique. Un collecteur les valide et les enregistre dans **MongoDB**. Quatre agrégations permettent ensuite de comparer les ventes, les produits, les annulations et les paniers moyens.
 
-[Démarrage](#demarrage) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Power BI et Atlas Charts](#reporting) · [Tests](#tests)
+[Démarrage](#demarrage) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Power BI et Atlas Charts](#reporting) · [Tests](#tests) · [Auteur](#auteur)
+
+## Par où commencer ?
+
+| Votre envie | Votre point de départ |
+|---|---|
+| Voir les chiffres tout de suite | Télécharger le [tableau interactif](Tableau_de_bord.html) et l’ouvrir dans un navigateur |
+| Regarder les commandes arriver | [Initialiser le projet](#demarrage), puis lancer `python projet.py direct` |
+| Jouer avec les filtres | Ouvrir le [rapport Power BI](reporting/PowerBI/MultiMarket.pbix) et relever le [petit défi](#defi) |
+| Mettre le collecteur à l’épreuve | Lancer les [cinq tests](#tests), panne simulée comprise |
 
 ## Architecture générale
 
@@ -69,7 +80,12 @@ Par défaut, chaque source écrit une commande toutes les 2 à 5 secondes après
 
 Le [simulateur](simulation.py) écrit dans un fichier `.part` puis le renomme en `.json` une fois fermé. Le [collecteur](collecte.py) vérifie le format, le canal, les identifiants, le statut, la date, les produits et la livraison. Il convertit les dates en BSON et les prix en `Decimal128`. Il interprète une date sans décalage horaire dans le fuseau `Africa/Casablanca`.
 
-**Pourquoi un index unique sur `order_id` ?** Si le collecteur s’arrête après l’insertion mais avant l’archivage, il retrouve le même fichier au redémarrage. L’index empêche une seconde insertion. Le collecteur compare les contenus normalisés avant d’archiver le doublon ou d’isoler le conflit.
+<details>
+<summary><b>Et si le collecteur s’arrête au pire moment ?</b></summary>
+
+Si le collecteur s’arrête après l’insertion mais avant l’archivage, il retrouve le même fichier au redémarrage. L’index unique sur `order_id` empêche une seconde insertion. Le collecteur compare les contenus normalisés avant d’archiver le doublon ou d’isoler le conflit.
+
+</details>
 
 <a id="mongodb"></a>
 ## Partie 3 | Du document MongoDB aux quatre indicateurs
@@ -111,7 +127,17 @@ Les [cinq relations du modèle](reporting/PowerBI/MultiMarket.SemanticModel/defi
 
 Sur un autre ordinateur, le PBIX s’ouvre avec les chiffres enregistrés. Pour actualiser, modifier le paramètre **Fichier** via **Accueil > Transformer les données > Modifier les paramètres** et indiquer le chemin absolu du nouveau `resultats/modele.json`. Un PBIP ouvert sans cache nécessite une première actualisation. Le HTML et le PBIX utilisent des instantanés. Les vues MongoDB reflètent les insertions en direct.
 
-Pour la démonstration, sélectionner **web** puis **2025-01** dans Power BI. Vérifier les 36 commandes payées, 103 unités et 61 322,30 MAD. Effacer les deux filtres pour retrouver le cumul annuel.
+<a id="defi"></a>
+### Petit défi
+
+Dans Power BI, sélectionner **web** puis **2025-01**. Combien de commandes payées, combien d’unités et quel chiffre d’affaires ?
+
+<details>
+<summary><b>Voir la réponse</b></summary>
+
+**36 commandes payées, 103 unités et 61 322,30 MAD.** Effacer les deux filtres pour retrouver le cumul annuel.
+
+</details>
 
 <a id="tests"></a>
 ## Vérifications
@@ -119,3 +145,18 @@ Pour la démonstration, sélectionner **web** puis **2025-01** dans Power BI. V�
 - `python -m unittest -v test_projet` exécute cinq tests sur des bases temporaires isolées. Les cas couverts incluent le flux parallèle réel, les erreurs JSON, une panne simulée de connexion, les reprises, les conflits et le changement de mois au Maroc.
 - `python verifier.py` compare les archives, les identifiants MongoDB, les quatre vues, les pipelines et les fichiers Charts. Lancer ce contrôle après actualisation et à flux arrêté.
 - [Contrôle DAX du jeu initial](resultats/controle_dax.json) conserve les requêtes et réponses obtenues dans Power BI Desktop, y compris un filtre sans données. Ce relevé reste celui du lot de référence.
+
+<a id="auteur"></a>
+## Une dernière requête
+
+Les commandes ont toutes leur `order_id`. Il restait à signer le projet.
+
+<p align="center"><img src="docs/readme/signature.svg" alt="Terminal animé. La requête db.auteurs.findOne renvoie Amine Ait Ali, son compte GitHub, son portfolio et la licence MIT." width="100%"></p>
+
+<p align="center">
+<a href="https://github.com/amine-LabsCraft"><img src="docs/readme/bouton-github.svg" alt="Voir le GitHub d’Amine Ait Ali" height="48"></a>
+<a href="https://amine-aitali-5752.netlify.app"><img src="docs/readme/bouton-portfolio.svg" alt="Voir le portfolio d’Amine Ait Ali" height="48"></a>
+<a href="LICENSE"><img src="docs/readme/bouton-licence.svg" alt="Lire la licence MIT du projet" height="48"></a>
+</p>
+
+Projet réalisé par **Amine Ait Ali** et publié sous [licence MIT](LICENSE). Vous pouvez l’utiliser, le modifier et le partager en conservant la notice de copyright.

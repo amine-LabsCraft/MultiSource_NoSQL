@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Trois canaux de vente vers une seule base</title>
+<desc id="description">Des points animés partent des canaux Web, Mobile et Boutique, traversent MongoDB et rejoignent un graphique du chiffre d’affaires de 2025 par canal.</desc>
+<style>
+.p{opacity:0;animation:3.6s linear infinite}
+.w{animation-name:w}.m{animation-name:m;animation-delay:1.2s}.b{animation-name:b;animation-delay:2.4s}
+.s{animation:s 1.2s linear infinite}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:g 1.4s cubic-bezier(.2,.8,.2,1) backwards}
+.halo{transform-box:fill-box;transform-origin:center;animation:h 1.2s ease-out infinite}
+@keyframes w{0%{transform:translate(626px,50px);opacity:0}8%{opacity:1}40%{transform:translate(690px,50px)}92%{transform:translate(764px,130px);opacity:1}100%{transform:translate(780px,130px);opacity:0}}
+@keyframes m{0%{transform:translate(626px,130px);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(780px,130px);opacity:0}}
+@keyframes b{0%{transform:translate(626px,210px);opacity:0}8%{opacity:1}40%{transform:translate(690px,210px)}92%{transform:translate(764px,130px);opacity:1}100%{transform:translate(780px,130px);opacity:0}}
+@keyframes s{0%{transform:translate(880px,130px);opacity:0}20%,80%{opacity:1}100%{transform:translate(940px,130px);opacity:0}}
+@keyframes g{from{transform:scaleY(0)}}
+@keyframes h{from{transform:scale(.85);opacity:.45}to{transform:scale(1.25);opacity:0}}
+@media(prefers-reduced-motion:reduce){.p,.s,.bar,.halo{animation:none}.halo{opacity:0}}
+</style>
+<rect width="1120" height="260" rx="18" fill="#0E253D"/>
+<text x="44" y="98" font-size="33" font-weight="650" fill="#FFF">3 canaux de vente,</text>
+<text x="44" y="140" font-size="33" font-weight="650" fill="#FFF">1 500 commandes,</text>
+<text x="44" y="182" font-size="33" font-weight="650" fill="#81EDCE">une seule base.</text>
+<g fill="none" stroke="#3C5A78" stroke-width="2.5" stroke-linejoin="round"><path d="M620 50H690L764 130H780M620 130H780M620 210H690L764 130M880 130H942"/></g>
+<g font-size="18" font-weight="600" text-anchor="middle">
+<g fill="#17375A" stroke-width="2"><rect x="490" y="28" width="130" height="44" rx="22" stroke="#8DB0FF"/><rect x="490" y="108" width="130" height="44" rx="22" stroke="#FFAA7D"/><rect x="490" y="188" width="130" height="44" rx="22" stroke="#CBB0FA"/></g>
+<text x="555" y="56" fill="#8DB0FF">Web</text><text x="555" y="136" fill="#FFAA7D">Mobile</text><text x="555" y="216" fill="#CBB0FA">Boutique</text>
+</g>
+<circle class="p w" r="6" fill="#8DB0FF"/><circle class="p m" r="6" fill="#FFAA7D"/><circle class="p b" r="6" fill="#CBB0FA"/>
+<circle class="halo" cx="830" cy="130" r="62" fill="#007663" opacity="0"/>
+<path d="M780 94V166C780 189 880 189 880 166V94" fill="#007663"/><ellipse cx="830" cy="94" rx="50" ry="17" fill="#81EDCE"/>
+<text x="830" y="148" font-size="17" font-weight="650" fill="#FFF" text-anchor="middle">MongoDB</text>
+<circle class="p s" r="6" fill="#81EDCE"/>
+<g><rect class="bar" x="956" y="70" width="32" height="130" rx="4" fill="#8DB0FF"/><rect class="bar" x="1000" y="94.7" width="32" height="105.3" rx="4" fill="#FFAA7D" style="animation-delay:.2s"/><rect class="bar" x="1044" y="85.7" width="32" height="114.3" rx="4" fill="#CBB0FA" style="animation-delay:.4s"/></g>
+<path d="M948 201H1084" stroke="#6E8AA5" stroke-width="2"/><text x="1016" y="226" font-size="15" fill="#C9D7E4" text-anchor="middle">CA 2025 par canal</text>
+</svg>

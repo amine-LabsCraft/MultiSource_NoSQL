@@ -18,10 +18,10 @@ class Links(HTMLParser):
    link=q['href']
    if link.startswith('#'):
     assert ('id="'+link[1:]+'"') in html,link
-   else: links.add(unquote(link))
+   elif not link.startswith('https://'): links.add(unquote(link))
 links=set()
 Links().feed(html)
-assert len(images)==len(set(images))==4
+assert len(images)==len(set(images))==9
 for p in images:
  data=Path(p).read_bytes()
  tree=ET.fromstring(data)
@@ -40,7 +40,7 @@ main{max-width:1060px;margin:auto;padding:2.6rem 4% 5rem}
 h1,h2,h3{line-height:1.25;color:#0e253d;letter-spacing:-.025em}h1{font-size:clamp(29px,4.5vw,41px);margin:0}
 h2{font-size:27px;margin:38px 0 18px}h3{margin-top:28px}a{color:#1657ac;text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{color:#007663}a[id]{scroll-margin-top:1rem}
-img{width:100%;height:auto;display:block;cursor:zoom-in}
+img{width:100%;height:auto;display:block}a[href^="docs/architecture"] img{cursor:zoom-in}img[height]{width:auto;display:inline-block;margin:4px}summary{cursor:pointer;color:#007663}
 em{color:#455f77;font-size:15px}li{padding:3px 0}
 code{font: .91em Consolas,monospace;color:#16566c;background:#edf5f7;padding:.1em .28em;border-radius:4px;overflow-wrap:anywhere}
 pre{background:#0e253d;padding:18px 24px;border-radius:10px;overflow:auto}pre code{color:#aff6de;background:none;padding:0;line-height:1.6}
@@ -57,7 +57,7 @@ tail="""</main>
 <dialog aria-label="Schéma agrandi"><button type="button">Fermer</button><img alt=""></dialog>
 <script>
 const zoom=document.querySelector('dialog'),large=zoom.querySelector('img');
-for(const pic of document.querySelectorAll('main img')){
+for(const pic of document.querySelectorAll('main a[href^="docs/architecture"] img')){
  pic.parentElement.addEventListener('click',e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
  e.preventDefault();large.src=pic.src;large.alt=pic.alt;zoom.showModal();zoom.scrollLeft=0;
@@ -68,7 +68,7 @@ zoom.onclick=()=>zoom.close();
 Path('README.html').write_text(head+html.replace('<table>','<div class="scroll"><table>').replace('</table>','</table></div>')+tail,encoding='utf8')
 z=Path('MultiMarket.zip')
 replacement=Path('.travail/doc-multimarket.zip')
-updates={'MultiMarket/'+n:Path(n).read_bytes() for n in ['README.md','README.html']+images}
+updates={'MultiMarket/'+n:Path(n).read_bytes() for n in ['README.md','README.html','LICENSE']+images}
 with zipfile.ZipFile(z) as original,zipfile.ZipFile(replacement,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as out:
  assert original.testzip() is None
  original_crc={a.filename:a.CRC for a in original.infolist() if a.filename not in updates}
