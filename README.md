@@ -52,7 +52,7 @@ python projet.py initialiser
 python verifier.py
 ```
 
-Sur le PC d’origine, la base est déjà remplie et les fichiers sont archivés. L’archive ZIP fournit les 1 500 originaux dans les trois dossiers de départ pour rejouer la collecte sur une installation neuve. La commande d’initialisation sait aussi régénérer le même lot si les fichiers manquent. Elle conserve les commandes déjà intégrées.
+Sur le **PC d’origine**, la base est déjà remplie et les fichiers sont archivés. L’archive ZIP fournit les 1 500 originaux dans les trois dossiers de départ pour rejouer la collecte sur une installation neuve. La commande d’initialisation sait aussi régénérer le même lot si les fichiers manquent. Elle conserve les commandes déjà intégrées.
 
 Pour **lancer le flux en direct**, exécuter `python projet.py direct`. Les trois simulateurs et le collecteur fonctionnent en parallèle. Les nouvelles commandes portent la date courante et s’ajoutent au lot historique. Appuyer sur **Ctrl+C** pour terminer la collecte et actualiser les exports.
 
