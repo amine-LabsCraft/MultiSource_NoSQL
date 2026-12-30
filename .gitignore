@@ -1,0 +1,10 @@
+# Fichiers générés localement
+__pycache__/
+*.py[cod]
+.venv/
+.travail/
+.pbi/
+output/PowerBI-local*/
+MultiMarket.zip
+data/sources/**/*.part
+data/rejets/

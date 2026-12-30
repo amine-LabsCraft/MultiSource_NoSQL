@@ -57,18 +57,27 @@ def deposer(doc, data=DATA):
     return cible
 
 
-def historique(canal, nombre=500, annee=2025, data=DATA):
+def identifiants_historiques(canal, nombre=500, annee=2025):
+    return [f"MM-{annee}-{canal.upper()}-{i:05d}" for i in range(1, nombre + 1)]
+
+
+def commande_historique(canal, identifiant, annee=2025):
     debut = datetime(annee, 1, 1, tzinfo=ZONE)
     jours = (debut.replace(year=annee + 1) - debut).days
+    rng = random.Random(identifiant)
+    date = debut + timedelta(days=rng.randrange(jours), hours=rng.randint(9, 20),
+                             minutes=rng.randrange(60), seconds=rng.randrange(60))
+    return commande(canal, rng, date, identifiant)
+
+
+def historique(canal, nombre=500, annee=2025, data=DATA, *, deja_presents=()):
     nouveaux = 0
-    for i in range(1, nombre + 1):
-        identifiant = f"MM-{annee}-{canal.upper()}-{i:05d}"
+    for identifiant in identifiants_historiques(canal, nombre, annee):
+        if identifiant in deja_presents:
+            continue
         if (data / "sources" / CANAUX[canal] / (identifiant + ".json")).exists():
             continue
-        rng = random.Random(identifiant)
-        date = debut + timedelta(days=rng.randrange(jours), hours=rng.randint(9, 20),
-                                 minutes=rng.randrange(60), seconds=rng.randrange(60))
-        deposer(commande(canal, rng, date, identifiant), data)
+        deposer(commande_historique(canal, identifiant, annee), data)
         nouveaux += 1
     print(f"{canal} | {nouveaux} nouveaux fichiers déposés pour {annee}", flush=True)
 

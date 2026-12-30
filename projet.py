@@ -1,30 +1,58 @@
 """Point d'entrée du projet MultiMarket."""
 import argparse
+import json
 import logging
 import subprocess
 import sys
 
 from analyses import exporter
-from collecte import initialiser, passage, surveiller
+from collecte import initialiser, passage, surveiller, valider
 from commun import BASE, CANAUX, RACINE, connexion
-from simulation import historique
+from simulation import commande_historique, historique, identifiants_historiques
 
 
-def historique_initial(db):
+def restaurer_archives(collection, data, canal, manquants):
+    """Réutiliser les originaux du clone sans déplacer ni réécrire les archives."""
+    source = CANAUX[canal]
+    documents = []
+    for identifiant in manquants:
+        nom = identifiant + ".json"
+        archive = data / "archive" / source / nom
+        if not archive.is_file() or (data / "sources" / source / nom).exists():
+            continue
+        attendu = commande_historique(canal, identifiant)
+        # read_text uniformise les fins de ligne LF et CRLF d'un clone Git.
+        try:
+            texte = archive.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        if texte == json.dumps(attendu, ensure_ascii=False, indent=2):
+            documents.append(valider(attendu, canal))
+    if documents:
+        collection.insert_many(documents)
+        print(f"{canal} | {len(documents)} commandes restaurées depuis les archives")
+    return {doc["order_id"] for doc in documents}
+
+
+def historique_initial(db, racine=RACINE, *, nombre=500):
     collection = db.commandes
     initialiser(collection)
-    # Réamorcer uniquement les canaux incomplets. Les identifiants sont stables.
-    for canal in CANAUX:
-        motif = f"^MM-2025-{canal.upper()}-"
-        if collection.count_documents({"order_id": {"$regex": motif}}) < 500:
-            historique(canal)
-    print("Collecte", dict(passage(collection)))
-    for canal in CANAUX:
-        compte = collection.count_documents({"canal": canal})
-        print(f"{canal} | {compte} commandes")
-        if compte < 500:
-            raise RuntimeError(f"Source incomplète ({canal}), consulter data/rejets")
-    exporter(db)
+    data = racine / "data"
+    # En cas de reprise, ne pas régénérer les documents déjà intégrés. Une
+    # commande en direct ne doit jamais masquer un trou dans le lot de 2025.
+    lots = {canal: identifiants_historiques(canal, nombre) for canal in CANAUX}
+    for canal, attendus in lots.items():
+        presents = set(collection.distinct("order_id", {"order_id": {"$in": attendus}}))
+        presents.update(restaurer_archives(collection, data, canal, set(attendus) - presents))
+        if len(presents) < nombre:
+            historique(canal, nombre, data=data, deja_presents=presents)
+    print("Collecte", dict(passage(collection, data)))
+    for canal, attendus in lots.items():
+        compte = collection.count_documents({"canal": canal, "order_id": {"$in": attendus}})
+        print(f"{canal} | {compte}/{nombre} commandes historiques")
+        if compte != nombre:
+            raise RuntimeError(f"Lot historique incomplet ({canal}), vérifier data/sources et data/rejets")
+    exporter(db, racine)
 
 
 def direct(db):

@@ -77,7 +77,7 @@ def deplacer(fichier, dossier):
 def traiter(fichier, canal, collection, data=DATA):
     try:
         doc = valider(json.loads(fichier.read_text(encoding="utf-8-sig"), parse_float=Decimal,
-                                 parse_constant=refuser_constante), canal)
+                                 parse_constant=refuser_constante, object_pairs_hook=objet_unique), canal)
         try:
             collection.insert_one(doc.copy())
             etat = "insérées"
@@ -99,6 +99,16 @@ def traiter(fichier, canal, collection, data=DATA):
 
 def refuser_constante(valeur):
     raise ValueError(f"Nombre JSON interdit ({valeur})")
+
+
+def objet_unique(paires):
+    """Éviter qu'une seconde clé JSON remplace silencieusement la première."""
+    objet = {}
+    for cle, valeur in paires:
+        if cle in objet:
+            raise ValueError(f"Clé JSON répétée ({cle!a})")
+        objet[cle] = valeur
+    return objet
 
 
 def passage(collection, data=DATA):

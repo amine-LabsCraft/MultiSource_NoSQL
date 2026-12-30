@@ -1,36 +1,19 @@
-# MultiMarket | Architecture des ventes multicanales
+# MultiMarket · Du panier aux indicateurs
 
-<p align="center"><img src="docs/readme/banniere.svg" alt="Animation. Les commandes des canaux Web, Mobile et Boutique rejoignent MongoDB, puis un graphique du chiffre d’affaires de 2025 par canal." width="100%"></p>
+Comment comparer les ventes d’un site web, d’une application mobile et d’une boutique quand chaque canal dépose ses propres fichiers ? MultiMarket suit chaque commande depuis le **JSON** jusqu’aux indicateurs de **MongoDB** et de **Power BI**. Le projet utilise des données simulées et fonctionne en local.
 
-Trois simulateurs Python produisent des commandes web, mobile et boutique. Un collecteur les valide et les enregistre dans **MongoDB**. Quatre agrégations permettent ensuite de comparer les ventes, les produits, les annulations et les paniers moyens.
+[Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
 
-[Démarrage](#demarrage) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Power BI et Atlas Charts](#reporting) · [Tests](#tests) · [Auteur](#auteur)
+[![Vue complète de MultiMarket. Trois simulateurs déposent des fichiers JSON. Le collecteur enregistre les commandes dans MongoDB. Les ventes portent sur les 1 364 commandes payées et le taux d’annulation sur l’ensemble des 1 500 commandes. Le reporting local est séparé de l’import manuel dans Atlas.](docs/architecture/multimarket.svg)](docs/architecture/multimarket.svg)
 
-## Par où commencer ?
+**Le projet en une image** · [Agrandir le SVG](docs/architecture/multimarket.svg) · [Télécharger le PNG haute résolution](docs/architecture/multimarket.png) · [Lire la documentation hors ligne](README.html)
 
-| Votre envie | Votre point de départ |
-|---|---|
-| Voir les chiffres tout de suite | Télécharger le [tableau interactif](Tableau_de_bord.html) et l’ouvrir dans un navigateur |
-| Regarder les commandes arriver | [Initialiser le projet](#demarrage), puis lancer `python projet.py direct` |
-| Jouer avec les filtres | Ouvrir le [rapport Power BI](reporting/PowerBI/MultiMarket.pbix) et relever le [petit défi](#defi) |
-| Mettre le collecteur à l’épreuve | Lancer les [cinq tests](#tests), panne simulée comprise |
+[Résultats](#resultats) · [Démarrage](#demarrage) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
 
-## Architecture générale
+<a id="resultats"></a>
+## Que révèlent les ventes de 2025 ?
 
-[![Les trois canaux déposent leurs commandes au format JSON. Le collecteur les insère dans MongoDB. Les agrégations alimentent les CSV, les tableaux de bord locaux et les fichiers destinés à Atlas Charts.](docs/architecture/01-architecture.svg)](docs/architecture/01-architecture.svg)
-
-*Cliquer sur un schéma pour l’agrandir. Les [quatre fichiers SVG](docs/architecture/) sont autonomes et restent nets au zoom.*
-
-**En direct**, les commandes arrivent dans `multi_market.commandes` et les vues MongoDB se recalculent à la lecture. **À l’actualisation**, [analyses.py](analyses.py) prépare les fichiers locaux. La branche en pointillés correspond à l’import manuel dans Atlas Charts.
-
-## Résultats du lot de 2025
-
-Le jeu de démonstration comprend 1 500 commandes simulées, soit 500 par canal. Les montants sont en dirhams marocains (MAD).
-
-- [Rapport Power BI avec les données intégrées](reporting/PowerBI/MultiMarket.pbix). Les filtres **Canal** et **Mois** modifient les indicateurs et le classement.
-- [Tableau interactif hors ligne](Tableau_de_bord.html). Le fichier fonctionne seul dans un navigateur. Survoler la courbe pour obtenir les montants exacts.
-- [Support de présentation en quatre pages](output/pdf/MultiMarket.pdf).
-- [Import dans Atlas Charts](reporting/Charts/README.md). Les quatre sources et le modèle sont fournis. L’import dans un compte Atlas reste à tester.
+**La boutique encaisse le plus de commandes, le web réalise le plus de chiffre d’affaires.** Le panier moyen du web atteint 1 386,72 MAD, soit 270,73 MAD de plus qu’en boutique. Les trois canaux ont reçu 500 commandes chacun. La différence vient donc du taux d’annulation et de la valeur des achats.
 
 | Canal | Payées | Annulées | Taux d’annulation | CA en MAD | Panier en MAD |
 |---|---:|---:|---:|---:|---:|
@@ -39,12 +22,32 @@ Le jeu de démonstration comprend 1 500 commandes simulées, soit 500 par canal.
 | Boutique | 485 | 15 | 3,00 % | 541 252,80 | 1 115,99 |
 | **Ensemble** | **1 364** | **136** | **9,07 %** | **1 655 505,60** | **1 213,71** |
 
-Le web réalise le plus de chiffre d’affaires. La boutique enregistre le plus de commandes payées. Le câble USB-C arrive en tête avec 484 unités sur les 4 129 unités vendues. Ces résultats dépendent des probabilités du simulateur.
+Le web vend 20 ordinateurs portables à 8 500 MAD, contre 8 en boutique. Ces douze ventes supplémentaires représentent **102 000 MAD**, plus que l’écart de chiffre d’affaires entre les deux canaux. Sans ce produit, la boutique passerait devant le web de 27 550,40 MAD.
+
+Le câble USB-C arrive en tête avec **484 unités** sur 4 129 vendues. Novembre est le meilleur mois du lot avec **170 969,90 MAD**. Les prix et les probabilités d’achat proviennent du [simulateur](simulation.py). Ces résultats décrivent le scénario de démonstration.
+
+<details>
+<summary><b>Pourquoi le panier global vaut-il 1 213,71 MAD ?</b></summary>
+
+Chaque commande payée a le même poids dans la moyenne. On divise le CA total par le nombre total de commandes payées, soit `1 655 505,60 ÷ 1 364 = 1 213,71 MAD` après arrondi. Faire la moyenne des trois paniers donnerait autant de poids au mobile avec 435 ventes qu’à la boutique avec 485 ventes.
+
+</details>
 
 <a id="demarrage"></a>
-## Démarrer ou actualiser le projet
+## Démarrer selon son objectif
 
-La démonstration a été testée avec Python 3.12 et MongoDB 8.3.4 sur `mongodb://127.0.0.1:27017/`. Vérifier que le serveur local est démarré, puis exécuter ces commandes dans PowerShell à la racine du projet.
+| Objectif | Marche à suivre |
+|---|---|
+| Explorer les données sans installation | Télécharger ou extraire [Tableau_de_bord.html](Tableau_de_bord.html), puis ouvrir ce fichier dans un navigateur. |
+| Présenter le projet | Ouvrir le [rapport](output/pdf/Rapport-MultiMarket.pdf) ou le [support de quatre pages](output/pdf/MultiMarket.pdf). |
+| Reproduire le traitement | Démarrer MongoDB, puis exécuter les commandes ci-dessous. |
+| Modifier le modèle Power BI | Préparer une [copie locale du projet](#powerbi) avec le chemin de cette machine. |
+
+### Charger le lot historique
+
+Sur le **PC d’origine**, la base contient déjà les 1 500 commandes et leurs fichiers sont archivés. Sur un autre PC, l’initialisation restaure le lot à partir des archives du dépôt.
+
+La démonstration a été testée avec Python 3.12 et MongoDB 8.3.4. Le serveur doit répondre sur `mongodb://127.0.0.1:27017/`. Depuis la racine du projet, dans PowerShell, exécuter les commandes suivantes.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -52,99 +55,181 @@ python projet.py initialiser
 python verifier.py
 ```
 
-Sur le **PC d’origine**, la base est déjà remplie et les fichiers sont archivés. L’archive ZIP fournit les 1 500 originaux dans les trois dossiers de départ pour rejouer la collecte sur une installation neuve. La commande d’initialisation sait aussi régénérer le même lot si les fichiers manquent. Elle conserve les commandes déjà intégrées.
+Sur une installation neuve, le contrôle doit retrouver **1 500 commandes, 136 annulations, 4 129 unités et 1 655 505,60 MAD**. L’initialisation réutilise les fichiers historiques conformes de `data/archive/` et vérifie les identifiants attendus pour chacun des trois lots de 2025. Une nouvelle commande en direct ne peut pas masquer une commande historique manquante.
 
-Pour **lancer le flux en direct**, exécuter `python projet.py direct`. Les trois simulateurs et le collecteur fonctionnent en parallèle. Les nouvelles commandes portent la date courante et s’ajoutent au lot historique. Appuyer sur **Ctrl+C** pour terminer la collecte et actualiser les exports.
+### Observer le flux en direct
 
-Pour **actualiser les résultats** après l’arrêt du flux, exécuter `python projet.py actualiser`. Le programme traite les fichiers en attente puis régénère les CSV, les sources Charts, les tables Power BI et le HTML. Dans Power BI, utiliser **Accueil > Actualiser**. Dans le navigateur, recharger la page.
+```powershell
+python projet.py direct
+```
+
+1. Ouvrir `multi_market.commandes` dans MongoDB Compass et rafraîchir la collection. Le nombre de documents augmente.
+2. Dans le terminal, appuyer sur **Ctrl+C**. Le programme arrête les trois simulateurs, traite les derniers fichiers et régénère les exports.
+3. Recharger le tableau HTML ou utiliser **Accueil > Actualiser** dans Power BI. Le tableau HTML sélectionne l’année la plus récente. Choisir **2025** pour revenir à la période de référence si le flux a été lancé une autre année.
+
+> Le mode direct ajoute des commandes datées du jour à la base. Pour tester la collecte sans modifier le corpus, utiliser les [tests isolés](#tests).
 
 <a id="simulation"></a>
-## Partie 1 | Simuler les trois canaux
+## 1 · Produire les commandes
 
-Chaque programme peut aussi tourner séparément dans un terminal.
+<p align="center"><img src="docs/readme/banniere.svg" alt="Animation. Les commandes des canaux Web, Mobile et Boutique rejoignent MongoDB, puis un graphique du chiffre d’affaires de 2025 par canal." width="100%"></p>
 
-| Programme | Dossier surveillé | Livraison |
+Le [programme principal](projet.py) lance les trois sources. On peut aussi démarrer chaque script dans son propre terminal avec un seul collecteur commun.
+
+| Script | Répertoire de dépôt | Champ `livraison` |
 |---|---|---|
-| `python site_web.py` | `data/sources/site_web/` | Adresse et ville |
-| `python application_mobile.py` | `data/sources/application_mobile/` | Adresse et ville |
-| `python boutique_physique.py` | `data/sources/boutique_physique/` | Champ absent |
+| [site_web.py](site_web.py) | `data/sources/site_web/` | Adresse et ville obligatoires |
+| [application_mobile.py](application_mobile.py) | `data/sources/application_mobile/` | Adresse et ville obligatoires |
+| [boutique_physique.py](boutique_physique.py) | `data/sources/boutique_physique/` | Absent pour un achat sur place |
 
-Par défaut, chaque source écrit une commande toutes les 2 à 5 secondes après le premier dépôt. L’option `--nombre 5` arrête la source après cinq commandes. L’option `--historique 2025` produit immédiatement 500 fichiers datés de 2025. Les chemins sont relatifs au projet pour fonctionner sous Windows. Les noms de produits, prix, quantités, dates et adresses sont fictifs.
+Chaque source crée **un fichier par commande**. En direct, elle attend entre 2 et 5 secondes entre deux dépôts. La commande `python site_web.py --nombre 5` limite le flux web à cinq fichiers. L’option `--historique 2025` génère un lot reproductible de 500 commandes sans attendre entre les dépôts.
+
+[![Détail des flux entre les scripts Python, MongoDB, les fichiers CSV, les tables de faits et Atlas Charts.](docs/architecture/01-architecture.svg)](docs/architecture/01-architecture.svg)
 
 <a id="collecte"></a>
-## Partie 2 | Collecter et traiter les erreurs
+## 2 · Valider, charger et reprendre après incident
 
-`python collecte.py` surveille les sources toutes les 2 secondes. L’option `--intervalle` accepte jusqu’à 10 secondes et `--une-fois` traite un seul lot. Pour un lancement manuel, démarrer une seule instance du collecteur.
+Le [collecteur](collecte.py) met en œuvre un traitement **ETL**. Il extrait les fichiers prêts, transforme les champs pour leur donner des types cohérents, puis charge les documents dans MongoDB.
 
-[![Le collecteur archive les nouvelles commandes et les doublons identiques. Il isole les fichiers invalides et les identifiants en conflit. En cas de panne, il réessaie au passage suivant.](docs/architecture/02-collecte.svg)](docs/architecture/02-collecte.svg)
+- **Extraction.** Chaque simulateur ferme son fichier `.part` avant de le renommer en `.json`. Le collecteur ne lit que les fichiers terminés.
+- **Transformation.** Le collecteur vérifie les clés JSON, le canal, les produits, la livraison et le statut. Il convertit les dates en dates BSON et les prix en `Decimal128` pour préserver les centimes. Une date sans fuseau désigne l’heure de Casablanca.
+- **Chargement.** L’index unique sur `order_id` protège la collection des doubles insertions. Les fichiers traités restent disponibles dans `data/archive/` pour les contrôles.
 
-Le [simulateur](simulation.py) écrit dans un fichier `.part` puis le renomme en `.json` une fois fermé. Le [collecteur](collecte.py) vérifie le format, le canal, les identifiants, le statut, la date, les produits et la livraison. Il convertit les dates en BSON et les prix en `Decimal128`. Il interprète une date sans décalage horaire dans le fuseau `Africa/Casablanca`.
+[![Un doublon identique est archivé. Un contenu différent sous le même identifiant ou un JSON invalide est isolé. Après une panne, la collecte reprend depuis la source.](docs/architecture/02-collecte.svg)](docs/architecture/02-collecte.svg)
+
+**Que se passe-t-il après une coupure ?** Si le processus s’arrête après l’insertion mais avant l’archivage, il retrouve le même fichier au redémarrage. Le collecteur compare le contenu normalisé au document existant. Un fichier identique peut être rejoué sans modifier les totaux. C’est le principe de l’**idempotence**.
+
+Pour lancer la collecte seule, utiliser `python collecte.py`. Le contrôle des dossiers a lieu toutes les 2 secondes par défaut. `--intervalle 5` règle la cadence à 5 secondes, avec un maximum de 10 secondes. `--une-fois` traite les fichiers en attente puis quitte.
+
+<a id="mongodb"></a>
+## 3 · Passer du document aux indicateurs
+
+Dans MongoDB, une commande est un **document** qui regroupe les informations du client, du canal et de la vente. Son tableau `produits` contient une ligne par référence. Ce choix garde les articles et leur prix de vente dans le même document.
+
+[![La commande web MM-2025-WEB-00001 contient trois clés USB et une batterie pour 554 MAD. Elle alimente les quatre vues avec des unités de comptage différentes.](docs/architecture/03-mongodb.svg)](docs/architecture/03-mongodb.svg)
+
+La commande `MM-2025-WEB-00001` rapporte **554 MAD** au web en février, soit `3 × 85 + 1 × 299`. Elle compte pour **une commande** dans le calcul du panier, **deux références** et **quatre unités** dans l’analyse produit. Déplier toutes les lignes avant de calculer le panier compterait cette commande deux fois.
+
+| Vue et pipeline | Population | Calcul |
+|---|---|---|
+| [v_ca_mensuel](pipelines/ca_mensuel.json) | Commandes payées | Additionner quantité × prix unitaire par commande, puis regrouper par mois local et canal. |
+| [v_top_produits](pipelines/top_produits.json) | Articles payés | Déplier `produits` avec `$unwind`, additionner les unités par référence et retenir les dix premières. |
+| [v_annulations](pipelines/annulations.json) | Toutes les commandes | Diviser les annulations par le nombre total de commandes du canal, puis multiplier par 100. |
+| [v_panier_moyen](pipelines/panier_moyen.json) | Commandes payées | Calculer la moyenne des montants par commande pour chaque canal. |
 
 <details>
-<summary><b>Et si le collecteur s’arrête au pire moment ?</b></summary>
+<summary><b>Reproduire le contrôle de janvier dans MongoDB Compass</b></summary>
 
-Si le collecteur s’arrête après l’insertion mais avant l’archivage, il retrouve le même fichier au redémarrage. L’index unique sur `order_id` empêche une seconde insertion. Le collecteur compare les contenus normalisés avant d’archiver le doublon ou d’isoler le conflit.
+Dans **multi_market > commandes > Aggregations**, passer en mode texte et coller le pipeline suivant. Il utilise la même définition du mois que les rapports.
+
+```json
+[
+  {"$match": {"canal": "web", "statut_commande": "payée"}},
+  {"$project": {
+    "mois": {"$dateToString": {"date": "$date_commande", "format": "%Y-%m", "timezone": "Africa/Casablanca"}},
+    "unites": {"$sum": "$produits.quantite"},
+    "montant": {"$sum": {"$map": {
+      "input": "$produits", "as": "p",
+      "in": {"$multiply": ["$$p.quantite", "$$p.prix_unitaire"]}
+    }}}
+  }},
+  {"$match": {"mois": "2025-01"}},
+  {"$group": {
+    "_id": "$mois", "payees": {"$sum": 1},
+    "unites": {"$sum": "$unites"}, "ca_mad": {"$sum": "$montant"}
+  }}
+]
+```
+
+Le résultat doit correspondre au [contrôle Power BI](#defi).
 
 </details>
 
-<a id="mongodb"></a>
-## Partie 3 | Du document MongoDB aux quatre indicateurs
-
-[![La commande web MM-2025-WEB-00001 contient quatre unités pour 554 MAD. Les trois vues de ventes retiennent les commandes payées. La vue des annulations tient compte de toutes les commandes.](docs/architecture/03-mongodb.svg)](docs/architecture/03-mongodb.svg)
-
-Dans cet exemple, **trois clés USB à 85 MAD et une batterie à 299 MAD** donnent un total de **554 MAD**. Le panier moyen compte une commande. Le classement des produits comptabilise quatre unités. Cette différence explique pourquoi seul le calcul par produit déplie le tableau `produits`.
-
-Dans MongoDB Compass, ouvrir **multi_market > commandes > Aggregations**. Pour reproduire une vue, copier le contenu du pipeline correspondant dans l’éditeur en mode texte. Les [résultats CSV](resultats/) utilisent le format français.
-
-| Vue | Règle de calcul |
-|---|---|
-| [v_ca_mensuel](pipelines/ca_mensuel.json) | Somme des quantités multipliées par les prix unitaires des commandes payées, par canal et par mois en heure marocaine. |
-| [v_top_produits](pipelines/top_produits.json) | Déplier les lignes payées avec `$unwind`, additionner les quantités par produit et trier par quantité décroissante, puis par identifiant. |
-| [v_annulations](pipelines/annulations.json) | Nombre de commandes annulées divisé par le nombre total de commandes du canal, en pourcentage. |
-| [v_panier_moyen](pipelines/panier_moyen.json) | Moyenne des montants des commandes payées du canal. Une commande avec plusieurs produits compte une seule fois. |
-
-`python analyses.py` exécute les quatre pipelines et prépare les deux tables de faits en un seul passage avec `$facet`. Les fichiers JSON contiennent les opérateurs `$match`, `$project`, `$group` et `$sort`. Un canal sans vente payée n’a pas de panier moyen calculable.
+Les **vues MongoDB** se recalculent à la lecture. Pour obtenir des instantanés, [analyses.py](analyses.py) utilise `$facet` pour calculer les quatre rapports et les deux tables de faits à partir du même flux de documents. À flux arrêté, `python projet.py actualiser` traite les fichiers en attente puis régénère les [résultats](resultats/), le tableau HTML et les sources Charts.
 
 <a id="reporting"></a>
-## Partie 4 | Présenter les résultats
+## 4 · Explorer les résultats
 
-### Atlas Charts
+### Tableau hors ligne
 
-Le [modèle Atlas Charts](reporting/Charts/MultiMarket.charts) utilise les quatre exports JSON agrégés. L’instance locale ne transmet aucune donnée à Atlas. Le [guide d’import](reporting/Charts/README.md) décrit les collections à créer, les axes et les contrôles à réaliser dans Atlas.
+Le [tableau HTML](Tableau_de_bord.html) s’ouvre sans serveur web. Filtrer l’année, le mois et le canal, puis sélectionner le graphique et utiliser **←** et **→** pour parcourir les valeurs. Le **Détail mensuel en MAD** les affiche aussi sous forme de tableau. Une interruption de courbe signale un mois sans commande. Un mois avec uniquement des annulations affiche un chiffre d’affaires de zéro.
 
-### Modèle Power BI
+### MongoDB Atlas Charts
 
-[![Les dimensions Canaux et Periodes filtrent les tables Activite et Articles. La dimension Produits filtre seulement Articles. Le modèle comporte cinq relations de type un à plusieurs.](docs/architecture/04-powerbi.svg)](docs/architecture/04-powerbi.svg)
+Le [modèle Charts](reporting/Charts/MultiMarket.charts) et les quatre fichiers JSON agrégés sont prêts pour un essai d’import. Le [guide Atlas](reporting/Charts/README.md) décrit les collections et les axes de chaque graphique. Les données restent locales. L’import dans Atlas n’a pas été validé.
 
-Le [projet Power BI](reporting/PowerBI/MultiMarket.pbip) et le [PBIX](reporting/PowerBI/MultiMarket.pbix) lisent les deux séries de [modele.json](resultats/modele.json). Les volumes du schéma correspondent au lot initial de 2025.
+<a id="powerbi"></a>
+### Power BI Desktop
 
-| Table de faits | Ce que représente une ligne | Usage |
-|---|---|---|
-| `Activite` | Un mois et un canal | Les 36 lignes couvrent 12 mois et 3 canaux. Les mesures DAX calculent les ratios à partir des totaux filtrés. |
-| `Articles` | Un produit vendu sur un canal pendant un mois | Les 643 lignes couvrent les combinaisons observées. Le top 10 est recalculé après filtrage parmi les 20 produits. |
+Pour consulter les résultats enregistrés, ouvrir [MultiMarket.pbix](reporting/PowerBI/MultiMarket.pbix). Pour travailler sur une **copie modifiable du projet** après un changement de PC ou de dossier, exécuter la commande suivante depuis la racine.
 
-Les [cinq relations du modèle](reporting/PowerBI/MultiMarket.SemanticModel/definition/relationships.tmdl) propagent les filtres des dimensions vers les faits. Un filtre sur le produit modifie les quantités vendues sans changer le panier moyen du canal.
+```powershell
+python powerbi.py
+```
 
-Sur un autre ordinateur, le PBIX s’ouvre avec les chiffres enregistrés. Pour actualiser, modifier le paramètre **Fichier** via **Accueil > Transformer les données > Modifier les paramètres** et indiquer le chemin absolu du nouveau `resultats/modele.json`. Un PBIP ouvert sans cache nécessite une première actualisation. Le HTML et le PBIX utilisent des instantanés. Les vues MongoDB reflètent les insertions en direct.
+Ouvrir `output/PowerBI-local/MultiMarket.pbip` puis cliquer sur **Actualiser**. Le [script](powerbi.py) ajuste le paramètre `Fichier` vers le [modèle JSON](resultats/modele.json) de cette installation et exclut les caches. Il conserve le [projet d’origine](reporting/PowerBI/MultiMarket.pbip). Pour créer une autre copie, utiliser `python powerbi.py --sortie output/PowerBI-local-2`.
+
+Dans un PBIX déjà ouvert sur un autre PC, changer le paramètre **Fichier** via **Accueil > Transformer les données > Modifier les paramètres**, indiquer le chemin absolu de `resultats/modele.json` puis actualiser.
+
+[![Le filtre du mois et celui du canal s’appliquent aux deux tables de faits. Le filtre produit concerne uniquement les unités vendues de la table Articles.](docs/architecture/04-powerbi.svg)](docs/architecture/04-powerbi.svg)
+
+Le **grain** décrit ce que représente une ligne. Les deux tables ont des grains différents, ce qui évite de répéter le montant d’une commande pour chaque produit.
+
+| Table de faits | Une ligne par | Lot de 2025 | Mesures |
+|---|---|---:|---|
+| `Activite` | Mois et canal | 36 lignes | Ventes, chiffre d’affaires, annulations et panier moyen |
+| `Articles` | Mois, canal et produit vendu | 643 lignes | Unités vendues et classement des 20 produits |
+
+Les [cinq relations](reporting/PowerBI/MultiMarket.SemanticModel/definition/relationships.tmdl) propagent les filtres des dimensions vers les faits. Le canal et le mois filtrent les deux tables. La dimension produit filtre uniquement les articles. Les [mesures DAX](reporting/PowerBI/MultiMarket.SemanticModel/definition/tables/Activite.tmdl) recalculent les ratios après filtrage.
 
 <a id="defi"></a>
-### Petit défi
+### Retrouver les mêmes chiffres dans les trois outils
 
-Dans Power BI, sélectionner **web** puis **2025-01**. Combien de commandes payées, combien d’unités et quel chiffre d’affaires ?
+Choisir le canal **web** et janvier 2025 dans le tableau HTML et dans Power BI. Comparer le résultat à la requête MongoDB de la partie 3.
 
 <details>
-<summary><b>Voir la réponse</b></summary>
+<summary><b>Voir le résultat attendu</b></summary>
 
-**36 commandes payées, 103 unités et 61 322,30 MAD.** Effacer les deux filtres pour retrouver le cumul annuel.
+Sur 41 commandes reçues, **36 sont payées** et 5 sont annulées. Les clients ont acheté **103 unités**, pour **61 322,30 MAD**. Le [relevé DAX](resultats/controle_dax.json) contient aussi les totaux annuels, le top 10 et un exemple sans données.
 
 </details>
 
 <a id="tests"></a>
-## Vérifications
+## Vérifier la qualité des données
 
-- `python -m unittest -v test_projet` exécute cinq tests sur des bases temporaires isolées. Les cas couverts incluent le flux parallèle réel, les erreurs JSON, une panne simulée de connexion, les reprises, les conflits et le changement de mois au Maroc.
-- `python verifier.py` compare les archives, les identifiants MongoDB, les quatre vues, les pipelines et les fichiers Charts. Lancer ce contrôle après actualisation et à flux arrêté.
-- [Contrôle DAX du jeu initial](resultats/controle_dax.json) conserve les requêtes et réponses obtenues dans Power BI Desktop, y compris un filtre sans données. Ce relevé reste celui du lot de référence.
+```powershell
+python -m unittest -v test_projet
+python verifier.py
+```
+
+Les [neuf tests d’intégration](test_projet.py) créent leurs propres bases temporaires. Ils couvrent le flux parallèle, la reprise partielle, les erreurs JSON, les doublons, les conflits, une panne simulée de connexion, la frontière entre deux mois et l’altération des tables de faits.
+
+Le [contrôle indépendant](verifier.py) relit les archives en local, recalcule les chiffres et les compare aux identifiants de la base, aux quatre vues, aux pipelines, aux exports Charts et aux deux tables de faits. L’exécuter après actualisation, à flux arrêté.
+
+**Pour approfondir** · [Revue critique et corrections](docs/REVUE.md) · [Rapport détaillé en Markdown](docs/RAPPORT.md)
+
+<details>
+<summary><b>Comment mettre à jour cette documentation ?</b></summary>
+
+Modifier `README.md` ou les fichiers de [docs/architecture](docs/architecture/). Pour reconstruire la version HTML avec les SVG incorporés, exécuter les deux commandes suivantes. Cette dépendance est réservée à la documentation.
+
+```powershell
+python -m pip install markdown-it-py
+python outils/documentation.py
+```
+
+</details>
+
+<a id="depannage"></a>
+## Dépannage
+
+| Symptôme | Vérification |
+|---|---|
+| MongoDB ne répond pas | Vérifier le service MongoDB et le port 27017. Les paramètres sont dans [commun.py](commun.py). |
+| Une commande manque | Examiner `data/sources/`, puis le fichier de motif `.txt` dans `data/rejets/`. Corriger le JSON avant de le redéposer dans le dossier du bon canal. |
+| Les chiffres restent anciens | Arrêter le flux, lancer `python projet.py actualiser`, puis actualiser le PBIX ou recharger le HTML. |
+| Les totaux diffèrent du lot de référence | Vérifier les filtres et la présence de nouvelles commandes. Le mode direct conserve l’historique et ajoute ses propres ventes. |
+| Power BI ne trouve pas le JSON | [Préparer une copie locale](#powerbi) ou corriger le paramètre `Fichier` du PBIX. |
 
 <a id="auteur"></a>
 ## Une dernière requête

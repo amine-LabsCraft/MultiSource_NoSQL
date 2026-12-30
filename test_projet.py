@@ -1,4 +1,5 @@
 """Tests sur une base et des répertoires temporaires, sans modifier multi_market."""
+import json
 import random
 import tempfile
 import threading
@@ -16,7 +17,9 @@ from pymongo.errors import AutoReconnect
 from analyses import RAPPORTS, installer_vues
 from collecte import initialiser, passage, surveiller, traiter, valider
 from commun import CANAUX, ZONE, connexion
-from simulation import commande, deposer, flux
+from projet import historique_initial
+from simulation import commande, commande_historique, deposer, flux, historique
+from verifier import controle
 
 
 class Integration(unittest.TestCase):
@@ -72,6 +75,65 @@ class Integration(unittest.TestCase):
             traiter(f, "web", col, self.data)
         self.assertTrue(f.is_file())
         self.assertEqual(passage(self.col, self.data), {"insérées": 1})
+
+    def test_cles_repetees(self):
+        f = deposer(self.doc, self.data)
+        contenu = f.read_text(encoding="utf-8")
+        f.write_text(contenu.replace('"quantite":', '"quantite": 99, "quantite":', 1),
+                     encoding="utf-8")
+        self.assertEqual(passage(self.col, self.data), {"rejets": 1})
+        self.assertEqual(self.col.count_documents({}), 0)
+        motif = next((self.data / "rejets").rglob("*.txt"))
+        self.assertIn("quantite", motif.read_text(encoding="utf-8"))
+
+    def test_reprise_historique_partielle(self):
+        data = self.data / "data"
+        historique("web", 1, data=data)
+        # Une deuxième commande du même canal ne remplace pas la référence manquante.
+        deposer(self.doc, data)
+        self.assertEqual(passage(self.col, data), {"insérées": 2})
+        for _ in range(2):
+            historique_initial(self.db, self.data, nombre=2)
+            self.assertEqual(self.col.count_documents({}), 7)
+            self.assertEqual(len(list((data / "archive").rglob("*.json"))), 7)
+            self.assertIsNotNone(self.col.find_one({"order_id": "MM-2025-WEB-00002"}))
+
+    def test_restauration_clone(self):
+        archives = self.data / "data" / "archive"
+        for canal, source in CANAUX.items():
+            dossier = archives / source
+            dossier.mkdir(parents=True)
+            identifiant = f"MM-2025-{canal.upper()}-00001"
+            doc = commande_historique(canal, identifiant)
+            (dossier / f"{identifiant}.json").write_text(
+                json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8", newline="\r\n")
+        originaux = {f: f.read_bytes() for f in archives.rglob("*.json")}
+        historique_initial(self.db, self.data, nombre=1)
+        self.assertEqual(self.col.count_documents({}), 3)
+        self.assertEqual({f: f.read_bytes() for f in archives.rglob("*.json")}, originaux)
+        # Une archive divergente et un fichier sans lien restent intacts.
+        autre = archives / "site_web" / "inconnu.json"
+        autre.write_bytes(b"{}")
+        modifie = archives / "site_web" / "MM-2025-WEB-00002.json"
+        modifie.write_bytes(b'{"champ":"original"}')
+        historique_initial(self.db, self.data, nombre=2)
+        self.assertEqual(self.col.count_documents({}), 6)
+        self.assertEqual(autre.read_bytes(), b"{}")
+        self.assertEqual(modifie.read_bytes(), b'{"champ":"original"}')
+        self.assertEqual(len(list(archives.rglob("*.json"))), 8)
+
+    def test_controle_faits_powerbi(self):
+        historique_initial(self.db, self.data, nombre=2)
+        controle(self.db, self.data, minimum=2)
+        fichier = self.data / "resultats" / "modele.json"
+        original = fichier.read_text(encoding="utf-8")
+        for table, colonne in (("activite", "ca_mad"), ("articles", "quantite")):
+            with self.subTest(table=table):
+                chiffres = json.loads(original)
+                chiffres[table][0][colonne] += 1
+                fichier.write_text(json.dumps(chiffres), encoding="utf-8")
+                with self.assertRaisesRegex(AssertionError, table):
+                    controle(self.db, self.data, minimum=2)
 
     def test_rapports(self):
         self.doc.update(date_commande="2025-01-31T23:30:00+00:00", statut_commande="payée",
