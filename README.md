@@ -61,7 +61,21 @@ Le repère sur **novembre** affiche les montants des trois canaux pour le meille
 
 **Présentation en un clic sous Windows.** Sur un poste déjà configuré, extraire le projet complet et double-cliquer sur [Lancer_MultiMarket.bat](Lancer_MultiMarket.bat). Il vérifie MongoDB, ouvre l’interface locale, le rapport Power BI et le [RunBook interactif](RunBook.html). Les générateurs restent à démarrer depuis l’interface. Le [RunBook imprimable](RunBook.pdf) contient le déroulé de six minutes et le dépannage.
 
-Pour vérifier le poste sans ouvrir de fenêtre ni démarrer de service, exécuter `.\Lancer_MultiMarket.bat --verifier` dans PowerShell.
+**Pour arrêter la démonstration**, double-cliquer sur [Arreter_MultiMarket.bat](Arreter_MultiMarket.bat), même si l’onglet est fermé. Le serveur arrête les générateurs, effectue un dernier passage de collecte si elle était active et libère le port. MongoDB reste en marche et les commandes sont conservées.
+
+### Commandes PowerShell
+
+Depuis le dossier du projet, choisir la commande voulue. Les scripts [Run.ps1](Run.ps1) et [Stop.ps1](Stop.ps1) fonctionnent aussi avec une interface lancée par le fichier BAT.
+
+| Action | Commande |
+|---|---|
+| Lancer l’interface, Power BI et le RunBook | `.\Run.ps1` |
+| Vérifier les prérequis sans démarrer de service | `.\Run.ps1 -Verifier` |
+| Afficher le port et les générateurs actifs | `.\Stop.ps1 -Etat` |
+| Arrêter la démonstration | `.\Stop.ps1` |
+| Demander aussi la fermeture du rapport MultiMarket dans Power BI | `.\Stop.ps1 -FermerPowerBI` |
+
+Le script recherche l’interface sur les ports locaux 8765 à 8769. Pour cibler une instance précise ou un port personnalisé, utiliser par exemple `.\Stop.ps1 -Port 8766`. Pour un flux lancé indépendamment avec `python projet.py direct`, utiliser **Ctrl+C** dans son terminal.
 
 | Objectif | Marche à suivre |
 |---|---|
@@ -133,7 +147,7 @@ db.commandes.aggregate([{"$group": {"_id": "$canal", "nombre": {"$sum": 1}}}])
 
 La console accepte aussi `findOne`, un filtre JSON seul ou une liste d’étapes d’agrégation. Elle se limite à la lecture de `commandes` et des quatre vues. Les résultats sont limités à 100 documents, environ 2 Mo de JSON et 4 secondes de calcul côté MongoDB. Aucun JavaScript n’est évalué.
 
-**Le démarrage d’un générateur écrit dans MongoDB.** La collecte des fichiers en attente démarre avec la première source et reste active après **Tout arrêter**. Fermer l’onglet laisse le serveur en marche. Utiliser **Arrêter le serveur local** ou **Ctrl+C** puis `python projet.py actualiser` pour mettre à jour les exports. Éviter de lancer en même temps un deuxième collecteur sur les mêmes dossiers.
+**Le démarrage d’un générateur écrit dans MongoDB.** La collecte des fichiers en attente démarre avec la première source et reste active après **Tout arrêter**. Fermer l’onglet laisse le serveur en marche. Utiliser **Arrêter le serveur local** ou `.\Stop.ps1` puis `python projet.py actualiser` pour mettre à jour les exports. Éviter de lancer en même temps un deuxième collecteur sur les mêmes dossiers.
 
 <a id="streaming"></a>
 ## Visualiser la génération et le streaming

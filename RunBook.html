@@ -99,7 +99,7 @@ td:first-child{width:31%;font-weight:600}table{border-collapse:collapse;width:10
 <p>Garder le dossier complet sur le PC. Si OneDrive affiche un nuage, rendre les fichiers disponibles hors ligne. Brancher le chargeur et vérifier le vidéoprojecteur.</p>
 <p>Dans PowerShell, depuis le dossier du projet, tester le poste sans ouvrir les fenêtres ni démarrer le service.</p>
 <div class="query"><code>.\Lancer_MultiMarket.bat --verifier</code><button>Copier</button></div>
-<p>Pour répéter sans écrire de commandes, ouvrir <a href="Flux.html" target="_blank">Flux.html</a>. Pour la présentation connectée, double-cliquer sur le BAT.</p>
+<p>Pour répéter sans écrire de commandes, ouvrir <a href="Flux.html" target="_blank">Flux.html</a>. Pour démarrer la présentation, double-cliquer sur <strong>Lancer_MultiMarket.bat</strong> ou exécuter <code>.\Run.ps1</code> dans PowerShell.</p>
 <h2>Si quelque chose bloque</h2>
 <table><thead><tr><th>Symptôme</th><th>Action</th></tr></thead>
 <tbody>
@@ -114,7 +114,7 @@ td:first-child{width:31%;font-weight:600}table{border-collapse:collapse;width:10
 <h2>Si le professeur demande une actualisation</h2>
 <p>Après l’arrêt du serveur, exécuter <code>python projet.py actualiser</code> puis <code>python verifier.py</code>. Rouvrir le tableau HTML. Dans Power BI, utiliser <strong>Accueil &gt; Actualiser</strong> si le modèle pointe vers le fichier local <code>resultats/modele.json</code>.</p>
 <h2>À la fin de la démonstration</h2>
-<p>Dans <strong>Générateurs</strong>, cliquer sur <strong>Tout arrêter</strong> si une source tourne encore. Attendre que le compteur <strong>En attente</strong> revienne à zéro. Cliquer en bas de page sur <strong>Arrêter le serveur local</strong> et confirmer. Fermer Power BI. MongoDB reste disponible sur le PC.</p>
+<p>Double-cliquer sur <strong>Arreter_MultiMarket.bat</strong> ou exécuter <code>.\Stop.ps1</code> dans PowerShell. Le serveur arrête les générateurs et termine la collecte. Vérifier avec <code>.\Stop.ps1 -Etat</code>. Fermer Power BI séparément. MongoDB reste en marche.</p>
 <div class="links"><a href="Flux.html" target="_blank">Démo hors ligne</a><a href="Tableau_de_bord.html" target="_blank">Tableau web</a><a href="docs/tableau-power-bi.png" target="_blank">Capture Power BI</a><a href="output/pdf/Rapport-MultiMarket-ENSA.pdf" target="_blank">Rapport ENSA</a></div>
 <div class="bottom"><span>MultiMarket · Guide de démonstration local</span><span>02 / 02</span></div>
 </article>

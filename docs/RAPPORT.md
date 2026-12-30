@@ -1,6 +1,8 @@
 # MultiMarket | Des commandes aux indicateurs
 
-**Amine Ait Ali** · Informatique et Ingénierie de Données, 2e année
+Réalisé par **Amine AIT ALI**, **Ikram EL-MOUHTARIF** et **Hafsa CHAFFII**
+
+Informatique et Ingénierie de Données, 2e année
 
 Université Sultan Moulay Slimane · École Nationale des Sciences Appliquées de Khouribga
 
