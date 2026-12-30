@@ -63,10 +63,10 @@ button{position:sticky;left:0;top:0;background:white;color:var(--ink);font:inher
 <nav aria-label="Sommaire"><a href="#debut">Vue d’ensemble</a>__LIENS__</nav>
 <footer>Amine Ait Ali<br>Jeu de référence de 2025</footer></aside><main>"""
 FIN = """</main></div>
-<dialog aria-label="Schéma agrandi"><button type="button">Fermer</button><img alt=""></dialog>
+<dialog aria-label="Image agrandie"><button type="button">Fermer</button><img alt=""></dialog>
 <script>
 const zoom=document.querySelector('dialog'),large=zoom.querySelector('img');
-for(const pic of document.querySelectorAll('main a[href^="docs/architecture/"] img, main a[href^="docs/interface/"] img')){
+for(const pic of document.querySelectorAll('main a[href^="docs/"] img')){
  pic.parentElement.addEventListener('click',e=>{
   if(e.ctrlKey||e.metaKey||e.shiftKey)return;
   e.preventDefault();large.src=pic.src;large.alt=pic.alt;zoom.showModal();zoom.scrollTo(0,0);

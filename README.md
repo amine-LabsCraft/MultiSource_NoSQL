@@ -2,13 +2,13 @@
 
 Comment comparer les ventes d’un site web, d’une application mobile et d’une boutique quand chaque canal dépose ses propres fichiers ? MultiMarket suit chaque commande depuis le **JSON** jusqu’aux indicateurs de **MongoDB** et de **Power BI**. Le projet utilise des données simulées et fonctionne en local.
 
-[Interface MongoDB](#interface) · [Génération et streaming](#streaming) · [Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket-ENSA.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
+[Aperçu Power BI](#apercu-power-bi) · [Tableau de bord web](#apercu-web) · [Interface MongoDB](#interface) · [Génération et streaming](#streaming) · [Rapport du projet](output/pdf/Rapport-MultiMarket-ENSA.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
 
 [![Vue complète de MultiMarket. Trois simulateurs déposent des fichiers JSON. Le collecteur enregistre les commandes dans MongoDB. Les ventes portent sur les 1 364 commandes payées et le taux d’annulation sur l’ensemble des 1 500 commandes. Le reporting local est séparé de l’import manuel dans Atlas.](docs/architecture/multimarket.svg)](docs/architecture/multimarket.svg)
 
 **Le projet en une image** · [Agrandir le SVG](docs/architecture/multimarket.svg) · [Télécharger le PNG haute résolution](docs/architecture/multimarket.png) · [Lire la documentation hors ligne](README.html)
 
-[Résultats](#resultats) · [Démarrage](#demarrage) · [Interface](#interface) · [Streaming](#streaming) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
+[Résultats](#resultats) · [Tableaux de bord](#tableaux-de-bord) · [Démarrage](#demarrage) · [Interface](#interface) · [Streaming](#streaming) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
 
 <a id="resultats"></a>
 ## Que révèlent les ventes de 2025 ?
@@ -32,6 +32,29 @@ Le câble USB-C arrive en tête avec **484 unités** sur 4 129 vendues. Novembre
 Chaque commande payée a le même poids dans la moyenne. On divise le CA total par le nombre total de commandes payées, soit `1 655 505,60 ÷ 1 364 = 1 213,71 MAD` après arrondi. Faire la moyenne des trois paniers donnerait autant de poids au mobile avec 435 ventes qu’à la boutique avec 485 ventes.
 
 </details>
+
+<a id="tableaux-de-bord"></a>
+## Les ventes de 2025 dans Power BI et sur le web
+
+Les deux tableaux de bord présentent les mêmes 1 500 commandes, tous canaux confondus. Cliquer sur une capture pour l’agrandir.
+
+<a id="apercu-power-bi"></a>
+### Power BI Desktop
+
+Le graphique des annulations montre l’écart entre le mobile (**13 %**) et la boutique (**3 %**). Les filtres **Canal** et **Mois** permettent de comparer les ventes et le classement des produits sur une même période.
+
+[![Tableau de bord Power BI de MultiMarket en 2025 avec les ventes mensuelles, les dix produits les plus vendus, les taux d’annulation et le panier moyen par canal.](docs/tableau-power-bi.png)](docs/tableau-power-bi.png)
+
+[Télécharger le rapport Power BI](reporting/PowerBI/MultiMarket.pbix) · [Configurer le modèle](#powerbi)
+
+<a id="apercu-web"></a>
+### Tableau de bord web
+
+Le repère sur **novembre** affiche les montants des trois canaux pour le meilleur mois de l’année. Le classement à droite reste annuel, avec **484 câbles USB-C** vendus.
+
+[![Interface web du tableau de bord avec les filtres de 2025, le détail des ventes de novembre par canal et le classement annuel des produits.](docs/tableau-de-bord.png)](docs/tableau-de-bord.png)
+
+[Télécharger le tableau HTML interactif](Tableau_de_bord.html) · [Voir les trois onglets de l’interface MongoDB](#interface)
 
 <a id="demarrage"></a>
 ## Démarrer selon son objectif
