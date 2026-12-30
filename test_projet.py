@@ -11,7 +11,7 @@ from decimal import Decimal
 from pathlib import Path
 from unittest.mock import Mock
 from urllib.error import HTTPError
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from uuid import uuid4
 
 from pymongo.errors import AutoReconnect
@@ -19,6 +19,7 @@ from pymongo.errors import AutoReconnect
 from analyses import RAPPORTS, installer_vues
 from collecte import initialiser, passage, surveiller, traiter, valider
 from commun import CANAUX, ZONE, connexion
+from interface import Interface, explorer, requete
 from projet import historique_initial
 from simulation import commande, commande_historique, deposer, flux, historique
 from suivi import visualiser
@@ -153,6 +154,52 @@ class Integration(unittest.TestCase):
         self.assertEqual(r["panier_moyen"][0]["panier_mad"].to_decimal(), Decimal("3.65"))
         self.assertEqual(r["annulations"][0]["taux_pct"], 33.33)
         self.assertEqual([d["quantite"] for d in r["top_produits"]], [3, 2])
+
+    def test_console_mongo(self):
+        self.col.insert_one(valider(self.doc, "web"))
+        self.col.insert_one(valider(dict(self.doc, order_id="t2", statut_commande="annulée"), "web"))
+        installer_vues(self.db)
+        self.assertEqual(requete(self.db, 'db.commandes.countDocuments({})')["lignes"], [{"nombre": 2}])
+        self.assertEqual(len(requete(self.db, 'db.commandes.find({}).limit(1)')["lignes"]), 1)
+        self.assertEqual(requete(self.db, '{"order_id":"t1"}')["lignes"][0]["order_id"], "t1")
+        self.assertEqual(requete(self.db, '[{"$count":"n"}]')["lignes"], [{"n": 2}])
+        for nom in RAPPORTS:
+            self.assertIn("lignes", requete(self.db, f"db.v_{nom}.find()"))
+        self.assertEqual(explorer(self.db, {"recherche": "T2"})["canaux"][0]["ca"], 0)
+        for interdit in ('db.commandes.deleteMany({})', 'db.autre.find({})', '{"$where":"true"}',
+                         '[{"$out":"test"}]', '[{"$merge":"test"}]', '[{"$lookup":{}}]',
+                         '[{"$project":{"x":{"$function":{}}}}]', 'db.commandes.find({}).limit(501)'):
+            with self.subTest(interdit=interdit), self.assertRaises(ValueError):
+                requete(self.db, interdit)
+        self.assertEqual(self.col.count_documents({}), 2)
+
+    def test_interface_locale(self):
+        app = Interface(self.db, self.data)
+        self.addCleanup(app.fermer)
+        with visualiser(self.data, application=app) as suivi:
+            def appel(route, corps, origine):
+                req = Request(suivi.url + "api/" + route, json.dumps(corps).encode(),
+                              {"Content-Type": "application/json", "Origin": origine, "X-MultiMarket": "1"})
+                with urlopen(req, timeout=5) as rep:
+                    return json.load(rep)
+
+            origine = suivi.url.rstrip("/")
+            lancement = {"action": "demarrer", "canal": "tous", "nombre": 1}
+            with self.assertRaises(HTTPError) as erreur:
+                appel("generateurs", lancement, "https://example.org")
+            self.assertEqual(erreur.exception.code, 403)
+            self.assertFalse(appel("etat", {}, origine)["collecte"])
+            self.assertEqual(appel("explorer", {}, origine)["lignes"], [])
+            appel("generateurs", lancement, origine)
+            limite = time.monotonic() + 7
+            while self.col.count_documents({}) < 3 and time.monotonic() < limite:
+                time.sleep(.1)
+            self.assertEqual(self.col.count_documents({}), 3)
+            self.assertEqual(len(appel("explorer", {}, origine)["canaux"]), 3)
+            appel("generateurs", {"action": "demarrer", "canal": "web"}, origine)
+            self.assertEqual(appel("etat", {}, origine)["actifs"], ["web"])
+            self.assertEqual(appel("generateurs", {"action": "arreter", "canal": "tous"}, origine)["actifs"], [])
+            self.assertTrue(appel("quitter", {}, origine)["fermeture"])
 
     def test_visualisation(self):
         with visualiser(self.data) as suivi:

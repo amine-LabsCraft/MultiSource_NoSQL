@@ -77,7 +77,9 @@ def direct(db, suivi=None):
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(message)s")
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=["initialiser", "direct", "actualiser"])
+    p.add_argument("action", choices=["initialiser", "direct", "actualiser", "interface"])
+    p.add_argument("--port", type=int, default=8765, help="port de l’interface locale")
+    p.add_argument("--sans-navigateur", action="store_true", help="ne pas ouvrir de nouvel onglet")
     p.add_argument("--visualiser", action="store_true", help="ouvrir le suivi du flux en mode direct")
     args = p.parse_args()
     if args.visualiser and args.action != "direct":
@@ -85,7 +87,10 @@ if __name__ == "__main__":
     with connexion() as client:
         db = client[BASE]
         action = args.action
-        if action == "initialiser":
+        if action == "interface":
+            from interface import lancer_interface
+            lancer_interface(db, args.port, not args.sans_navigateur)
+        elif action == "initialiser":
             historique_initial(db)
         elif args.visualiser:
             import webbrowser

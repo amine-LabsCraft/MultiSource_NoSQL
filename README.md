@@ -2,13 +2,13 @@
 
 Comment comparer les ventes d’un site web, d’une application mobile et d’une boutique quand chaque canal dépose ses propres fichiers ? MultiMarket suit chaque commande depuis le **JSON** jusqu’aux indicateurs de **MongoDB** et de **Power BI**. Le projet utilise des données simulées et fonctionne en local.
 
-[Génération et streaming](#streaming) · [Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
+[Interface MongoDB](#interface) · [Génération et streaming](#streaming) · [Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket-ENSA.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
 
 [![Vue complète de MultiMarket. Trois simulateurs déposent des fichiers JSON. Le collecteur enregistre les commandes dans MongoDB. Les ventes portent sur les 1 364 commandes payées et le taux d’annulation sur l’ensemble des 1 500 commandes. Le reporting local est séparé de l’import manuel dans Atlas.](docs/architecture/multimarket.svg)](docs/architecture/multimarket.svg)
 
 **Le projet en une image** · [Agrandir le SVG](docs/architecture/multimarket.svg) · [Télécharger le PNG haute résolution](docs/architecture/multimarket.png) · [Lire la documentation hors ligne](README.html)
 
-[Résultats](#resultats) · [Démarrage](#demarrage) · [Streaming](#streaming) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
+[Résultats](#resultats) · [Démarrage](#demarrage) · [Interface](#interface) · [Streaming](#streaming) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
 
 <a id="resultats"></a>
 ## Que révèlent les ventes de 2025 ?
@@ -38,9 +38,10 @@ Chaque commande payée a le même poids dans la moyenne. On divise le CA total p
 
 | Objectif | Marche à suivre |
 |---|---|
+| Explorer MongoDB, piloter les générateurs et tester des requêtes | Lancer `python projet.py interface` puis ouvrir [l’interface locale](#interface). |
 | Voir une commande passer du générateur au collecteur | Télécharger [Flux.html](Flux.html), puis l’ouvrir dans un navigateur. La démo fonctionne hors ligne. |
 | Explorer les données sans installation | Télécharger ou extraire [Tableau_de_bord.html](Tableau_de_bord.html), puis ouvrir ce fichier dans un navigateur. |
-| Présenter le projet | Ouvrir le [rapport](output/pdf/Rapport-MultiMarket.pdf) ou le [support de quatre pages](output/pdf/MultiMarket.pdf). |
+| Présenter le projet | Ouvrir le [rapport](output/pdf/Rapport-MultiMarket-ENSA.pdf) ou le [support de quatre pages](output/pdf/MultiMarket.pdf). |
 | Reproduire le traitement | Démarrer MongoDB, puis exécuter les commandes ci-dessous. |
 | Modifier le modèle Power BI | Préparer une [copie locale du projet](#powerbi) avec le chemin de cette machine. |
 
@@ -57,6 +58,36 @@ python verifier.py
 ```
 
 Sur une installation neuve, le contrôle doit retrouver **1 500 commandes, 136 annulations, 4 129 unités et 1 655 505,60 MAD**. L’initialisation réutilise les fichiers historiques conformes de `data/archive/` et vérifie les identifiants attendus pour chacun des trois lots de 2025. Une nouvelle commande en direct ne peut pas masquer une commande historique manquante.
+
+<a id="interface"></a>
+## Piloter MultiMarket depuis le navigateur
+
+Après le [chargement initial](#demarrage), lancer la commande suivante depuis le dossier du projet.
+
+```powershell
+python projet.py interface
+```
+
+Le navigateur ouvre `http://127.0.0.1:8765/` sur ce poste. Si le port est occupé, choisir un autre port avec `python projet.py interface --port 8766`. Le serveur écoute uniquement sur la boucle locale. Ouvrir la page ne démarre aucun générateur.
+
+| Onglet | Première manipulation |
+|---|---|
+| **Données** | Filtrer sur Web et rechercher `MM-2025-WEB-00001`. Cliquer sur la ligne pour lire le document. Les filtres recalculent les indicateurs et les parts de chiffre d’affaires. |
+| **Générateurs** | Choisir un fichier par canal puis **Tout démarrer** pour ajouter trois commandes. Chaque source peut aussi fonctionner seule ou en continu. Suivre les insertions dans le journal. |
+| **Requêtes** | Choisir un exemple, modifier son argument JSON puis appuyer sur **Ctrl + Entrée**. Passer du tableau au JSON ou télécharger les résultats. |
+
+**Exemples à exécuter séparément**
+
+```javascript
+db.commandes.find({"canal": "web", "statut_commande": "payée"}).limit(5)
+db.commandes.countDocuments({"statut_commande": "annulée"})
+db.v_top_produits.find({})
+db.commandes.aggregate([{"$group": {"_id": "$canal", "nombre": {"$sum": 1}}}])
+```
+
+La console accepte aussi `findOne`, un filtre JSON seul ou une liste d’étapes d’agrégation. Elle se limite à la lecture de `commandes` et des quatre vues. Les résultats sont limités à 100 documents, environ 2 Mo de JSON et 4 secondes de calcul côté MongoDB. Aucun JavaScript n’est évalué.
+
+**Le démarrage d’un générateur écrit dans MongoDB.** La collecte des fichiers en attente démarre avec la première source et reste active après **Tout arrêter**. Fermer l’onglet laisse le serveur en marche. Utiliser **Arrêter le serveur local** ou **Ctrl+C** puis `python projet.py actualiser` pour mettre à jour les exports. Éviter de lancer en même temps un deuxième collecteur sur les mêmes dossiers.
 
 <a id="streaming"></a>
 ## Visualiser la génération et le streaming
@@ -218,7 +249,7 @@ python -m unittest -v test_projet
 python verifier.py
 ```
 
-Les [dix tests d’intégration](test_projet.py) créent leurs propres bases temporaires. Ils couvrent le suivi visuel des dépôts, le flux parallèle, la reprise partielle, les erreurs JSON, les doublons, les conflits, une panne simulée de connexion, la frontière entre deux mois et l’altération des tables de faits.
+Les [douze tests d’intégration](test_projet.py) créent leurs propres bases temporaires. Ils couvrent la console de lecture, le pilotage des générateurs, le suivi visuel des dépôts, le flux parallèle, la reprise partielle, les erreurs JSON, les doublons, les conflits, une panne simulée de connexion, la frontière entre deux mois et l’altération des tables de faits.
 
 Le [contrôle indépendant](verifier.py) relit les archives en local, recalcule les chiffres et les compare aux identifiants de la base, aux quatre vues, aux pipelines, aux exports Charts et aux deux tables de faits. L’exécuter après actualisation, à flux arrêté.
 

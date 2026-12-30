@@ -1,10 +1,13 @@
-"""Observation locale du flux de fichiers, sans écriture depuis le navigateur."""
+"""Observation locale du flux et accès optionnel à l’interface de pilotage."""
 import json
 from collections import Counter, deque
 from contextlib import contextmanager
 from datetime import datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock, Thread
+
+from bson import json_util
+from pymongo.errors import ExecutionTimeout, OperationFailure, PyMongoError
 
 from commun import CANAUX, DATA, RACINE, ZONE
 
@@ -51,9 +54,13 @@ class Suivi:
 
 
 @contextmanager
-def visualiser(data=DATA):
+def visualiser(data=DATA, *, application=None, port=0):
     suivi = Suivi()
     page = (RACINE / "Flux.html").read_bytes().replace(b'data-mode="demo"', b'data-mode="direct"', 1)
+    accueil = page
+    if application is not None:
+        application.suivi = suivi
+        accueil = (RACINE / "reporting/interface.html").read_bytes()
 
     class Serveur(ThreadingHTTPServer):
         def service_actions(self):
@@ -67,6 +74,8 @@ def visualiser(data=DATA):
                     continue
 
     class Page(BaseHTTPRequestHandler):
+        timeout = 10
+
         def log_message(self, *args):
             pass
 
@@ -75,20 +84,60 @@ def visualiser(data=DATA):
                 self.send_error(403)
                 return
             if self.path == "/":
+                contenu, mime = accueil, "text/html"
+            elif self.path == "/interface.js" and application is not None:
+                contenu, mime = (RACINE / "reporting/interface.js").read_bytes(), "text/javascript"
+            elif self.path == "/flux" and application is not None:
                 contenu, mime = page, "text/html"
             elif self.path == "/flux.json":
                 contenu, mime = suivi.instantane(), "application/json"
+            elif self.path == "/favicon.ico":
+                self.repondre(b"", "image/x-icon", 204)
+                return
             else:
                 self.send_error(404)
                 return
-            self.send_response(200)
+            self.repondre(contenu, mime)
+
+        def do_POST(self):
+            if application is None or self.headers.get("Host") != self.server.adresse or (
+                    self.headers.get("Origin") != "http://" + self.server.adresse or
+                    self.headers.get("X-MultiMarket") != "1" or
+                    self.headers.get_content_type() != "application/json"):
+                self.send_error(403)
+                return
+            try:
+                taille = int(self.headers.get("Content-Length", -1))
+                if not 0 < taille <= 32768:
+                    raise ValueError("Requête limitée à 32 Ko.")
+                options = json.loads(self.rfile.read(taille))
+                if not isinstance(options, dict):
+                    raise ValueError("Objet JSON attendu.")
+                resultat = application.api(self.path, options)
+                self.repondre(json_util.dumps(resultat).encode(), "application/json")
+                return
+            except ExecutionTimeout:
+                message = "Délai dépassé. Réduisez le périmètre de la requête."
+            except OperationFailure as exc:
+                message = (exc.details or {}).get("errmsg", "Opération MongoDB refusée.")[:400]
+            except PyMongoError:
+                message = "MongoDB ne répond pas. Vérifiez le service local sur le port 27017."
+            except (ValueError, TypeError, RecursionError, OverflowError) as exc:
+                message = str(exc)[:400]
+            self.repondre(json.dumps({"erreur": message}).encode(), "application/json", 400)
+
+        def repondre(self, contenu, mime, statut=200):
+            self.send_response(statut)
+            self.send_header("X-Frame-Options", "SAMEORIGIN")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'self'")
             self.send_header("Content-Type", mime + "; charset=utf-8")
             self.send_header("Cache-Control", "no-store")
             self.send_header("Content-Length", str(len(contenu)))
             self.end_headers()
             self.wfile.write(contenu)
 
-    with Serveur(("127.0.0.1", 0), Page) as serveur:
+    with Serveur(("127.0.0.1", port), Page) as serveur:
         serveur.adresse = "127.0.0.1:" + str(serveur.server_port)
         suivi.url = "http://" + serveur.adresse + "/"
         thread = Thread(target=serveur.serve_forever, args=(0.35,), daemon=True)

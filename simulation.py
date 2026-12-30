@@ -82,16 +82,22 @@ def historique(canal, nombre=500, annee=2025, data=DATA, *, deja_presents=()):
     print(f"{canal} | {nouveaux} nouveaux fichiers déposés pour {annee}", flush=True)
 
 
-def flux(canal, nombre=None, data=DATA):
+def flux(canal, nombre=None, data=DATA, *, arret=None):
     rng = random.Random()
     i = 0
     while nombre is None or i < nombre:
+        if arret is not None and arret.is_set():
+            return
         doc = commande(canal, rng, datetime.now(ZONE), f"MM-{canal}-{uuid4().hex}")
         chemin = deposer(doc, data)
         print(f"{doc['date_commande']} | {chemin.name}", flush=True)
         i += 1
         if nombre is None or i < nombre:
-            time.sleep(rng.uniform(2, 5))
+            delai = rng.uniform(2, 5)
+            if arret is None:
+                time.sleep(delai)
+            elif arret.wait(delai):
+                return
 
 
 def lancer(canal):
