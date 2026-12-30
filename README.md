@@ -59,6 +59,10 @@ Le repère sur **novembre** affiche les montants des trois canaux pour le meille
 <a id="demarrage"></a>
 ## Démarrer selon son objectif
 
+**Présentation en un clic sous Windows.** Sur un poste déjà configuré, extraire le projet complet et double-cliquer sur [Lancer_MultiMarket.bat](Lancer_MultiMarket.bat). Il vérifie MongoDB, ouvre l’interface locale, le rapport Power BI et le [RunBook interactif](RunBook.html). Les générateurs restent à démarrer depuis l’interface. Le [RunBook imprimable](RunBook.pdf) contient le déroulé de six minutes et le dépannage.
+
+Pour vérifier le poste sans ouvrir de fenêtre ni démarrer de service, exécuter `.\Lancer_MultiMarket.bat --verifier` dans PowerShell.
+
 | Objectif | Marche à suivre |
 |---|---|
 | Explorer MongoDB, piloter les générateurs et tester des requêtes | Lancer `python projet.py interface` puis ouvrir [l’interface locale](#interface). |

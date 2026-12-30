@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiMarket · RunBook de démonstration</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#102b45;--teal:#006d61;--line:#cfdee6;--gray:#425d70}
+body{margin:0;color:var(--navy);background:#edf3f7;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:1010px;margin:26px auto;padding:0 15px}
+article{background:white;padding:32px 40px;margin:0 0 24px;border-radius:16px}
+header,.links,.query,.bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:22px}.brand{display:flex;gap:10px;align-items:center;font-size:21px;font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,36px);line-height:1.2;letter-spacing:-1px}
+h2{font-size:20px;margin:20px 0 7px}h3{font-size:18px}p{margin:6px 0}
+a{color:var(--teal);font-weight:600;text-underline-offset:3px}
+button,.action{border:1px solid #acc5d0;background:white;cursor:pointer;font:inherit;font-size:14px;font-weight:600;color:var(--navy);padding:6px 12px;border-radius:7px;text-decoration:none}
+.action{background:var(--teal);color:white;border-color:var(--teal)}
+button:hover{background:#e7f8f4}button:focus-visible,a:focus-visible{outline:3px solid #d97a1c;outline-offset:3px}
+.links{justify-content:flex-start;margin:17px 0;gap:10px 20px}
+.lead{color:var(--gray);font-size:17px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0;padding:16px 20px;background:var(--navy);color:#c7dce7;border-radius:10px}
+.strip b{display:block;color:white;font-size:21px;line-height:1.3}
+.strip div:first-child b{color:#82e9d2}
+.step{display:grid;grid-template-columns:108px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+.time{color:var(--teal);font-weight:700;font-size:15px;white-space:nowrap}
+label{cursor:pointer;display:flex;align-items:center;gap:10px}
+input{width:18px;height:18px;accent-color:var(--teal);margin:0;flex-shrink:0}
+.step p:last-child{margin-bottom:0}.step p{color:#253f54}
+code{font: .92em/1.5 Consolas,monospace;overflow-wrap:anywhere;color:#035b60}
+.query{background:#eef5f7;padding:7px 11px;margin:8px 0;border-radius:6px}
+.query button{font-size:13px;padding:4px 8px}
+aside{padding:12px 17px;background:#fff5df;border-left:4px solid #ce841a;margin:17px 0;color:#583b0c}
+.bottom{font-size:14px;color:var(--gray);margin-top:19px}
+tr:not(:last-child) td{border-bottom:1px solid var(--line)}
+td,th{text-align:left;vertical-align:top;padding:10px 8px}th{background:#e9f2f6}
+td:first-child{width:31%;font-weight:600}table{border-collapse:collapse;width:100%;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:650px){article{padding:20px 16px}.step,.strip{grid-template-columns:1fr;gap:6px}main{padding:0 8px;margin:8px auto}.strip div{display:flex;flex-direction:column}td{padding:8px 3px;font-size:14px}.links{gap:9px 13px}.time{font-size:13px}}
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ body{font-size:10.5pt;line-height:1.31;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main,article{max-width:none;margin:0;padding:0;border-radius:0}
+ article+article{break-before:page}
+ header{margin-bottom:14px}.brand{font-size:15pt}
+ h1{font-size:23pt}h2{font-size:14pt;margin-top:15px}h3{font-size:12pt}
+ .strip{grid-template-columns:repeat(3,1fr);padding:12px 15px;margin:14px 0}.strip b{font-size:14pt}
+ .step{grid-template-columns:85px 1fr;gap:10px;padding:9px 0}.time{font-size:10pt}
+ button,.links,input,.screen,a.action{display:none!important}
+ .lead{font-size:11pt}.query{padding:6px 10px;margin:5px 0}
+ .bottom{font-size:9pt}aside{margin:12px 0;padding:11px 13px}
+ td,th{padding:6px}a{color:inherit;text-decoration:none}
+ #secours{font-size:10pt}#secours h2{margin:11px 0 4px}
+}
+</style>
+</head>
+<body>
+<main>
+<article>
+<header><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#76e4cf"/><path d="M10 14h20v16H10z M15 16v-3a5 5 0 0 1 10 0v3M16 25v-2m4 2v-4m4 4v-6" stroke="#102940" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>MultiMarket</div><span>RunBook · ENSA Khouribga</span><button onclick="window.print()">Imprimer</button></header>
+<h1>Présenter MultiMarket en six minutes</h1>
+<p class="lead">Double-cliquer sur <strong>Lancer_MultiMarket.bat</strong> dans le dossier du projet. Le lanceur ouvre le guide, l’interface MongoDB et le rapport Power BI.</p>
+<div class="links"><a class="action" data-vue="donnees" href="http://127.0.0.1:8765/#donnees" target="_blank" rel="noopener">Ouvrir l’interface</a><a href="output/pdf/MultiMarket.pdf" target="_blank">Support de présentation</a><a href="docs/architecture/multimarket.svg" target="_blank">Architecture</a><a href="#secours">Dépannage</a></div>
+<aside id="horsligne" hidden>Mode de secours. Ouvrir la <a href="Flux.html" target="_blank">simulation hors ligne</a> et le <a href="Tableau_de_bord.html" target="_blank">tableau de bord web</a>. Ces écrans ne nécessitent pas MongoDB.</aside>
+<div class="strip"><div><b>1 500</b>commandes initiales</div><div><b>3 × 3</b>nouveaux fichiers</div><div><b>1 509</b>après le premier essai</div></div>
+<div class="step"><div class="time">0:00 – 0:45</div><div>
+<h3><label><input type="checkbox">Présenter le trajet d’une commande</label></h3>
+<p>« Le web, le mobile et la boutique déposent chacun un fichier JSON par commande. Le collecteur vérifie les fichiers et les intègre dans MongoDB. Les agrégations alimentent les tableaux de bord. »</p>
+</div></div>
+<div class="step"><div class="time">0:45 – 1:45</div><div>
+<h3><label><input type="checkbox">Données · Montrer un panier</label></h3>
+<p>Vérifier <strong>MongoDB connecté</strong> et noter le total initial. Rechercher <code>MM-2025-WEB-00001</code>. Cliquer sur la ligne pour montrer trois clés USB et une batterie externe, soit <strong>554 MAD</strong>. Fermer la fiche et effacer les filtres.</p>
+</div></div>
+<div class="step"><div class="time">1:45 – 3:00</div><div>
+<h3><label><input type="checkbox">Générateurs · Créer neuf commandes</label></h3>
+<p>Régler <strong>Fichiers par canal</strong> sur <strong>3</strong>. Laisser <strong>En continu</strong> décoché. Cliquer une seule fois sur <strong>Tout démarrer</strong>. Suivre les trois sources et attendre neuf nouvelles insertions. Retourner dans Données et cliquer sur <strong>Actualiser</strong>.</p>
+<p>Chaque source attend 2 à 5 secondes entre deux fichiers. La collecte est programmée toutes les 2 secondes. L’index unique sur <code>order_id</code> évite les doubles insertions.</p>
+</div></div>
+<div class="step"><div class="time">3:00 – 4:30</div><div>
+<h3><label><input type="checkbox">Requêtes · Vérifier le résultat dans MongoDB</label></h3>
+<p>Coller chaque requête séparément et appuyer sur <strong>Ctrl + Entrée</strong>.</p>
+<div class="query"><code>db.commandes.countDocuments({})</code><button>Copier</button></div>
+<div class="query"><code>db.v_top_produits.find({})</code><button>Copier</button></div>
+<p>Choisir aussi l’exemple <strong>Commandes par canal</strong>, puis <strong>Exécuter</strong>. Au premier essai, chaque canal passe de 500 à 503 commandes.</p>
+</div></div>
+<div class="step"><div class="time">4:30 – 6:00</div><div>
+<h3><label><input type="checkbox">Power BI · Expliquer les résultats de 2025</label></h3>
+<p>Basculer vers <strong>MultiMarket.pbix</strong> avec <strong>Alt + Tab</strong>. Tous canaux et mois confondus, le rapport enregistré affiche <strong>1 655 505,60 MAD</strong>, 1 364 paiements, 4 129 unités vendues et 9,07 % d’annulations. Le web arrive en tête du chiffre d’affaires.</p>
+<p>Sélectionner <strong>web</strong> et <strong>2025-01</strong>. Vérifier les 36 paiements et les 61 322,30 MAD. Effacer les filtres.</p>
+</div></div>
+<aside><strong>En direct, les commandes sont conservées.</strong> Le résultat attendu est le total de départ + 9, même après une répétition. Le fichier Power BI présente le lot enregistré de 2025. Les nouveaux dépôts sont visibles dans MongoDB.</aside>
+<div class="bottom"><span>Amine Ait Ali · Data Warehouse et Big Data Warehouse</span><span>01 / 02</span></div>
+</article>
+<article id="secours">
+<header><div class="brand">MultiMarket</div><span>RunBook · Exploitation locale</span></header>
+<h1>Préparer, dépanner et arrêter</h1>
+<h2>Avant de passer devant le professeur</h2>
+<p>Garder le dossier complet sur le PC. Si OneDrive affiche un nuage, rendre les fichiers disponibles hors ligne. Brancher le chargeur et vérifier le vidéoprojecteur.</p>
+<p>Dans PowerShell, depuis le dossier du projet, tester le poste sans ouvrir les fenêtres ni démarrer le service.</p>
+<div class="query"><code>.\Lancer_MultiMarket.bat --verifier</code><button>Copier</button></div>
+<p>Pour répéter sans écrire de commandes, ouvrir <a href="Flux.html" target="_blank">Flux.html</a>. Pour la présentation connectée, double-cliquer sur le BAT.</p>
+<h2>Si quelque chose bloque</h2>
+<table><thead><tr><th>Symptôme</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Autorisation Windows</td><td>Le lanceur peut demander l’autorisation de démarrer le service local <strong>MongoDB</strong> si celui-ci est arrêté.</td></tr>
+<tr><td>MongoDB indisponible</td><td>Ouvrir <strong>Win + R</strong>, saisir <code>services.msc</code>, démarrer le service MongoDB puis relancer le fichier BAT. À défaut, utiliser le mode hors ligne.</td></tr>
+<tr><td>Onglet fermé ou port occupé</td><td>Relancer le BAT. Il réutilise l’interface disponible sur les ports 8765 à 8769. L’adresse habituelle est <code>http://127.0.0.1:8765/</code>. Consulter <code>.travail/lancement.log</code> en cas d’échec.</td></tr>
+<tr><td>Python ou bibliothèque absente</td><td>Utiliser Python 3.12. Depuis le dossier du projet, exécuter <code>python -m pip install -r requirements.txt</code> avec une connexion Internet si nécessaire.</td></tr>
+<tr><td>Base vide ou vues absentes</td><td>Sur une installation neuve avec les archives, exécuter <code>python projet.py initialiser</code> puis <code>python verifier.py</code>. Ne pas effacer une base qui contient déjà des commandes.</td></tr>
+<tr><td>Power BI ne s’ouvre pas</td><td>Ouvrir Power BI Desktop puis <strong>Fichier &gt; Ouvrir</strong>. Choisir <code>reporting/PowerBI/MultiMarket.pbix</code>. Au besoin, ouvrir <a href="Tableau_de_bord.html" target="_blank">Tableau_de_bord.html</a> et sélectionner 2025.</td></tr>
+<tr><td>Pas de nouvelles insertions</td><td>Vérifier le journal. Si la vue est figée, cliquer sur <strong>Reprendre</strong>. Attendre la fin de la collecte. Éviter de lancer un second collecteur.</td></tr>
+</tbody></table>
+<h2>Si le professeur demande une actualisation</h2>
+<p>Après l’arrêt du serveur, exécuter <code>python projet.py actualiser</code> puis <code>python verifier.py</code>. Rouvrir le tableau HTML. Dans Power BI, utiliser <strong>Accueil &gt; Actualiser</strong> si le modèle pointe vers le fichier local <code>resultats/modele.json</code>.</p>
+<h2>À la fin de la démonstration</h2>
+<p>Dans <strong>Générateurs</strong>, cliquer sur <strong>Tout arrêter</strong> si une source tourne encore. Attendre que le compteur <strong>En attente</strong> revienne à zéro. Cliquer en bas de page sur <strong>Arrêter le serveur local</strong> et confirmer. Fermer Power BI. MongoDB reste disponible sur le PC.</p>
+<div class="links"><a href="Flux.html" target="_blank">Démo hors ligne</a><a href="Tableau_de_bord.html" target="_blank">Tableau web</a><a href="docs/tableau-power-bi.png" target="_blank">Capture Power BI</a><a href="output/pdf/Rapport-MultiMarket-ENSA.pdf" target="_blank">Rapport ENSA</a></div>
+<div class="bottom"><span>MultiMarket · Guide de démonstration local</span><span>02 / 02</span></div>
+</article>
+</main>
+<script>
+const depart=location.hash.slice(1);
+if(/^876[5-9]$/.test(depart)){
+ document.querySelector('[data-vue]').href='http://127.0.0.1:'+depart+'/#donnees';
+}
+if(depart==='hors-ligne'){
+ document.getElementById('horsligne').hidden=false;
+ document.querySelector('[data-vue]').hidden=true;
+}
+for(const b of document.querySelectorAll('.query button')){
+ b.onclick=async()=>{
+  const code=b.previousElementSibling;
+  try{await navigator.clipboard.writeText(code.textContent);b.textContent='Copié'}
+  catch{const s=window.getSelection();s.selectAllChildren(code);b.textContent='Ctrl + C'}
+  setTimeout(()=>b.textContent='Copier',2000);
+ };
+}
+</script>
+</body></html>
