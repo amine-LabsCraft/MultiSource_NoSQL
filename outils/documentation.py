@@ -1,4 +1,4 @@
-"""Reconstruire README.html depuis le README et les SVG locaux (pip install markdown-it-py)."""
+"""Reconstruire le guide HTML avec ses images SVG et PNG (pip install markdown-it-py)."""
 import base64
 import json
 import re
@@ -66,7 +66,7 @@ FIN = """</main></div>
 <dialog aria-label="Schéma agrandi"><button type="button">Fermer</button><img alt=""></dialog>
 <script>
 const zoom=document.querySelector('dialog'),large=zoom.querySelector('img');
-for(const pic of document.querySelectorAll('main a[href^="docs/architecture"] img')){
+for(const pic of document.querySelectorAll('main a[href^="docs/architecture/"] img, main a[href^="docs/interface/"] img')){
  pic.parentElement.addEventListener('click',e=>{
   if(e.ctrlKey||e.metaKey||e.shiftKey)return;
   e.preventDefault();large.src=pic.src;large.alt=pic.alt;zoom.showModal();zoom.scrollTo(0,0);
@@ -131,13 +131,19 @@ def generer():
             raise FileNotFoundError(lien)
 
     for fichier in sorted(refs.images):
-        svg = (RACINE / fichier).read_bytes()
-        arbre = ET.fromstring(svg)
-        for element in ('title', 'desc'):
-            if arbre.find('{http://www.w3.org/2000/svg}' + element) is None:
-                raise ValueError(f"{fichier} sans {element}")
-        code = base64.b64encode(svg).decode('ascii')
-        corps = corps.replace(f'src="{fichier}"', f'src="data:image/svg+xml;base64,{code}"')
+        image = (RACINE / fichier).read_bytes()
+        if fichier.endswith('.svg'):
+            mime = 'image/svg+xml'
+            arbre = ET.fromstring(image)
+            for element in ('title', 'desc'):
+                if arbre.find('{http://www.w3.org/2000/svg}' + element) is None:
+                    raise ValueError(f"{fichier} sans {element}")
+        elif fichier.endswith('.png') and image.startswith(b'\x89PNG\r\n\x1a\n'):
+            mime = 'image/png'
+        else:
+            raise ValueError(f"Format d’image invalide ou non pris en charge : {fichier}")
+        code = base64.b64encode(image).decode('ascii')
+        corps = corps.replace(f'src="{fichier}"', f'src="data:{mime};base64,{code}"')
     menu = next(p for p in corps.splitlines() if p.startswith('<p><a href="#resultats"'))
     liens = ''.join(re.findall(r'<a href="#[^"]+">[^<]+</a>', menu))
     corps = corps.replace(menu, menu.replace('<p>', '<p class="menu">'))

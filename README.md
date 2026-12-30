@@ -70,11 +70,30 @@ python projet.py interface
 
 Le navigateur ouvre `http://127.0.0.1:8765/` sur ce poste. Si le port est occupé, choisir un autre port avec `python projet.py interface --port 8766`. Le serveur écoute uniquement sur la boucle locale. Ouvrir la page ne démarre aucun générateur.
 
-| Onglet | Première manipulation |
-|---|---|
-| **Données** | Filtrer sur Web et rechercher `MM-2025-WEB-00001`. Cliquer sur la ligne pour lire le document. Les filtres recalculent les indicateurs et les parts de chiffre d’affaires. |
-| **Générateurs** | Choisir un fichier par canal puis **Tout démarrer** pour ajouter trois commandes. Chaque source peut aussi fonctionner seule ou en continu. Suivre les insertions dans le journal. |
-| **Requêtes** | Choisir un exemple, modifier son argument JSON puis appuyer sur **Ctrl + Entrée**. Passer du tableau au JSON ou télécharger les résultats. |
+[Données](#vue-donnees) · [Générateurs](#vue-generateurs) · [Requêtes](#vue-requetes)
+
+Cliquer sur une capture pour l’agrandir. Les trois écrans proviennent d’une session de test sur une copie du lot de 2025.
+
+<a id="vue-donnees"></a>
+### Données · Explorer les commandes
+
+L’onglet affiche les **1 500 commandes** du lot initial. Filtrer sur **Web** et rechercher `MM-2025-WEB-00001` pour retrouver le panier de 554 MAD. Un clic sur la ligne ouvre le document MongoDB.
+
+[![Onglet Données avec 1 500 commandes, 1 364 paiements, la répartition du chiffre d’affaires par canal et la liste des commandes.](docs/interface/donnees.png)](docs/interface/donnees.png)
+
+<a id="vue-generateurs"></a>
+### Générateurs · Suivre les insertions en direct
+
+Choisir **un fichier par canal**, puis **Tout démarrer**. Sur la capture, les trois générateurs ont terminé et le journal confirme **trois insertions**. Le collecteur reste actif. Chaque source peut aussi fonctionner seule ou en continu.
+
+[![Onglet Générateurs avec les commandes de démarrage du web, du mobile et de la boutique, le trajet des fichiers JSON et le journal des trois insertions.](docs/interface/generateurs.png)](docs/interface/generateurs.png)
+
+<a id="vue-requetes"></a>
+### Requêtes · Interroger MongoDB
+
+Sélectionner **Commandes par canal**, puis appuyer sur **Ctrl + Entrée**. Avant toute nouvelle génération, la requête retrouve **500 commandes par canal**. Les résultats sont consultables en tableau ou en JSON et peuvent être téléchargés.
+
+[![Onglet Requêtes avec une agrégation MongoDB par canal et son résultat de 500 commandes pour la boutique, le web et le mobile.](docs/interface/requetes.png)](docs/interface/requetes.png)
 
 **Exemples à exécuter séparément**
 
@@ -258,7 +277,7 @@ Le [contrôle indépendant](verifier.py) relit les archives en local, recalcule 
 <details>
 <summary><b>Comment mettre à jour cette documentation ?</b></summary>
 
-Modifier `README.md`, les fichiers de [docs/architecture](docs/architecture/) ou le [modèle de la vue du flux](reporting/flux.html). Ces commandes reconstruisent `README.html` et `Flux.html` avec les SVG incorporés. Cette dépendance est réservée à la documentation.
+Modifier `README.md`, les [schémas](docs/architecture/), les [captures de l’interface](docs/interface/) ou le [modèle de la vue du flux](reporting/flux.html). Ces commandes reconstruisent `README.html` et `Flux.html`. Le guide HTML incorpore les SVG et les captures PNG pour la consultation hors ligne. Cette dépendance est réservée à la documentation.
 
 ```powershell
 python -m pip install markdown-it-py
