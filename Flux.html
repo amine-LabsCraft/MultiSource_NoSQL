@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="fr" data-mode="demo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiMarket | Génération et streaming</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f5f8;color:#102b47;font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1250px;margin:auto;padding:0 3%}
+header{background:white;border-bottom:1px solid #dae4ea}
+header>div,.bar,.actions,.brand,.stats,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div,.bar,.line{justify-content:space-between}
+header>div{min-height:66px}
+.brand{font-size:22px;letter-spacing:-.7px;font-weight:700}
+a,.link{color:#006b62;font-weight:600;text-underline-offset:3px}
+.link{padding:4px;border:0;text-decoration:underline}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px}
+h2{font-size:19px;letter-spacing:-.4px}
+.bar{margin:23px 0 17px}
+p,footer,small{color:#4c6377}
+small{font-size:13px}
+button,select{font:inherit;font-weight:600;color:inherit;background:white;border:1px solid #bcccda;border-radius:7px;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{border-color:#006c61;background:#eefaf8}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #df781a;outline-offset:2px}
+#pause{background:#0f354f;color:white;border-color:#0f354f;min-width:114px}
+#pause:hover{background:#195679}
+#mode{display:flex;align-items:center;gap:9px;font-weight:600;color:#006b59}
+#mode:before,.channel:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#009b80}
+#mode.stop{color:#9e4317}#mode.stop:before{background:#cf6b31}
+.diagram{overflow:hidden;border-radius:15px;background:white}
+#circuit{display:block;width:100%;height:auto;background:#0d253d}
+.stats{justify-content:space-between;padding:17px 3%;gap:12px;border-bottom:1px solid #dbe5ef}
+.stats div{display:flex;align-items:baseline;gap:10px;color:#455d72;font-weight:500}
+.stats b{font-size:26px;line-height:1.1;color:#102b47}
+#insertions{color:#00715c}
+#alerte{color:#992e26;font-weight:600;margin-top:10px}
+.grid{display:grid;grid-template-columns:minmax(0,1.43fr) minmax(0,1fr);gap:18px;margin:18px 0}
+section{background:white;border:1px solid #dbe5ef;min-width:0;border-radius:12px;overflow:hidden}
+.line{padding:14px 19px;min-height:66px}
+.line select{font-size:14px;padding:6px 10px}
+.row{display:grid;grid-template-columns:78px 100px minmax(90px,1fr) 105px;align-items:center;gap:9px;padding:11px 19px;width:100%;text-align:left;border:none;border-top:1px solid #e2ebf0;border-radius:0;font-weight:500;font-size:14px}
+.labels{font-size:13px;color:#4b6276;background:#f7fafc}
+.row[aria-pressed=true]{background:#e2f7f3;box-shadow:inset 4px 0 #008676}
+.row:focus-visible{outline-offset:-3px}
+.row span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.row .channel:before{margin-right:7px;background:var(--canal)}
+.web{--canal:#039c93}.mobile{--canal:#7a68ce}.boutique{--canal:#db8225}
+.etat{font-weight:650;color:#006c5a}
+[data-etat="en attente"]{color:#94520d}
+[data-etat=rejets]{color:#aa3028}
+[data-etat=doublons]{color:#6651a7}
+#journal{overflow:auto;max-height:310px}
+.vide{padding:24px 18px}
+#detail{padding:0 19px 12px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-height:306px;overflow:auto;font:14px/1.55 Consolas,monospace;background:#112c44;padding:16px 19px;color:#e2eef8}
+pre span{color:#83e6ce}
+footer{margin:0 0 25px;font-size:14px}
+.mobileMap,[hidden]{display:none!important}
+@media(max-width:1040px){.grid{grid-template-columns:1fr}.stats div{display:grid;gap:3px}.stats b{font-size:23px}.stats{padding:14px 3%}}
+@media(max-width:720px){
+ .actions{gap:7px}button,select{font-size:14px;padding:8px 9px}
+ .bar{margin-top:14px}header>div{min-height:56px}.brand{font-size:18px;gap:7px}header a,#mode{font-size:13px}
+ .grid{gap:12px;margin:12px 0}.line{padding:12px;min-height:55px}.line select{font-size:13px}
+ .row{font-size:13px;grid-template-columns:57px 1fr 84px;gap:3px 8px;padding:10px 12px}
+ .row span:nth-child(3){grid-row:2;grid-column:1/4;font-size:12px;color:#536c80}
+ .labels{display:none}.stats{font-size:12px;gap:9px 5px;display:grid;grid-template-columns:repeat(3,1fr)}
+ .stats b{font-size:20px}.diagram #circuit{display:none}
+ .diagram .mobileMap{display:block!important;background:#0d253d;text-align:center;padding:14px;color:white}
+ .mobileMap>div{display:flex;justify-content:space-around;font-size:15px;font-weight:600}
+ .mobileMap span:first-child{color:#54dcca}.mobileMap span:nth-child(2){color:#c5baff}.mobileMap span:last-child{color:#ffbc68}
+ .mobileMap svg{display:block;width:100%;height:46px}
+ .mobileMap strong{display:block;margin-top:6px;color:#8be5cb}.mobileMap small{color:#bdd7ec}
+ #journal{max-height:252px}pre{font-size:12px}.line h2{font-size:17px}
+}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6fe2cc"/><path d="M10 14h20v16H10z M15 16v-3a5 5 0 0 1 10 0v3M16 25v-2m4 2v-4m4 4v-6" stroke="#0e253d" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>MultiMarket</div>
+<a id="ventes" href="Tableau_de_bord.html">Ventes multicanales</a>
+<div id="mode" role="status">Démo hors ligne</div>
+</div></header>
+<main>
+<div class="bar">
+<div><h1>Génération et streaming</h1><p id="intro">Les trois canaux rejouent 24 commandes de 2025 sans écrire dans MongoDB.</p></div>
+<div class="actions">
+<select id="vitesse" aria-label="Vitesse de lecture"><option value="1">Vitesse ×1</option><option value="2">Vitesse ×2</option><option value="4">Vitesse ×4</option></select>
+<button id="rejouer">Rejouer</button>
+<button id="pause">Ⅱ　Pause</button>
+</div>
+</div>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="circuit" width="1160" height="300" viewBox="0 0 1160 300" role="img" aria-labelledby="flux-title flux-desc">
+<title id="flux-title">Génération et streaming des commandes MultiMarket</title>
+<desc id="flux-desc">Web, mobile et boutique déposent chacun un JSON toutes les 2 à 5 secondes. Le collecteur vérifie les fichiers toutes les 2 secondes. MongoDB reçoit les nouvelles commandes. Les erreurs sont isolées.</desc>
+<defs>
+ <pattern id="points" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#27435c"/></pattern>
+ <path id="web" d="M200 54H234C302 54 282 136 352 136H370"/>
+ <path id="mobile" d="M200 150H370"/>
+ <path id="boutique" d="M200 246H234C302 246 282 164 352 164H370"/>
+ <path id="entree" d="M460 150H644"/>
+ <path id="sortie" d="M736 150H954"/>
+ <path id="erreur" d="M690 193V252H785"/>
+ <style>
+ #circuit text{font-family:'Segoe UI',Arial,sans-serif;fill:#f6fbff;font-weight:600;font-size:21px}
+ #circuit .petit{font-size:16px;fill:#c1d4e6;font-weight:400}
+ #circuit .fil{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+ #circuit .flot{stroke:#0d253d;stroke-width:2}
+ @media(prefers-reduced-motion:reduce){#circuit .flot{display:none}}
+ </style>
+</defs>
+<rect width="1160" height="300" rx="15" fill="#0d253d"/>
+<rect width="1160" height="300" rx="15" fill="url(#points)"/>
+<g class="fil">
+ <use xlink:href="#web" stroke="#54dcca"/><use xlink:href="#mobile" stroke="#ada2ff"/><use xlink:href="#boutique" stroke="#ffbc68"/>
+ <g stroke="#74adca"><use xlink:href="#entree"/><path d="m632 143 10 7-10 7"/></g>
+ <g stroke="#65dfae"><use xlink:href="#sortie"/><path d="m942 143 10 7-10 7"/></g>
+ <use xlink:href="#erreur" stroke="#fe948d" stroke-dasharray="5 6"/>
+</g>
+<g class="fil">
+ <g stroke="#54dcca"><rect x="26" y="27" width="54" height="54" rx="14" fill="#103d49"/><rect x="39" y="42" width="28" height="19" rx="2"/><path d="M53 61v6m-8 0h16"/></g>
+ <g stroke="#ada2ff"><rect x="26" y="123" width="54" height="54" rx="14" fill="#292f57"/><rect x="44" y="135" width="18" height="30" rx="3"/><path d="M51 160h4"/></g>
+ <g stroke="#ffbc68"><rect x="26" y="219" width="54" height="54" rx="14" fill="#423937"/><path d="M40 245v13h26v-13m-28-5 5-7h20l5 7q-3 9-10 3-5 6-10 0-7 6-10-3Zm11 17v-7h8v7"/></g>
+</g>
+<text x="96" y="51">Web</text><text x="96" y="72" class="petit" id="n-web">2 à 5 s</text>
+<text x="96" y="147">Mobile</text><text x="96" y="168" class="petit" id="n-mobile">2 à 5 s</text>
+<text x="96" y="243">Boutique</text><text x="96" y="264" class="petit" id="n-boutique">2 à 5 s</text>
+<g text-anchor="middle">
+ <text x="415" y="63">Fichiers JSON</text><text x="415" y="86" class="petit">Un par commande</text>
+ <text x="690" y="63">Collecteur Python</text><text x="690" y="86" class="petit">Toutes les 2 s</text>
+ <text x="1010" y="63">MongoDB</text><text x="1010" y="86" class="petit">multi_market.commandes</text>
+ <text x="415" y="229" class="petit">.part → .json</text>
+ <text x="548" y="135" class="petit">Lecture</text><text x="842" y="135" class="petit">Insertion</text>
+ <text x="1010" y="229" class="petit">order_id unique</text>
+</g>
+<g class="fil">
+ <g stroke="#85d6fe" fill="#173c57">
+  <rect x="382" y="123" width="50" height="66" rx="6" transform="rotate(-10 407 156)"/>
+  <path d="M402 112h29l17 17v45q0 6-6 6h-40q-6 0-6-6v-56q0-6 6-6Z"/>
+  <path d="M430 113v17h17m-30 10c-9 0 0 12-10 12 10 0 1 12 10 12m10-24c9 0 0 12 10 12-10 0-1 12-10 12"/>
+ </g>
+ <g stroke="#c4dff2"><circle cx="690" cy="150" r="42" fill="#163950"/><path d="M669 132h42l-16 19v13l-10 6v-19Z"/><path stroke="#61e4bc" d="m702 161 5 5 11-12"/></g>
+ <g stroke="#61e4bc" fill="#114342">
+  <path d="M970 125v48a40 14 0 0 0 80 0v-48"/><ellipse cx="1010" cy="125" rx="40" ry="14"/><path d="M970 149a40 14 0 0 0 80 0" fill="none"/>
+ </g>
+</g>
+<circle cx="788" cy="252" r="4" fill="#fe948d"/><text x="801" y="258" class="petit" style="fill:#ffaaa3">Rejets</text>
+<g class="flot">
+ <circle r="7" fill="#54dcca"><animateMotion dur="3s" repeatCount="indefinite"><mpath xlink:href="#web"/></animateMotion></circle>
+ <circle r="7" fill="#ada2ff"><animateMotion dur="3.8s" repeatCount="indefinite"><mpath xlink:href="#mobile"/></animateMotion></circle>
+ <circle r="7" fill="#ffbc68"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#boutique"/></animateMotion></circle>
+ <circle r="7" fill="#85d6fe"><animateMotion dur="2s" repeatCount="indefinite"><mpath xlink:href="#entree"/></animateMotion></circle>
+ <circle r="7" fill="#61e4bc"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath xlink:href="#sortie"/></animateMotion></circle>
+</g>
+</svg>
+
+<div class="mobileMap">
+<div><span>Web · <b id="m-web">0</b></span><span>Mobile · <b id="m-mobile">0</b></span><span>Boutique · <b id="m-boutique">0</b></span></div>
+<svg id="rails" viewBox="0 0 300 46" preserveAspectRatio="none" fill="none" stroke-width="2" aria-hidden="true"><path id="rail-web" stroke="#54dcca" d="M50 4Q50 24 100 24T150 43"/><path id="rail-mobile" stroke="#ada2ff" d="M150 4V43"/><path id="rail-boutique" stroke="#ffbc68" d="M250 4Q250 24 200 24T150 43"/></svg>
+Fichiers JSON → Collecteur Python<br><small>Dépôts toutes les 2 à 5 s · Lecture toutes les 2 s</small>
+<strong>↓ MongoDB ou rejet du fichier</strong>
+</div>
+<div class="stats">
+<div><b id="total">0</b>Fichiers déposés</div><div><b id="attente">0</b>En attente</div>
+<div><b id="insertions">0</b>Insertions</div><div><b id="doublons">0</b>Doublons</div><div><b id="rejets">0</b>Rejets</div>
+</div>
+</div>
+<p id="alerte" role="alert" hidden></p>
+<div class="grid">
+<section>
+<div class="line"><h2>Journal du flux</h2><select id="canal" aria-label="Filtrer le journal par canal"><option value="">Tous les canaux</option><option value="web">Web</option><option value="mobile">Mobile</option><option value="boutique">Boutique</option></select></div>
+<div class="row labels"><span>Heure</span><span>Canal</span><span>Fichier</span><span>Collecte</span></div>
+<div id="journal"></div>
+</section>
+<section>
+<div class="line"><h2>Commande JSON</h2><button id="suivre" class="link" hidden>Suivre la dernière</button></div>
+<p id="detail"></p><pre id="json" tabindex="0"></pre>
+</section>
+</div>
+<footer id="aide">Sélectionnez un fichier pour examiner son contenu. Les heures indiquent la lecture de la démo. Pour voir les dépôts réels, lancez <code>python projet.py direct --visualiser</code>.</footer>
+</main>
+<script>
+"use strict";
+const exemples=[{"order_id": "MM-2025-WEB-00001", "client_id": "C0304", "produits": [{"produit_id": "P005", "nom": "Clé USB 64 Go", "quantite": 3, "prix_unitaire": 85}, {"produit_id": "P008", "nom": "Batterie externe", "quantite": 1, "prix_unitaire": 299}], "date_commande": "2025-02-20T09:00:31+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "158 avenue Zerktouni", "ville": "Fès"}}, {"order_id": "MM-2025-MOBILE-00001", "client_id": "C0004", "produits": [{"produit_id": "P009", "nom": "Carte mémoire", "quantite": 2, "prix_unitaire": 129}], "date_commande": "2025-01-10T11:22:06+01:00", "canal": "mobile", "statut_commande": "payée", "livraison": {"adresse": "137 avenue Hassan II", "ville": "Tanger"}}, {"order_id": "MM-2025-BOUTIQUE-00001", "client_id": "C0036", "produits": [{"produit_id": "P005", "nom": "Clé USB 64 Go", "quantite": 1, "prix_unitaire": 85}], "date_commande": "2025-04-30T14:07:06+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00002", "client_id": "C0369", "produits": [{"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 2, "prix_unitaire": 499}], "date_commande": "2025-08-01T12:10:58+01:00", "canal": "web", "statut_commande": "annulée", "livraison": {"adresse": "59 rue des Oliviers", "ville": "Khouribga"}}, {"order_id": "MM-2025-MOBILE-00002", "client_id": "C0682", "produits": [{"produit_id": "P001", "nom": "Câble USB-C", "quantite": 1, "prix_unitaire": 69.9}, {"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}, {"produit_id": "P011", "nom": "Support PC", "quantite": 4, "prix_unitaire": 199}, {"produit_id": "P014", "nom": "Montre connectée", "quantite": 1, "prix_unitaire": 849}], "date_commande": "2025-02-04T13:45:25+01:00", "canal": "mobile", "statut_commande": "annulée", "livraison": {"adresse": "41 rue des Oliviers", "ville": "Rabat"}}, {"order_id": "MM-2025-BOUTIQUE-00002", "client_id": "C0480", "produits": [{"produit_id": "P012", "nom": "Casque audio", "quantite": 3, "prix_unitaire": 559}, {"produit_id": "P009", "nom": "Carte mémoire", "quantite": 1, "prix_unitaire": 129}], "date_commande": "2025-05-19T09:47:23+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00003", "client_id": "C0731", "produits": [{"produit_id": "P003", "nom": "Écouteurs", "quantite": 2, "prix_unitaire": 249}], "date_commande": "2025-12-07T11:39:11+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "153 rue du Parc", "ville": "Rabat"}}, {"order_id": "MM-2025-MOBILE-00003", "client_id": "C0033", "produits": [{"produit_id": "P002", "nom": "Souris sans fil", "quantite": 2, "prix_unitaire": 149}, {"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 1, "prix_unitaire": 499}, {"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}], "date_commande": "2025-03-27T13:12:16+00:00", "canal": "mobile", "statut_commande": "payée", "livraison": {"adresse": "138 avenue Hassan II", "ville": "Tanger"}}, {"order_id": "MM-2025-BOUTIQUE-00003", "client_id": "C0460", "produits": [{"produit_id": "P016", "nom": "Routeur Wi-Fi", "quantite": 1, "prix_unitaire": 449}], "date_commande": "2025-09-10T15:02:39+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00004", "client_id": "C0027", "produits": [{"produit_id": "P005", "nom": "Clé USB 64 Go", "quantite": 1, "prix_unitaire": 85}], "date_commande": "2025-12-13T14:31:35+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "87 rue du Parc", "ville": "Tanger"}}, {"order_id": "MM-2025-MOBILE-00004", "client_id": "C0321", "produits": [{"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}, {"produit_id": "P004", "nom": "Chargeur rapide", "quantite": 1, "prix_unitaire": 189}, {"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 1, "prix_unitaire": 499}, {"produit_id": "P001", "nom": "Câble USB-C", "quantite": 2, "prix_unitaire": 69.9}], "date_commande": "2025-05-01T14:34:20+01:00", "canal": "mobile", "statut_commande": "annulée", "livraison": {"adresse": "1 rue des Oliviers", "ville": "Fès"}}, {"order_id": "MM-2025-BOUTIQUE-00004", "client_id": "C0595", "produits": [{"produit_id": "P003", "nom": "Écouteurs", "quantite": 1, "prix_unitaire": 249}, {"produit_id": "P011", "nom": "Support PC", "quantite": 2, "prix_unitaire": 199}], "date_commande": "2025-08-13T10:59:36+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00005", "client_id": "C0698", "produits": [{"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 1, "prix_unitaire": 499}], "date_commande": "2025-04-12T09:44:12+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "139 avenue Zerktouni", "ville": "Rabat"}}, {"order_id": "MM-2025-MOBILE-00005", "client_id": "C0581", "produits": [{"produit_id": "P001", "nom": "Câble USB-C", "quantite": 1, "prix_unitaire": 69.9}, {"produit_id": "P006", "nom": "Coque mobile", "quantite": 2, "prix_unitaire": 79.5}], "date_commande": "2025-06-30T18:00:05+01:00", "canal": "mobile", "statut_commande": "payée", "livraison": {"adresse": "42 avenue Hassan II", "ville": "Tanger"}}, {"order_id": "MM-2025-BOUTIQUE-00005", "client_id": "C0071", "produits": [{"produit_id": "P001", "nom": "Câble USB-C", "quantite": 1, "prix_unitaire": 69.9}, {"produit_id": "P002", "nom": "Souris sans fil", "quantite": 1, "prix_unitaire": 149}], "date_commande": "2025-06-11T14:54:21+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00006", "client_id": "C0118", "produits": [{"produit_id": "P008", "nom": "Batterie externe", "quantite": 2, "prix_unitaire": 299}, {"produit_id": "P002", "nom": "Souris sans fil", "quantite": 3, "prix_unitaire": 149}, {"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}], "date_commande": "2025-10-09T17:25:17+01:00", "canal": "web", "statut_commande": "annulée", "livraison": {"adresse": "120 rue du Parc", "ville": "Rabat"}}, {"order_id": "MM-2025-MOBILE-00006", "client_id": "C0095", "produits": [{"produit_id": "P005", "nom": "Clé USB 64 Go", "quantite": 1, "prix_unitaire": 85}, {"produit_id": "P007", "nom": "Clavier compact", "quantite": 2, "prix_unitaire": 329}], "date_commande": "2025-06-02T14:09:20+01:00", "canal": "mobile", "statut_commande": "annulée", "livraison": {"adresse": "116 avenue Hassan II", "ville": "Fès"}}, {"order_id": "MM-2025-BOUTIQUE-00006", "client_id": "C0586", "produits": [{"produit_id": "P007", "nom": "Clavier compact", "quantite": 1, "prix_unitaire": 329}, {"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 4, "prix_unitaire": 499}], "date_commande": "2025-03-01T20:57:17+00:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00007", "client_id": "C0319", "produits": [{"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}, {"produit_id": "P009", "nom": "Carte mémoire", "quantite": 1, "prix_unitaire": 129}], "date_commande": "2025-08-15T17:02:59+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "52 avenue Hassan II", "ville": "Khouribga"}}, {"order_id": "MM-2025-MOBILE-00007", "client_id": "C0317", "produits": [{"produit_id": "P013", "nom": "Enceinte Bluetooth", "quantite": 1, "prix_unitaire": 499}, {"produit_id": "P002", "nom": "Souris sans fil", "quantite": 1, "prix_unitaire": 149}, {"produit_id": "P003", "nom": "Écouteurs", "quantite": 1, "prix_unitaire": 249}], "date_commande": "2025-11-04T13:29:13+01:00", "canal": "mobile", "statut_commande": "annulée", "livraison": {"adresse": "112 rue du Parc", "ville": "Marrakech"}}, {"order_id": "MM-2025-BOUTIQUE-00007", "client_id": "C0055", "produits": [{"produit_id": "P004", "nom": "Chargeur rapide", "quantite": 1, "prix_unitaire": 189}], "date_commande": "2025-10-15T10:46:02+01:00", "canal": "boutique", "statut_commande": "payée"}, {"order_id": "MM-2025-WEB-00008", "client_id": "C0049", "produits": [{"produit_id": "P003", "nom": "Écouteurs", "quantite": 1, "prix_unitaire": 249}, {"produit_id": "P008", "nom": "Batterie externe", "quantite": 4, "prix_unitaire": 299}], "date_commande": "2025-05-11T12:20:11+01:00", "canal": "web", "statut_commande": "payée", "livraison": {"adresse": "115 rue des Oliviers", "ville": "Khouribga"}}, {"order_id": "MM-2025-MOBILE-00008", "client_id": "C0477", "produits": [{"produit_id": "P006", "nom": "Coque mobile", "quantite": 1, "prix_unitaire": 79.5}, {"produit_id": "P008", "nom": "Batterie externe", "quantite": 4, "prix_unitaire": 299}, {"produit_id": "P010", "nom": "Sac à dos", "quantite": 2, "prix_unitaire": 349}], "date_commande": "2025-09-07T20:24:50+01:00", "canal": "mobile", "statut_commande": "payée", "livraison": {"adresse": "20 avenue Hassan II", "ville": "Marrakech"}}, {"order_id": "MM-2025-BOUTIQUE-00008", "client_id": "C0499", "produits": [{"produit_id": "P019", "nom": "Smartphone", "quantite": 1, "prix_unitaire": 3990}, {"produit_id": "P018", "nom": "Tablette", "quantite": 1, "prix_unitaire": 2590}], "date_commande": "2025-11-06T18:01:43+01:00", "canal": "boutique", "statut_commande": "payée"}];
+const el=id=>document.getElementById(id);
+const direct=document.documentElement.dataset.mode==="direct";
+const canaux={web:"Web",mobile:"Mobile",boutique:"Boutique"};
+const couleurs={web:"#54dcca",mobile:"#ada2ff",boutique:"#ffbc68",entree:"#85d6fe",sortie:"#61e4bc",erreur:"#fe948d"};
+const etats={"insérées":"Insérée","en attente":"En attente",doublons:"Doublon",rejets:"Rejetée"};
+const schema=el("circuit");
+schema.querySelector(".flot").remove();
+let pause=false, choix=null, precedent="", dernier=null, etat, temps, index, prochain;
+function trajet(id,delai=0){
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+ const compact=schema.clientWidth===0;
+ const chemin=el(compact?"rail-"+id:id);
+ if(!chemin)return;
+ const ns=schema.namespaceURI, point=document.createElementNS(ns,"circle"), anim=document.createElementNS(ns,"animateMotion");
+ point.setAttribute("fill",couleurs[id]);
+ point.setAttribute("r",compact?4:7);
+ point.setAttribute("class","flot");
+ anim.setAttribute("path",chemin.getAttribute("d"));
+ anim.setAttribute("dur","0.65s");
+ anim.setAttribute("begin","indefinite");
+ point.append(anim);
+ chemin.ownerSVGElement.append(point);
+ point.style.visibility="hidden";
+ anim.addEventListener("beginEvent",()=>point.style.visibility="visible");
+ anim.addEventListener("endEvent",()=>point.remove());
+ anim.beginElementAt(delai);
+}
+function afficherDetail(ligne){
+ el("suivre").hidden=choix===null;
+ el("detail").textContent=ligne?ligne.nom+" · "+etats[ligne.etat]:"Aucun fichier sélectionné";
+ const cle=ligne?.id??null;
+ if(dernier===cle) return;
+ dernier=cle;
+ const pre=el("json");
+ pre.replaceChildren();
+ pre.scrollTop=0;
+ if(!ligne) return;
+ for(const part of ligne.texte.split(/("[^"\n]+"\s*:)/g)){
+  if(part.endsWith(":")){
+   const cle=document.createElement("span");
+   cle.textContent=part;
+   pre.append(cle);
+  }else pre.append(part);
+ }
+}
+function journal(){
+ const lignes=etat.lignes.filter(l=>!el("canal").value||l.canal===el("canal").value);
+ const zone=el("journal"), focus=zone.contains(document.activeElement)?document.activeElement.dataset.id:null;
+ const active=lignes.find(l=>l.id===choix)||lignes[0];
+ if(active?.id!==choix) choix=null;
+ afficherDetail(active);
+ zone.replaceChildren();
+ if(!lignes.length){
+  const p=document.createElement("p");
+  p.className="vide";p.textContent="En attente du prochain fichier…";zone.append(p);
+ }
+ for(const l of lignes){
+  const btn=document.createElement("button");
+  btn.className="row";btn.dataset.id=l.id;
+  btn.setAttribute("aria-pressed",l===active);
+  btn.title=l.nom;
+  for(const valeur of [l.heure,canaux[l.canal],l.nom,etats[l.etat]]){
+   const cellule=document.createElement("span");
+   cellule.textContent=valeur;btn.append(cellule);
+  }
+  btn.children[1].className="channel "+l.canal;
+  btn.lastChild.className="etat";btn.lastChild.dataset.etat=l.etat;
+  btn.onclick=()=>{choix=l.id;journal()};
+  zone.append(btn);
+  if(focus===btn.dataset.id)btn.focus({preventScroll:true});
+ }
+}
+function afficher(){
+ const {canaux:totaux,bilan,incident}=etat;
+ let total=0;
+ for(const canal in canaux){
+  const n=totaux[canal]||0;
+  el("n-"+canal).textContent=n+" dépôt"+(n>1?"s":"");
+  el("m-"+canal).textContent=n;
+  total+=n;
+ }
+ el("total").textContent=total;
+ el("attente").textContent=total-Object.values(bilan).reduce((a,b)=>a+b,0);
+ el("insertions").textContent=bilan["insérées"]||0;
+ for(const cle of ["doublons","rejets"])el(cle).textContent=bilan[cle]||0;
+ el("alerte").hidden=!incident;el("alerte").textContent=incident||"";
+ journal();
+}
+function changement(nouveau){
+ const avant=etat;
+ etat=nouveau;
+ for(const c in canaux)if(etat.canaux[c]>(avant?.canaux[c]||0))trajet(c);
+ for(const [type,n] of Object.entries(etat.bilan)){
+  if(n>(avant?.bilan[type]||0)){
+   trajet("entree",0.1);
+   if(type!=="doublons")trajet(type==="rejets"?"erreur":"sortie",0.75);
+  }
+ }
+ afficher();
+}
+el("canal").onchange=el("suivre").onclick=()=>{choix=null;journal()};
+function suspendre(valeur){
+ pause=valeur;
+ el("pause").textContent=pause?"▶　Reprendre":direct?"Figer la vue":"Ⅱ　Pause";
+ el("mode").classList.toggle("stop",pause);
+ el("mode").textContent=pause?(direct?"Vue figée":"Démo en pause"):(direct?"Flux local":"Démo hors ligne");
+ for(const svg of [schema,el("rails")]){
+  if(pause)svg.pauseAnimations();else svg.unpauseAnimations();
+ }
+}
+el("pause").onclick=()=>suspendre(!pause);
+async function suivre(){
+ if(!pause){
+  try{
+   const rep=await fetch("/flux.json",{cache:"no-store",signal:AbortSignal.timeout(3500)});
+   if(!rep.ok)throw Error();
+   const texte=await rep.text();
+   if(!pause){
+    el("mode").textContent="En direct";el("mode").classList.remove("stop");
+    if(texte!==precedent){changement(JSON.parse(texte));precedent=texte}
+   }
+  }catch{
+   if(!pause){el("mode").textContent="Flux déconnecté · Dernier relevé";el("mode").classList.add("stop")}
+  }
+ }
+ setTimeout(suivre,500);
+}
+function avancer(){
+ if(pause)return;
+ const suivant=structuredClone(etat);
+ let modifie=false;
+ if(index<exemples.length&&temps>=prochain){
+  const doc=exemples[index++],canal=doc.canal;
+  suivant.canaux[canal]=(suivant.canaux[canal]||0)+1;
+  suivant.lignes.unshift({id:index,canal,nom:doc.order_id+".json",heure:new Date(temps+9*3600000).toISOString().slice(11,19),
+   etat:"en attente",texte:JSON.stringify(doc,null,2)});
+  prochain+=[1000,1500,1000][index%3];modifie=true;
+ }
+ if(temps%2000===1500){
+  for(const ligne of suivant.lignes)if(ligne.etat==="en attente"){
+   ligne.etat="insérées";suivant.bilan["insérées"]++;modifie=true;
+  }
+ }
+ if(modifie)changement(suivant);
+ temps+=500;
+ if(suivant.bilan["insérées"]===exemples.length){
+  el("mode").textContent="Démo terminée";el("pause").hidden=true;
+  return;
+ }
+}
+function rejouer(){
+ document.querySelectorAll(".flot").forEach(p=>p.remove());
+ temps=index=prochain=0;choix=dernier=null;
+ etat={canaux:{},bilan:{"insérées":0},lignes:[]};
+ el("pause").hidden=false;el("canal").value="";
+ suspendre(false);avancer();
+}
+if(direct){
+ for(const id of ["ventes","vitesse","rejouer"])el(id).hidden=true;
+ el("intro").textContent="Chaque canal dépose un fichier toutes les 2 à 5 secondes.";
+ el("aide").textContent="Les compteurs couvrent cette session. Le journal garde les 60 derniers dépôts et les 4 premiers Ko de chaque fichier. Figer la vue laisse tourner la collecte. Ctrl+C dans le terminal arrête le flux.";
+ etat={canaux:{},bilan:{},lignes:[]};afficher();suspendre(false);suivre();
+}else{
+ el("rejouer").onclick=rejouer;rejouer();
+ function boucle(){
+  if(index<exemples.length||etat.bilan["insérées"]<index)avancer();
+  setTimeout(boucle,500/Number(el("vitesse").value));
+ }
+ setTimeout(boucle,500);
+}
+</script>
+</body></html>

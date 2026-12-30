@@ -10,6 +10,8 @@ from datetime import datetime
 from decimal import Decimal
 from pathlib import Path
 from unittest.mock import Mock
+from urllib.error import HTTPError
+from urllib.request import urlopen
 from uuid import uuid4
 
 from pymongo.errors import AutoReconnect
@@ -19,6 +21,7 @@ from collecte import initialiser, passage, surveiller, traiter, valider
 from commun import CANAUX, ZONE, connexion
 from projet import historique_initial
 from simulation import commande, commande_historique, deposer, flux, historique
+from suivi import visualiser
 from verifier import controle
 
 
@@ -150,6 +153,39 @@ class Integration(unittest.TestCase):
         self.assertEqual(r["panier_moyen"][0]["panier_mad"].to_decimal(), Decimal("3.65"))
         self.assertEqual(r["annulations"][0]["taux_pct"], 33.33)
         self.assertEqual([d["quantite"] for d in r["top_produits"]], [3, 2])
+
+    def test_visualisation(self):
+        with visualiser(self.data) as suivi:
+            def lire():
+                with urlopen(suivi.url + "flux.json", timeout=3) as reponse:
+                    return json.load(reponse)
+
+            with urlopen(suivi.url, timeout=3) as page:
+                self.assertIn(b'data-mode="direct"', page.read())
+            with self.assertRaises(HTTPError) as erreur:
+                urlopen(suivi.url + "commun.py", timeout=3)
+            self.assertEqual(erreur.exception.code, 404)
+            f = deposer(self.doc, self.data)
+            f.with_suffix(".part").write_bytes(b"{}")
+            limite = time.monotonic() + 4
+            while not lire()["lignes"] and time.monotonic() < limite:
+                time.sleep(.1)
+            ligne = lire()["lignes"][0]
+            self.assertEqual(ligne["etat"], "en attente")
+            self.assertEqual(json.loads(ligne["texte"]), self.doc)
+            col = Mock()
+            col.insert_one.side_effect = AutoReconnect("incident simulé")
+            with self.assertRaises(AutoReconnect):
+                passage(col, self.data, suivi=suivi)
+            self.assertEqual(lire()["bilan"], {})
+            passage(self.col, self.data, suivi=suivi)
+            deposer(self.doc, self.data)
+            (f.parent / "invalide.json").write_bytes(b"{")
+            passage(self.col, self.data, suivi=suivi)
+            fin = lire()
+            self.assertEqual(fin["canaux"], {"web": 3})
+            self.assertEqual(fin["bilan"], {"insérées": 1, "doublons": 1, "rejets": 1})
+            self.assertEqual(self.col.count_documents({}), 1)
 
     def test_flux_reel(self):
         arret = threading.Event()

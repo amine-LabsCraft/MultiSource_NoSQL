@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="circuit" width="1160" height="300" viewBox="0 0 1160 300" role="img" aria-labelledby="flux-title flux-desc">
+<title id="flux-title">Génération et streaming des commandes MultiMarket</title>
+<desc id="flux-desc">Web, mobile et boutique déposent chacun un JSON toutes les 2 à 5 secondes. Le collecteur vérifie les fichiers toutes les 2 secondes. MongoDB reçoit les nouvelles commandes. Les erreurs sont isolées.</desc>
+<defs>
+ <pattern id="points" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#27435c"/></pattern>
+ <path id="web" d="M200 54H234C302 54 282 136 352 136H370"/>
+ <path id="mobile" d="M200 150H370"/>
+ <path id="boutique" d="M200 246H234C302 246 282 164 352 164H370"/>
+ <path id="entree" d="M460 150H644"/>
+ <path id="sortie" d="M736 150H954"/>
+ <path id="erreur" d="M690 193V252H785"/>
+ <style>
+ #circuit text{font-family:'Segoe UI',Arial,sans-serif;fill:#f6fbff;font-weight:600;font-size:21px}
+ #circuit .petit{font-size:16px;fill:#c1d4e6;font-weight:400}
+ #circuit .fil{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+ #circuit .flot{stroke:#0d253d;stroke-width:2}
+ @media(prefers-reduced-motion:reduce){#circuit .flot{display:none}}
+ </style>
+</defs>
+<rect width="1160" height="300" rx="15" fill="#0d253d"/>
+<rect width="1160" height="300" rx="15" fill="url(#points)"/>
+<g class="fil">
+ <use xlink:href="#web" stroke="#54dcca"/><use xlink:href="#mobile" stroke="#ada2ff"/><use xlink:href="#boutique" stroke="#ffbc68"/>
+ <g stroke="#74adca"><use xlink:href="#entree"/><path d="m632 143 10 7-10 7"/></g>
+ <g stroke="#65dfae"><use xlink:href="#sortie"/><path d="m942 143 10 7-10 7"/></g>
+ <use xlink:href="#erreur" stroke="#fe948d" stroke-dasharray="5 6"/>
+</g>
+<g class="fil">
+ <g stroke="#54dcca"><rect x="26" y="27" width="54" height="54" rx="14" fill="#103d49"/><rect x="39" y="42" width="28" height="19" rx="2"/><path d="M53 61v6m-8 0h16"/></g>
+ <g stroke="#ada2ff"><rect x="26" y="123" width="54" height="54" rx="14" fill="#292f57"/><rect x="44" y="135" width="18" height="30" rx="3"/><path d="M51 160h4"/></g>
+ <g stroke="#ffbc68"><rect x="26" y="219" width="54" height="54" rx="14" fill="#423937"/><path d="M40 245v13h26v-13m-28-5 5-7h20l5 7q-3 9-10 3-5 6-10 0-7 6-10-3Zm11 17v-7h8v7"/></g>
+</g>
+<text x="96" y="51">Web</text><text x="96" y="72" class="petit" id="n-web">2 à 5 s</text>
+<text x="96" y="147">Mobile</text><text x="96" y="168" class="petit" id="n-mobile">2 à 5 s</text>
+<text x="96" y="243">Boutique</text><text x="96" y="264" class="petit" id="n-boutique">2 à 5 s</text>
+<g text-anchor="middle">
+ <text x="415" y="63">Fichiers JSON</text><text x="415" y="86" class="petit">Un par commande</text>
+ <text x="690" y="63">Collecteur Python</text><text x="690" y="86" class="petit">Toutes les 2 s</text>
+ <text x="1010" y="63">MongoDB</text><text x="1010" y="86" class="petit">multi_market.commandes</text>
+ <text x="415" y="229" class="petit">.part → .json</text>
+ <text x="548" y="135" class="petit">Lecture</text><text x="842" y="135" class="petit">Insertion</text>
+ <text x="1010" y="229" class="petit">order_id unique</text>
+</g>
+<g class="fil">
+ <g stroke="#85d6fe" fill="#173c57">
+  <rect x="382" y="123" width="50" height="66" rx="6" transform="rotate(-10 407 156)"/>
+  <path d="M402 112h29l17 17v45q0 6-6 6h-40q-6 0-6-6v-56q0-6 6-6Z"/>
+  <path d="M430 113v17h17m-30 10c-9 0 0 12-10 12 10 0 1 12 10 12m10-24c9 0 0 12 10 12-10 0-1 12-10 12"/>
+ </g>
+ <g stroke="#c4dff2"><circle cx="690" cy="150" r="42" fill="#163950"/><path d="M669 132h42l-16 19v13l-10 6v-19Z"/><path stroke="#61e4bc" d="m702 161 5 5 11-12"/></g>
+ <g stroke="#61e4bc" fill="#114342">
+  <path d="M970 125v48a40 14 0 0 0 80 0v-48"/><ellipse cx="1010" cy="125" rx="40" ry="14"/><path d="M970 149a40 14 0 0 0 80 0" fill="none"/>
+ </g>
+</g>
+<circle cx="788" cy="252" r="4" fill="#fe948d"/><text x="801" y="258" class="petit" style="fill:#ffaaa3">Rejets</text>
+<g class="flot">
+ <circle r="7" fill="#54dcca"><animateMotion dur="3s" repeatCount="indefinite"><mpath xlink:href="#web"/></animateMotion></circle>
+ <circle r="7" fill="#ada2ff"><animateMotion dur="3.8s" repeatCount="indefinite"><mpath xlink:href="#mobile"/></animateMotion></circle>
+ <circle r="7" fill="#ffbc68"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#boutique"/></animateMotion></circle>
+ <circle r="7" fill="#85d6fe"><animateMotion dur="2s" repeatCount="indefinite"><mpath xlink:href="#entree"/></animateMotion></circle>
+ <circle r="7" fill="#61e4bc"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath xlink:href="#sortie"/></animateMotion></circle>
+</g>
+</svg>

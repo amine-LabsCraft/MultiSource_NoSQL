@@ -55,14 +55,14 @@ def historique_initial(db, racine=RACINE, *, nombre=500):
     exporter(db, racine)
 
 
-def direct(db):
+def direct(db, suivi=None):
     """Un seul Ctrl+C arrête les trois simulateurs, puis termine la collecte."""
     initialiser(db.commandes)
     processus = []
     try:
         for source in CANAUX.values():
             processus.append(subprocess.Popen([sys.executable, str(RACINE / (source + ".py"))]))
-        surveiller(db.commandes)
+        surveiller(db.commandes, suivi=suivi)
     except KeyboardInterrupt:
         print("Fin du flux. Collecte des dernières commandes.")
     finally:
@@ -70,7 +70,7 @@ def direct(db):
             if processus_source.poll() is None:
                 processus_source.terminate()
             processus_source.wait()
-    print(dict(passage(db.commandes)))
+    print(dict(passage(db.commandes, suivi=suivi)))
     exporter(db)
 
 
@@ -78,11 +78,23 @@ if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(message)s")
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("action", choices=["initialiser", "direct", "actualiser"])
+    p.add_argument("--visualiser", action="store_true", help="ouvrir le suivi du flux en mode direct")
+    args = p.parse_args()
+    if args.visualiser and args.action != "direct":
+        p.error("--visualiser s’utilise avec direct")
     with connexion() as client:
         db = client[BASE]
-        action = p.parse_args().action
+        action = args.action
         if action == "initialiser":
             historique_initial(db)
+        elif args.visualiser:
+            import webbrowser
+            from suivi import visualiser
+
+            with visualiser() as suivi:
+                print("Suivi du flux local", suivi.url, flush=True)
+                webbrowser.open(suivi.url)
+                direct(db, suivi)
         elif action == "direct":
             direct(db)
         else:

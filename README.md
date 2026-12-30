@@ -2,13 +2,13 @@
 
 Comment comparer les ventes d’un site web, d’une application mobile et d’une boutique quand chaque canal dépose ses propres fichiers ? MultiMarket suit chaque commande depuis le **JSON** jusqu’aux indicateurs de **MongoDB** et de **Power BI**. Le projet utilise des données simulées et fonctionne en local.
 
-[Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
+[Génération et streaming](#streaming) · [Tableau interactif](Tableau_de_bord.html) · [Power BI](reporting/PowerBI/MultiMarket.pbix) · [Rapport du projet](output/pdf/Rapport-MultiMarket.pdf) · [Support de présentation](output/pdf/MultiMarket.pdf)
 
 [![Vue complète de MultiMarket. Trois simulateurs déposent des fichiers JSON. Le collecteur enregistre les commandes dans MongoDB. Les ventes portent sur les 1 364 commandes payées et le taux d’annulation sur l’ensemble des 1 500 commandes. Le reporting local est séparé de l’import manuel dans Atlas.](docs/architecture/multimarket.svg)](docs/architecture/multimarket.svg)
 
 **Le projet en une image** · [Agrandir le SVG](docs/architecture/multimarket.svg) · [Télécharger le PNG haute résolution](docs/architecture/multimarket.png) · [Lire la documentation hors ligne](README.html)
 
-[Résultats](#resultats) · [Démarrage](#demarrage) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
+[Résultats](#resultats) · [Démarrage](#demarrage) · [Streaming](#streaming) · [Simulation](#simulation) · [Collecte](#collecte) · [MongoDB](#mongodb) · [Reporting](#reporting) · [Tests](#tests) · [Dépannage](#depannage) · [Auteur](#auteur)
 
 <a id="resultats"></a>
 ## Que révèlent les ventes de 2025 ?
@@ -38,6 +38,7 @@ Chaque commande payée a le même poids dans la moyenne. On divise le CA total p
 
 | Objectif | Marche à suivre |
 |---|---|
+| Voir une commande passer du générateur au collecteur | Télécharger [Flux.html](Flux.html), puis l’ouvrir dans un navigateur. La démo fonctionne hors ligne. |
 | Explorer les données sans installation | Télécharger ou extraire [Tableau_de_bord.html](Tableau_de_bord.html), puis ouvrir ce fichier dans un navigateur. |
 | Présenter le projet | Ouvrir le [rapport](output/pdf/Rapport-MultiMarket.pdf) ou le [support de quatre pages](output/pdf/MultiMarket.pdf). |
 | Reproduire le traitement | Démarrer MongoDB, puis exécuter les commandes ci-dessous. |
@@ -57,17 +58,32 @@ python verifier.py
 
 Sur une installation neuve, le contrôle doit retrouver **1 500 commandes, 136 annulations, 4 129 unités et 1 655 505,60 MAD**. L’initialisation réutilise les fichiers historiques conformes de `data/archive/` et vérifie les identifiants attendus pour chacun des trois lots de 2025. Une nouvelle commande en direct ne peut pas masquer une commande historique manquante.
 
-### Observer le flux en direct
+<a id="streaming"></a>
+## Visualiser la génération et le streaming
+
+[![Animation du flux de fichiers. Les trois sources déposent leurs commandes en JSON. Le collecteur les vérifie toutes les deux secondes avant insertion dans MongoDB ou mise à l’écart.](docs/architecture/streaming.svg)](docs/architecture/streaming.svg)
+
+**Pour une démonstration sans installation**, ouvrir [Flux.html](Flux.html) en local. Sur GitHub, utiliser le bouton de téléchargement du fichier. Les trois canaux rejouent huit commandes chacun à partir des archives de 2025. La démo simule les insertions et ne modifie ni les fichiers ni MongoDB.
+
+1. Filtrer le journal sur **Mobile**, puis sélectionner un fichier pour lire le JSON. Les compteurs restent ceux des trois canaux.
+2. Suivre son passage de **En attente** à **Insérée**. Une commande annulée reste un document valide. Un rejet signale un problème de données.
+3. Utiliser **Pause** pour examiner le panier ou **Rejouer** pour repartir du début. La vitesse peut être multipliée par deux ou quatre.
+
+### Suivre les fichiers réellement générés
+
+Avec MongoDB démarré et les dépendances installées, lancer le mode direct depuis la racine du projet.
 
 ```powershell
-python projet.py direct
+python projet.py direct --visualiser
 ```
 
-1. Ouvrir `multi_market.commandes` dans MongoDB Compass et rafraîchir la collection. Le nombre de documents augmente.
+1. Le navigateur ouvre une page locale. Si nécessaire, recopier l’adresse `http://127.0.0.1:…` affichée dans le terminal. **Figer la vue** suspend seulement l’affichage. Les générateurs et le collecteur continuent.
 2. Dans le terminal, appuyer sur **Ctrl+C**. Le programme arrête les trois simulateurs, traite les derniers fichiers et régénère les exports.
 3. Recharger le tableau HTML ou utiliser **Accueil > Actualiser** dans Power BI. Le tableau HTML sélectionne l’année la plus récente. Choisir **2025** pour revenir à la période de référence si le flux a été lancé une autre année.
 
-> Le mode direct ajoute des commandes datées du jour à la base. Pour tester la collecte sans modifier le corpus, utiliser les [tests isolés](#tests).
+Les compteurs sont propres à la session. Le journal conserve les 60 derniers dépôts et affiche les 4 premiers Ko de chaque fichier. Le [suivi local](suivi.py) observe les dossiers et reçoit le résultat de chaque traitement du collecteur. Il distingue les insertions, les doublons et les rejets. Une panne de connexion laisse les fichiers en attente.
+
+> Le mode direct ajoute des commandes datées du jour à la base. Fermer l’onglet laisse le flux actif. Utiliser **Ctrl+C** dans le terminal pour l’arrêter. La commande `python projet.py direct` reste disponible sans interface.
 
 <a id="simulation"></a>
 ## 1 · Produire les commandes
@@ -202,7 +218,7 @@ python -m unittest -v test_projet
 python verifier.py
 ```
 
-Les [neuf tests d’intégration](test_projet.py) créent leurs propres bases temporaires. Ils couvrent le flux parallèle, la reprise partielle, les erreurs JSON, les doublons, les conflits, une panne simulée de connexion, la frontière entre deux mois et l’altération des tables de faits.
+Les [dix tests d’intégration](test_projet.py) créent leurs propres bases temporaires. Ils couvrent le suivi visuel des dépôts, le flux parallèle, la reprise partielle, les erreurs JSON, les doublons, les conflits, une panne simulée de connexion, la frontière entre deux mois et l’altération des tables de faits.
 
 Le [contrôle indépendant](verifier.py) relit les archives en local, recalcule les chiffres et les compare aux identifiants de la base, aux quatre vues, aux pipelines, aux exports Charts et aux deux tables de faits. L’exécuter après actualisation, à flux arrêté.
 
@@ -211,7 +227,7 @@ Le [contrôle indépendant](verifier.py) relit les archives en local, recalcule 
 <details>
 <summary><b>Comment mettre à jour cette documentation ?</b></summary>
 
-Modifier `README.md` ou les fichiers de [docs/architecture](docs/architecture/). Pour reconstruire la version HTML avec les SVG incorporés, exécuter les deux commandes suivantes. Cette dépendance est réservée à la documentation.
+Modifier `README.md`, les fichiers de [docs/architecture](docs/architecture/) ou le [modèle de la vue du flux](reporting/flux.html). Ces commandes reconstruisent `README.html` et `Flux.html` avec les SVG incorporés. Cette dépendance est réservée à la documentation.
 
 ```powershell
 python -m pip install markdown-it-py

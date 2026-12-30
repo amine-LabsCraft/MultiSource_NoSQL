@@ -1,5 +1,6 @@
 """Reconstruire README.html depuis le README et les SVG locaux (pip install markdown-it-py)."""
 import base64
+import json
 import re
 from pathlib import Path
 from html.parser import HTMLParser
@@ -100,7 +101,24 @@ class References(HTMLParser):
             self.liens.add(d['href'])
 
 
+def generer_flux():
+    exemples = []
+    for dossier in ("site_web", "application_mobile", "boutique_physique"):
+        archives = RACINE / "data" / "archive" / dossier
+        lot = sorted(archives.glob("MM-2025-*-?????.json"))[:8]
+        if len(lot) != 8:
+            raise ValueError(f"Archives incomplètes pour {dossier}")
+        exemples.append([json.loads(p.read_text(encoding="utf-8")) for p in lot])
+    commandes = [doc for trio in zip(*exemples) for doc in trio]
+    donnees = json.dumps(commandes, ensure_ascii=False).replace("<", r"\u003c")
+    schema = (RACINE / "docs/architecture/streaming.svg").read_text(encoding="utf-8")
+    page = (RACINE / "reporting/flux.html").read_text(encoding="utf-8")
+    page = page.replace("__SCHEMA__", schema).replace("__EXEMPLES__", donnees)
+    (RACINE / "Flux.html").write_text(page, encoding="utf-8")
+
+
 def generer():
+    generer_flux()
     md = (RACINE / "README.md").read_text(encoding="utf-8")
     corps = MarkdownIt("commonmark", {"html": True}).enable("table").render(md)
     refs = References()

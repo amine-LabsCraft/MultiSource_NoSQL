@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr" data-mode="demo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MultiMarket | Génération et streaming</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f5f8;color:#102b47;font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1250px;margin:auto;padding:0 3%}
+header{background:white;border-bottom:1px solid #dae4ea}
+header>div,.bar,.actions,.brand,.stats,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div,.bar,.line{justify-content:space-between}
+header>div{min-height:66px}
+.brand{font-size:22px;letter-spacing:-.7px;font-weight:700}
+a,.link{color:#006b62;font-weight:600;text-underline-offset:3px}
+.link{padding:4px;border:0;text-decoration:underline}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px}
+h2{font-size:19px;letter-spacing:-.4px}
+.bar{margin:23px 0 17px}
+p,footer,small{color:#4c6377}
+small{font-size:13px}
+button,select{font:inherit;font-weight:600;color:inherit;background:white;border:1px solid #bcccda;border-radius:7px;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{border-color:#006c61;background:#eefaf8}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #df781a;outline-offset:2px}
+#pause{background:#0f354f;color:white;border-color:#0f354f;min-width:114px}
+#pause:hover{background:#195679}
+#mode{display:flex;align-items:center;gap:9px;font-weight:600;color:#006b59}
+#mode:before,.channel:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#009b80}
+#mode.stop{color:#9e4317}#mode.stop:before{background:#cf6b31}
+.diagram{overflow:hidden;border-radius:15px;background:white}
+#circuit{display:block;width:100%;height:auto;background:#0d253d}
+.stats{justify-content:space-between;padding:17px 3%;gap:12px;border-bottom:1px solid #dbe5ef}
+.stats div{display:flex;align-items:baseline;gap:10px;color:#455d72;font-weight:500}
+.stats b{font-size:26px;line-height:1.1;color:#102b47}
+#insertions{color:#00715c}
+#alerte{color:#992e26;font-weight:600;margin-top:10px}
+.grid{display:grid;grid-template-columns:minmax(0,1.43fr) minmax(0,1fr);gap:18px;margin:18px 0}
+section{background:white;border:1px solid #dbe5ef;min-width:0;border-radius:12px;overflow:hidden}
+.line{padding:14px 19px;min-height:66px}
+.line select{font-size:14px;padding:6px 10px}
+.row{display:grid;grid-template-columns:78px 100px minmax(90px,1fr) 105px;align-items:center;gap:9px;padding:11px 19px;width:100%;text-align:left;border:none;border-top:1px solid #e2ebf0;border-radius:0;font-weight:500;font-size:14px}
+.labels{font-size:13px;color:#4b6276;background:#f7fafc}
+.row[aria-pressed=true]{background:#e2f7f3;box-shadow:inset 4px 0 #008676}
+.row:focus-visible{outline-offset:-3px}
+.row span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.row .channel:before{margin-right:7px;background:var(--canal)}
+.web{--canal:#039c93}.mobile{--canal:#7a68ce}.boutique{--canal:#db8225}
+.etat{font-weight:650;color:#006c5a}
+[data-etat="en attente"]{color:#94520d}
+[data-etat=rejets]{color:#aa3028}
+[data-etat=doublons]{color:#6651a7}
+#journal{overflow:auto;max-height:310px}
+.vide{padding:24px 18px}
+#detail{padding:0 19px 12px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-height:306px;overflow:auto;font:14px/1.55 Consolas,monospace;background:#112c44;padding:16px 19px;color:#e2eef8}
+pre span{color:#83e6ce}
+footer{margin:0 0 25px;font-size:14px}
+.mobileMap,[hidden]{display:none!important}
+@media(max-width:1040px){.grid{grid-template-columns:1fr}.stats div{display:grid;gap:3px}.stats b{font-size:23px}.stats{padding:14px 3%}}
+@media(max-width:720px){
+ .actions{gap:7px}button,select{font-size:14px;padding:8px 9px}
+ .bar{margin-top:14px}header>div{min-height:56px}.brand{font-size:18px;gap:7px}header a,#mode{font-size:13px}
+ .grid{gap:12px;margin:12px 0}.line{padding:12px;min-height:55px}.line select{font-size:13px}
+ .row{font-size:13px;grid-template-columns:57px 1fr 84px;gap:3px 8px;padding:10px 12px}
+ .row span:nth-child(3){grid-row:2;grid-column:1/4;font-size:12px;color:#536c80}
+ .labels{display:none}.stats{font-size:12px;gap:9px 5px;display:grid;grid-template-columns:repeat(3,1fr)}
+ .stats b{font-size:20px}.diagram #circuit{display:none}
+ .diagram .mobileMap{display:block!important;background:#0d253d;text-align:center;padding:14px;color:white}
+ .mobileMap>div{display:flex;justify-content:space-around;font-size:15px;font-weight:600}
+ .mobileMap span:first-child{color:#54dcca}.mobileMap span:nth-child(2){color:#c5baff}.mobileMap span:last-child{color:#ffbc68}
+ .mobileMap svg{display:block;width:100%;height:46px}
+ .mobileMap strong{display:block;margin-top:6px;color:#8be5cb}.mobileMap small{color:#bdd7ec}
+ #journal{max-height:252px}pre{font-size:12px}.line h2{font-size:17px}
+}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6fe2cc"/><path d="M10 14h20v16H10z M15 16v-3a5 5 0 0 1 10 0v3M16 25v-2m4 2v-4m4 4v-6" stroke="#0e253d" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>MultiMarket</div>
+<a id="ventes" href="Tableau_de_bord.html">Ventes multicanales</a>
+<div id="mode" role="status">Démo hors ligne</div>
+</div></header>
+<main>
+<div class="bar">
+<div><h1>Génération et streaming</h1><p id="intro">Les trois canaux rejouent 24 commandes de 2025 sans écrire dans MongoDB.</p></div>
+<div class="actions">
+<select id="vitesse" aria-label="Vitesse de lecture"><option value="1">Vitesse ×1</option><option value="2">Vitesse ×2</option><option value="4">Vitesse ×4</option></select>
+<button id="rejouer">Rejouer</button>
+<button id="pause">Ⅱ　Pause</button>
+</div>
+</div>
+<div class="diagram">
+__SCHEMA__
+<div class="mobileMap">
+<div><span>Web · <b id="m-web">0</b></span><span>Mobile · <b id="m-mobile">0</b></span><span>Boutique · <b id="m-boutique">0</b></span></div>
+<svg id="rails" viewBox="0 0 300 46" preserveAspectRatio="none" fill="none" stroke-width="2" aria-hidden="true"><path id="rail-web" stroke="#54dcca" d="M50 4Q50 24 100 24T150 43"/><path id="rail-mobile" stroke="#ada2ff" d="M150 4V43"/><path id="rail-boutique" stroke="#ffbc68" d="M250 4Q250 24 200 24T150 43"/></svg>
+Fichiers JSON → Collecteur Python<br><small>Dépôts toutes les 2 à 5 s · Lecture toutes les 2 s</small>
+<strong>↓ MongoDB ou rejet du fichier</strong>
+</div>
+<div class="stats">
+<div><b id="total">0</b>Fichiers déposés</div><div><b id="attente">0</b>En attente</div>
+<div><b id="insertions">0</b>Insertions</div><div><b id="doublons">0</b>Doublons</div><div><b id="rejets">0</b>Rejets</div>
+</div>
+</div>
+<p id="alerte" role="alert" hidden></p>
+<div class="grid">
+<section>
+<div class="line"><h2>Journal du flux</h2><select id="canal" aria-label="Filtrer le journal par canal"><option value="">Tous les canaux</option><option value="web">Web</option><option value="mobile">Mobile</option><option value="boutique">Boutique</option></select></div>
+<div class="row labels"><span>Heure</span><span>Canal</span><span>Fichier</span><span>Collecte</span></div>
+<div id="journal"></div>
+</section>
+<section>
+<div class="line"><h2>Commande JSON</h2><button id="suivre" class="link" hidden>Suivre la dernière</button></div>
+<p id="detail"></p><pre id="json" tabindex="0"></pre>
+</section>
+</div>
+<footer id="aide">Sélectionnez un fichier pour examiner son contenu. Les heures indiquent la lecture de la démo. Pour voir les dépôts réels, lancez <code>python projet.py direct --visualiser</code>.</footer>
+</main>
+<script>
+"use strict";
+const exemples=__EXEMPLES__;
+const el=id=>document.getElementById(id);
+const direct=document.documentElement.dataset.mode==="direct";
+const canaux={web:"Web",mobile:"Mobile",boutique:"Boutique"};
+const couleurs={web:"#54dcca",mobile:"#ada2ff",boutique:"#ffbc68",entree:"#85d6fe",sortie:"#61e4bc",erreur:"#fe948d"};
+const etats={"insérées":"Insérée","en attente":"En attente",doublons:"Doublon",rejets:"Rejetée"};
+const schema=el("circuit");
+schema.querySelector(".flot").remove();
+let pause=false, choix=null, precedent="", dernier=null, etat, temps, index, prochain;
+function trajet(id,delai=0){
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+ const compact=schema.clientWidth===0;
+ const chemin=el(compact?"rail-"+id:id);
+ if(!chemin)return;
+ const ns=schema.namespaceURI, point=document.createElementNS(ns,"circle"), anim=document.createElementNS(ns,"animateMotion");
+ point.setAttribute("fill",couleurs[id]);
+ point.setAttribute("r",compact?4:7);
+ point.setAttribute("class","flot");
+ anim.setAttribute("path",chemin.getAttribute("d"));
+ anim.setAttribute("dur","0.65s");
+ anim.setAttribute("begin","indefinite");
+ point.append(anim);
+ chemin.ownerSVGElement.append(point);
+ point.style.visibility="hidden";
+ anim.addEventListener("beginEvent",()=>point.style.visibility="visible");
+ anim.addEventListener("endEvent",()=>point.remove());
+ anim.beginElementAt(delai);
+}
+function afficherDetail(ligne){
+ el("suivre").hidden=choix===null;
+ el("detail").textContent=ligne?ligne.nom+" · "+etats[ligne.etat]:"Aucun fichier sélectionné";
+ const cle=ligne?.id??null;
+ if(dernier===cle) return;
+ dernier=cle;
+ const pre=el("json");
+ pre.replaceChildren();
+ pre.scrollTop=0;
+ if(!ligne) return;
+ for(const part of ligne.texte.split(/("[^"\n]+"\s*:)/g)){
+  if(part.endsWith(":")){
+   const cle=document.createElement("span");
+   cle.textContent=part;
+   pre.append(cle);
+  }else pre.append(part);
+ }
+}
+function journal(){
+ const lignes=etat.lignes.filter(l=>!el("canal").value||l.canal===el("canal").value);
+ const zone=el("journal"), focus=zone.contains(document.activeElement)?document.activeElement.dataset.id:null;
+ const active=lignes.find(l=>l.id===choix)||lignes[0];
+ if(active?.id!==choix) choix=null;
+ afficherDetail(active);
+ zone.replaceChildren();
+ if(!lignes.length){
+  const p=document.createElement("p");
+  p.className="vide";p.textContent="En attente du prochain fichier…";zone.append(p);
+ }
+ for(const l of lignes){
+  const btn=document.createElement("button");
+  btn.className="row";btn.dataset.id=l.id;
+  btn.setAttribute("aria-pressed",l===active);
+  btn.title=l.nom;
+  for(const valeur of [l.heure,canaux[l.canal],l.nom,etats[l.etat]]){
+   const cellule=document.createElement("span");
+   cellule.textContent=valeur;btn.append(cellule);
+  }
+  btn.children[1].className="channel "+l.canal;
+  btn.lastChild.className="etat";btn.lastChild.dataset.etat=l.etat;
+  btn.onclick=()=>{choix=l.id;journal()};
+  zone.append(btn);
+  if(focus===btn.dataset.id)btn.focus({preventScroll:true});
+ }
+}
+function afficher(){
+ const {canaux:totaux,bilan,incident}=etat;
+ let total=0;
+ for(const canal in canaux){
+  const n=totaux[canal]||0;
+  el("n-"+canal).textContent=n+" dépôt"+(n>1?"s":"");
+  el("m-"+canal).textContent=n;
+  total+=n;
+ }
+ el("total").textContent=total;
+ el("attente").textContent=total-Object.values(bilan).reduce((a,b)=>a+b,0);
+ el("insertions").textContent=bilan["insérées"]||0;
+ for(const cle of ["doublons","rejets"])el(cle).textContent=bilan[cle]||0;
+ el("alerte").hidden=!incident;el("alerte").textContent=incident||"";
+ journal();
+}
+function changement(nouveau){
+ const avant=etat;
+ etat=nouveau;
+ for(const c in canaux)if(etat.canaux[c]>(avant?.canaux[c]||0))trajet(c);
+ for(const [type,n] of Object.entries(etat.bilan)){
+  if(n>(avant?.bilan[type]||0)){
+   trajet("entree",0.1);
+   if(type!=="doublons")trajet(type==="rejets"?"erreur":"sortie",0.75);
+  }
+ }
+ afficher();
+}
+el("canal").onchange=el("suivre").onclick=()=>{choix=null;journal()};
+function suspendre(valeur){
+ pause=valeur;
+ el("pause").textContent=pause?"▶　Reprendre":direct?"Figer la vue":"Ⅱ　Pause";
+ el("mode").classList.toggle("stop",pause);
+ el("mode").textContent=pause?(direct?"Vue figée":"Démo en pause"):(direct?"Flux local":"Démo hors ligne");
+ for(const svg of [schema,el("rails")]){
+  if(pause)svg.pauseAnimations();else svg.unpauseAnimations();
+ }
+}
+el("pause").onclick=()=>suspendre(!pause);
+async function suivre(){
+ if(!pause){
+  try{
+   const rep=await fetch("/flux.json",{cache:"no-store",signal:AbortSignal.timeout(3500)});
+   if(!rep.ok)throw Error();
+   const texte=await rep.text();
+   if(!pause){
+    el("mode").textContent="En direct";el("mode").classList.remove("stop");
+    if(texte!==precedent){changement(JSON.parse(texte));precedent=texte}
+   }
+  }catch{
+   if(!pause){el("mode").textContent="Flux déconnecté · Dernier relevé";el("mode").classList.add("stop")}
+  }
+ }
+ setTimeout(suivre,500);
+}
+function avancer(){
+ if(pause)return;
+ const suivant=structuredClone(etat);
+ let modifie=false;
+ if(index<exemples.length&&temps>=prochain){
+  const doc=exemples[index++],canal=doc.canal;
+  suivant.canaux[canal]=(suivant.canaux[canal]||0)+1;
+  suivant.lignes.unshift({id:index,canal,nom:doc.order_id+".json",heure:new Date(temps+9*3600000).toISOString().slice(11,19),
+   etat:"en attente",texte:JSON.stringify(doc,null,2)});
+  prochain+=[1000,1500,1000][index%3];modifie=true;
+ }
+ if(temps%2000===1500){
+  for(const ligne of suivant.lignes)if(ligne.etat==="en attente"){
+   ligne.etat="insérées";suivant.bilan["insérées"]++;modifie=true;
+  }
+ }
+ if(modifie)changement(suivant);
+ temps+=500;
+ if(suivant.bilan["insérées"]===exemples.length){
+  el("mode").textContent="Démo terminée";el("pause").hidden=true;
+  return;
+ }
+}
+function rejouer(){
+ document.querySelectorAll(".flot").forEach(p=>p.remove());
+ temps=index=prochain=0;choix=dernier=null;
+ etat={canaux:{},bilan:{"insérées":0},lignes:[]};
+ el("pause").hidden=false;el("canal").value="";
+ suspendre(false);avancer();
+}
+if(direct){
+ for(const id of ["ventes","vitesse","rejouer"])el(id).hidden=true;
+ el("intro").textContent="Chaque canal dépose un fichier toutes les 2 à 5 secondes.";
+ el("aide").textContent="Les compteurs couvrent cette session. Le journal garde les 60 derniers dépôts et les 4 premiers Ko de chaque fichier. Figer la vue laisse tourner la collecte. Ctrl+C dans le terminal arrête le flux.";
+ etat={canaux:{},bilan:{},lignes:[]};afficher();suspendre(false);suivre();
+}else{
+ el("rejouer").onclick=rejouer;rejouer();
+ function boucle(){
+  if(index<exemples.length||etat.bilan["insérées"]<index)avancer();
+  setTimeout(boucle,500/Number(el("vitesse").value));
+ }
+ setTimeout(boucle,500);
+}
+</script>
+</body></html>

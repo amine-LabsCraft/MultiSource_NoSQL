@@ -111,7 +111,7 @@ def objet_unique(paires):
     return objet
 
 
-def passage(collection, data=DATA):
+def passage(collection, data=DATA, *, suivi=None):
     bilan = Counter()
     for canal, source in CANAUX.items():
         dossier = data / "sources" / source
@@ -119,15 +119,20 @@ def passage(collection, data=DATA):
         for fichier in sorted(dossier.glob("*.json")):
             if not fichier.is_file():
                 continue
+            if suivi is not None:
+                suivi.depot(fichier, canal)
             try:
-                bilan[traiter(fichier, canal, collection, data)] += 1
+                etat = traiter(fichier, canal, collection, data)
             except OSError as erreur:
                 LOG.error("Fichier à réessayer | %s", erreur)
-                bilan["en attente"] += 1
+                etat = "en attente"
+            bilan[etat] += 1
+            if suivi is not None:
+                suivi.resultat(fichier, etat)
     return bilan
 
 
-def surveiller(collection, intervalle=2, unique=False, data=DATA, arret=None):
+def surveiller(collection, intervalle=2, unique=False, data=DATA, arret=None, *, suivi=None):
     if not 0 < intervalle <= 10:
         raise ValueError("L'intervalle doit être positif et au plus égal à 10 secondes")
     pret = False
@@ -137,7 +142,9 @@ def surveiller(collection, intervalle=2, unique=False, data=DATA, arret=None):
             if not pret:
                 initialiser(collection)
                 pret = True
-            bilan = passage(collection, data)
+            bilan = passage(collection, data, suivi=suivi)
+            if suivi is not None:
+                suivi.incident = ""
             if bilan or unique:
                 LOG.info("Bilan | %s", dict(bilan))
             if unique:
@@ -146,6 +153,8 @@ def surveiller(collection, intervalle=2, unique=False, data=DATA, arret=None):
             if unique:
                 raise
             LOG.error("Nouvel essai au prochain passage | %s", erreur)
+            if suivi is not None:
+                suivi.incident = "Collecte interrompue. Nouvelle tentative au prochain passage."
         attente = max(0, intervalle - (time.monotonic() - debut))
         if arret is None:
             time.sleep(attente)
